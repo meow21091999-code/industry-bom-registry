@@ -1,0 +1,302 @@
+{
+  "slug": "ehv-hv-cables-india",
+  "title": "EHV / HV Power Cables",
+  "scope": "INDIA",
+  "sector": "Power & Electrical Infrastructure",
+  "analysis_date": "2026-11-10",
+  "universe": "NSE / BSE",
+  "interest": "investment research",
+  "depth": "depth-first",
+  "summary": "High- and extra-high-voltage power cables — conductor, insulation system, accessories, continuous-catenary and vertical-catenary machinery, installation and the submarine-cable gap. Sample entry.",
+  "derived_from": {
+    "slug": "power-transmission-india",
+    "label": "Power Transmission"
+  },
+  "drill_downs": [],
+  "metrics": [
+    {
+      "val": "3 layers",
+      "label": "Copper / aluminium · insulation · sheath",
+      "sub": "the insulation system decides who can qualify",
+      "tone": "gold",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "2 nodes",
+      "label": "Marked as import bottlenecks",
+      "sub": "insulation compound and machinery",
+      "tone": "high",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "4 companies",
+      "label": "Mapped to at least one node",
+      "sub": "one at extra-high voltage",
+      "tone": "default",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "1 gap",
+      "label": "Submarine cable — no domestic line",
+      "sub": "land cable only",
+      "tone": "default",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "Cable is the most capital-intensive node in the chain: a continuous-catenary line is a single long-lead asset, and qualification at the top voltage class is slow and binary."
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "Conductor stranding, insulation extrusion, curing and sheath extrusion run in one continuous line.",
+        "Accessories — joints and terminations — are made and installed by specialists, not by the cable maker.",
+        "Installation is a separate contract with its own equipment and crew."
+      ]
+    },
+    {
+      "h": "Import dependencies",
+      "bullets": [
+        "Insulation compound, semiconductive screens and the extrusion line itself are imported.",
+        "Submarine cable has no domestic manufacturing line at all."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  L0[\"<b>Level 0</b><br/>EHV / HV Cables<br/>(India)\"]\n  L0 --> A[\"A · Conductor\"]\n  L0 --> B[\"B · Insulation System\"]\n  L0 --> C[\"C · Accessories & Installation\"]\n  A --> A1[\"Sub-assembly\"]\n  A --> A2[\"Process step\"]\n  B --> B1[\"Sub-assembly\"]\n  B --> B2[\"Process step\"]\n  C --> C1[\"Sub-assembly\"]\n  C --> C2[\"Process step\"]\n  classDef high fill:#c0392b,stroke:#8e2b20,color:#fff,stroke-width:2px;\n  classDef med fill:#d4a73a,stroke:#a37f22,color:#241a05;\n  classDef root fill:#1e4e8c,stroke:#12335c,color:#fff,stroke-width:2px;\n  classDef leaf fill:#eef2f7,stroke:#9db4cc,color:#12335c,stroke-width:1px;\n  class L0 root;\n  class A,B high;\n  class C med;\n  class A1,A2,B1,B2,C1,C2 leaf;",
+  "ladder": [
+    {
+      "tier": "Tier 4 · Raw",
+      "body": "**Copper / aluminium** · insulation compound · semiconductive compound · lead / aluminium for sheath",
+      "suppliers": "Sample: metal producer, compound supplier"
+    },
+    {
+      "tier": "Tier 3 · Specialty",
+      "body": "**Joints** · terminations · link boxes · metallic screens",
+      "suppliers": "Sample: two accessory specialists"
+    },
+    {
+      "tier": "Tier 2 · Component",
+      "body": "**EHV cable** · HV cable · submarine cable",
+      "suppliers": "Sample: three qualified cable makers"
+    },
+    {
+      "tier": "Tier 1 · System & EPC",
+      "body": "**Cable laying** · jointing · testing and commissioning",
+      "suppliers": "Sample: installation contractors"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "conductor",
+      "name": "Conductor & Stranding",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Current-carrying copper or aluminium, stranded to a profile that sets the cable's losses and flexibility.",
+      "importDep": "Metal imported, stranding domestic",
+      "concentration": "Fragmented",
+      "companies": [
+        {
+          "name": "Taranga Conductors Ltd",
+          "ticker": "NSE/BSE: TARANG",
+          "exposure": "supplier",
+          "metrics": "Sample position line — metal supply",
+          "evidence": "Placeholder evidence — filing, with date"
+        }
+      ]
+    },
+    {
+      "id": "insulation",
+      "name": "XLPE Insulation System",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The insulation and semiconductive screens that define the voltage class; cleanliness in this step decides whether the cable passes its test.",
+      "importDep": "High — compound and screens",
+      "concentration": "Global compound suppliers",
+      "companies": [
+        {
+          "name": "Kaveri Cables Ltd",
+          "ticker": "NSE/BSE: KAVCAB",
+          "exposure": "direct",
+          "metrics": "Sample position line — extra-high-voltage qualification",
+          "evidence": "Placeholder evidence — capacity note, with date"
+        }
+      ]
+    },
+    {
+      "id": "accessories",
+      "name": "Joints, Terminations & Link Boxes",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Field-made connections that carry the same dielectric duty as the cable; where most failures originate.",
+      "importDep": "Partial",
+      "concentration": "Two specialists",
+      "companies": [
+        {
+          "name": "Orion Insulators Ltd",
+          "ticker": "NSE/BSE: ORION",
+          "exposure": "indirect",
+          "metrics": "Sample position line — insulation components",
+          "evidence": "Placeholder evidence — annual report, with date"
+        }
+      ]
+    },
+    {
+      "id": "machinery",
+      "name": "CCV / VCV Extrusion Lines",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The continuous-catenary or vertical-catenary line on which the insulation is applied — the single largest capex in the industry.",
+      "importDep": "High — no domestic line builder",
+      "concentration": "Two global machine builders",
+      "companies": [
+        {
+          "name": "Pinnacle Energy Projects Ltd",
+          "ticker": "NSE/BSE: PINEPC",
+          "exposure": "indirect",
+          "metrics": "Sample position line — plant erection",
+          "evidence": "Placeholder evidence — order note, with date"
+        }
+      ]
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "conductor",
+        "short": "Conductor"
+      },
+      {
+        "id": "insulation",
+        "short": "Insulation"
+      },
+      {
+        "id": "accessories",
+        "short": "Accessories"
+      },
+      {
+        "id": "machinery",
+        "short": "Machinery"
+      }
+    ],
+    "rows": [
+      {
+        "company": "Kaveri Cables Ltd",
+        "ticker": "KAVCAB",
+        "cells": {
+          "conductor": "I",
+          "insulation": "D",
+          "accessories": "S",
+          "machinery": "I"
+        }
+      },
+      {
+        "company": "Taranga Conductors Ltd",
+        "ticker": "TARANG",
+        "cells": {
+          "conductor": "D",
+          "insulation": "-",
+          "accessories": "-",
+          "machinery": "-"
+        }
+      },
+      {
+        "company": "Orion Insulators Ltd",
+        "ticker": "ORION",
+        "cells": {
+          "conductor": "-",
+          "insulation": "-",
+          "accessories": "D",
+          "machinery": "-"
+        }
+      },
+      {
+        "company": "Pinnacle Energy Projects Ltd",
+        "ticker": "PINEPC",
+        "cells": {
+          "conductor": "-",
+          "insulation": "-",
+          "accessories": "-",
+          "machinery": "I"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Insulation compound",
+      "risk": "The extra-high-voltage insulation system is licensed and imported, so qualification at the top voltage class depends on a supplier outside the country.",
+      "oppTitle": "Domestic compound and screening",
+      "opp": "Compounding capacity plus a qualified accessory line is the entry point; the cable maker already owns the customer relationship."
+    },
+    {
+      "title": "Submarine cable",
+      "risk": "No domestic submarine cable line exists, so every offshore and river-crossing link is imported as a finished system.",
+      "oppTitle": "Submarine cable capacity",
+      "opp": "A single vertical-catenary line would serve both domestic crossings and export orders, at a capital cost only a few groups can carry."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "EHV cable maker",
+      "share": 38,
+      "note": "Capacity-constrained"
+    },
+    {
+      "name": "Accessories and jointing",
+      "share": 22
+    },
+    {
+      "name": "Installation and EPC",
+      "share": 20
+    },
+    {
+      "name": "Metal",
+      "share": 12,
+      "note": "Pass-through"
+    },
+    {
+      "name": "Insulation compound",
+      "share": 8,
+      "note": "Leaks to imports",
+      "leaks": true
+    }
+  ],
+  "scores": {
+    "economics": 4,
+    "opportunity": 4,
+    "competitive": 4,
+    "value_chain": 3,
+    "capital": 2,
+    "technology": 3,
+    "cycle": 4,
+    "valuation": 3,
+    "risk": 3
+  },
+  "scoreBasis": {
+    "economics": "Capacity scarcity gives the qualified few real pricing power.",
+    "opportunity": "Cabling grows with every line that cannot get a right of way.",
+    "competitive": "Three or four qualified suppliers at the top voltage class.",
+    "value_chain": "Conductor and installation are domestic; insulation and machinery are not.",
+    "capital": "Very high — one line is a single large, long-lead asset.",
+    "technology": "Process-driven rather than inventive; cleanliness and qualification are the moat.",
+    "cycle": "Demand is strong and capacity is being added.",
+    "valuation": "Priced for the capacity cycle.",
+    "risk": "Execution and qualification risk more than demand risk."
+  },
+  "scoreAsOf": "2026-11-10",
+  "footnote": "Sample entry. Replace the copy, figures and mappings with your own research."
+}

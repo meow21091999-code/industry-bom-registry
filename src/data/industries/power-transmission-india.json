@@ -1,0 +1,528 @@
+{
+  "slug": "power-transmission-india",
+  "title": "Power Transmission",
+  "scope": "INDIA",
+  "sector": "Power & Electrical Infrastructure",
+  "analysis_date": "2026-11-08",
+  "universe": "NSE / BSE",
+  "interest": "investment research",
+  "depth": "Phase 1 — breadth-first",
+  "summary": "Bulk electricity transmission at 220 kV and above — overhead lines, substation equipment, HVDC and power electronics, cables, EPC and the regulated-return developer layer. Sample entry: replace the copy, metrics and mappings with your own research.",
+  "derived_from": null,
+  "drill_downs": [
+    {
+      "slug": "substation-equipment-india",
+      "label": "Substation Equipment"
+    },
+    {
+      "slug": "ehv-hv-cables-india",
+      "label": "EHV / HV Power Cables"
+    }
+  ],
+  "metrics": [
+    {
+      "val": "6 systems",
+      "label": "Level-0 systems in the BOM tree",
+      "sub": "line · substation · HVDC · cable · support · control",
+      "tone": "gold",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind the number on the card.",
+        "Each card carries 2–5 bullets; they open in the metric modal, so the headline number is never unsourced."
+      ]
+    },
+    {
+      "val": "4 tiers",
+      "label": "Value-chain ladder depth",
+      "sub": "raw material → component → system → EPC / aftermarket",
+      "tone": "default",
+      "bullets": [
+        "The ladder is the linear read of the same chain the BOM tree shows hierarchically.",
+        "Name the suppliers on each rung — the UI prints them in a smaller mono face under the rung body."
+      ]
+    },
+    {
+      "val": "3 nodes",
+      "label": "Marked as import bottlenecks",
+      "sub": "flagged in the BOM tree and the company map",
+      "tone": "high",
+      "bullets": [
+        "Bottleneck nodes get a red flag in the tree and are listed in the risk / opportunity section.",
+        "Set \"bottleneck\": true on the node and write the paired opportunity so every risk reads as a substitution play."
+      ]
+    },
+    {
+      "val": "9 companies",
+      "label": "Mapped to at least one node",
+      "sub": "direct, indirect, supplier and conglomerate positions",
+      "tone": "gold",
+      "bullets": [
+        "Companies are declared once, on the node they sit on; the master list rolls them up across industries.",
+        "Exposure codes: D direct, I indirect, S supplier, C conglomerate."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "Bulk transmission is a long-cycle, order-book business: lines and substations are engineered to order, type-tested, and delivered on 18–24 month lead times. Sample text — this block is the three-sentence read of the industry before any table."
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "Line build is civil-first and largely domestic; substation equipment is OEM-built and schedule-critical.",
+        "HVDC goes out in split packages — converter terminals, reactive compensation and line packages awarded separately.",
+        "Hidden imports sit one or two tiers under the equipment rather than in the visible assembly."
+      ]
+    },
+    {
+      "h": "Import dependencies",
+      "bullets": [
+        "The bottleneck list names the inputs that cannot be sourced domestically at volume.",
+        "Each dependency is paired with the domestic capacity that would capture the substitution."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  L0[\"<b>Level 0</b><br/>Bulk Power Transmission<br/>(India)\"]\n  L0 --> A[\"A · Overhead Line<br/>(towers, conductor, insulator)\"]\n  L0 --> B[\"B · Substation Equipment<br/>(transformers, switchgear)\"]\n  L0 --> C[\"C · HVDC & Power Electronics\"]\n  L0 --> D[\"D · Underground / Submarine Cable\"]\n  L0 --> E[\"E · Support Systems\"]\n  L0 --> F[\"F · Control & Software\"]\n  A --> A1[\"Lattice towers, monopoles\"]\n  A --> A2[\"ACSR / AAAC / HTLS conductor\"]\n  A --> A3[\"Disc and composite insulators\"]\n  B --> B1[\"EHV transformers and reactors\"]\n  B --> B2[\"GIS / AIS and breakers\"]\n  B --> B3[\"Core steel, bushings, tap changers\"]\n  C --> C1[\"Converter valves\"]\n  C --> C2[\"STATCOM and synchronous condensers\"]\n  C --> C3[\"DC switchyard and protection\"]\n  classDef high fill:#c0392b,stroke:#8e2b20,color:#fff,stroke-width:2px;\n  classDef med fill:#d4a73a,stroke:#a37f22,color:#241a05;\n  classDef root fill:#1e4e8c,stroke:#12335c,color:#fff,stroke-width:2px;\n  classDef leaf fill:#eef2f7,stroke:#9db4cc,color:#12335c,stroke-width:1px;\n  class L0 root;\n  class A,B,C high;\n  class D,E,F med;\n  class A1,A2,A3,B1,B2,B3,C1,C2,C3 leaf;",
+  "ladder": [
+    {
+      "tier": "Tier 4 · Raw",
+      "body": "**Core steel** · copper · aluminium · structural steel · transformer oil · porcelain raw material · silicon / SiC",
+      "suppliers": "Sample: domestic mill, integrated non-ferrous producer, global mills"
+    },
+    {
+      "tier": "Tier 3 · Specialty",
+      "body": "**Conductor** · pressboard · bushings · tap changers · converter valves · power modules · HV capacitors",
+      "suppliers": "Sample: backward-integrated cable maker, bushing specialist"
+    },
+    {
+      "tier": "Tier 2 · Component",
+      "body": "**Transformers** · reactors · switchgear · breakers · instrument transformers · cable systems",
+      "suppliers": "Sample: three OEMs qualified at the top voltage class"
+    },
+    {
+      "tier": "Tier 1 · System & EPC",
+      "body": "**Substation packages** · HVDC terminals · line EPC · testing and commissioning",
+      "suppliers": "Sample: EPC contractors and the asset owner"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ehv",
+      "name": "EHV Power Transformers & Reactors",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Voltage transformation and reactive control at the top of the voltage range — the most schedule-critical node in the chain, and the one where pricing power hardens first.",
+      "importDep": "Partial — core steel and bushings imported",
+      "concentration": "Oligopoly — four to five suppliers qualified at the highest class",
+      "drill": {
+        "slug": "substation-equipment-india",
+        "label": "Substation Equipment"
+      },
+      "companies": [
+        {
+          "name": "Apex Transformers Ltd",
+          "ticker": "NSE/BSE: APEXTR",
+          "exposure": "direct",
+          "metrics": "Sample position line — order book, capacity and margin belong here",
+          "evidence": "Placeholder evidence — company release and earnings call, with date"
+        },
+        {
+          "name": "Meridian Switchgear Ltd",
+          "ticker": "NSE/BSE: MERID",
+          "exposure": "direct",
+          "metrics": "Sample position line — capacity expansion and mix",
+          "evidence": "Placeholder evidence — investor presentation, with date"
+        },
+        {
+          "name": "Vidyut Power Systems Ltd",
+          "ticker": "NSE/BSE: VIDYUT",
+          "exposure": "indirect",
+          "metrics": "Sample position line — supplies the OEM rather than the utility",
+          "evidence": "Placeholder evidence — annual report, with date"
+        }
+      ]
+    },
+    {
+      "id": "hvdc",
+      "name": "HVDC Converter Stations & Control",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "AC-to-DC conversion at each end of a long-haul link; valves, converter transformers, cooling and the control and protection layer that makes the link stable.",
+      "importDep": "High — valves, power semiconductors and control code",
+      "concentration": "Two to three global licensors",
+      "companies": [
+        {
+          "name": "Meridian Switchgear Ltd",
+          "ticker": "NSE/BSE: MERID",
+          "exposure": "direct",
+          "metrics": "Sample position line — licensed valve assembly",
+          "evidence": "Placeholder evidence — company disclosure, with date"
+        },
+        {
+          "name": "Pinnacle Energy Projects Ltd",
+          "ticker": "NSE/BSE: PINEPC",
+          "exposure": "indirect",
+          "metrics": "Sample position line — balance of plant and civil works",
+          "evidence": "Placeholder evidence — order announcement, with date"
+        }
+      ]
+    },
+    {
+      "id": "switchgear",
+      "name": "GIS / AIS Switchgear",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Switching, isolation and fault clearing at the substation — gas-insulated where footprint matters, air-insulated where it does not.",
+      "importDep": "Partial — interrupters and mechanisms",
+      "concentration": "Three domestic OEMs plus imports",
+      "companies": [
+        {
+          "name": "Meridian Switchgear Ltd",
+          "ticker": "NSE/BSE: MERID",
+          "exposure": "direct",
+          "metrics": "Sample position line — GIS share of order intake",
+          "evidence": "Placeholder evidence — results release, with date"
+        }
+      ]
+    },
+    {
+      "id": "conductor",
+      "name": "Conductors",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The current-carrying element of the line; specification drives losses, and high-temperature variants drive capacity upgrades on existing rights of way.",
+      "importDep": "Low — metal is imported, the conductor is drawn domestically",
+      "concentration": "Fragmented, commodity-linked",
+      "companies": [
+        {
+          "name": "Taranga Conductors Ltd",
+          "ticker": "NSE/BSE: TARANG",
+          "exposure": "direct",
+          "metrics": "Sample position line — volume and metal pass-through",
+          "evidence": "Placeholder evidence — quarterly filing, with date"
+        }
+      ]
+    },
+    {
+      "id": "insulator",
+      "name": "Insulators",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Mechanical support and electrical isolation of the conductor — porcelain, glass and composite, with composite taking share on polluted routes.",
+      "importDep": "Low",
+      "concentration": "Two domestic producers",
+      "companies": [
+        {
+          "name": "Orion Insulators Ltd",
+          "ticker": "NSE/BSE: ORION",
+          "exposure": "direct",
+          "metrics": "Sample position line — export share",
+          "evidence": "Placeholder evidence — annual report, with date"
+        }
+      ]
+    },
+    {
+      "id": "cable",
+      "name": "EHV / HV Power Cables",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Underground and submarine cable systems where overhead rights of way are unavailable — the node with the deepest machinery and material dependency.",
+      "importDep": "High — insulation compound, accessories, CCV / VCV lines",
+      "concentration": "Three to four qualified suppliers",
+      "drill": {
+        "slug": "ehv-hv-cables-india",
+        "label": "EHV / HV Power Cables"
+      },
+      "companies": [
+        {
+          "name": "Kaveri Cables Ltd",
+          "ticker": "NSE/BSE: KAVCAB",
+          "exposure": "direct",
+          "metrics": "Sample position line — extra-high-voltage capacity",
+          "evidence": "Placeholder evidence — capacity announcement, with date"
+        }
+      ]
+    },
+    {
+      "id": "towers",
+      "name": "Towers, Foundations & Line EPC",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Fabrication, galvanising, foundation and erection of the line — domestic, civil-led, and the layer that absorbs right-of-way delay.",
+      "importDep": "Low",
+      "concentration": "Fragmented",
+      "companies": [
+        {
+          "name": "Deccan Towers & Structures Ltd",
+          "ticker": "NSE/BSE: DECCTW",
+          "exposure": "direct",
+          "metrics": "Sample position line — order book and tonnage",
+          "evidence": "Placeholder evidence — order win, with date"
+        },
+        {
+          "name": "Pinnacle Energy Projects Ltd",
+          "ticker": "NSE/BSE: PINEPC",
+          "exposure": "direct",
+          "metrics": "Sample position line — EPC margin",
+          "evidence": "Placeholder evidence — results release, with date"
+        }
+      ]
+    },
+    {
+      "id": "developer",
+      "name": "Transmission Developer / Asset Owner",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The regulated-return layer that owns the asset: tariff-based competitive bidding for new lines, regulated returns for the incumbent.",
+      "importDep": "None",
+      "concentration": "One large incumbent plus a dozen bidders",
+      "companies": [
+        {
+          "name": "Yamuna Grid Developers Ltd",
+          "ticker": "NSE/BSE: YAMUNA",
+          "exposure": "direct",
+          "metrics": "Sample position line — works in hand",
+          "evidence": "Placeholder evidence — investor presentation, with date"
+        }
+      ]
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "ehv",
+        "short": "EHV Txfr"
+      },
+      {
+        "id": "hvdc",
+        "short": "HVDC"
+      },
+      {
+        "id": "switchgear",
+        "short": "Switchgear"
+      },
+      {
+        "id": "conductor",
+        "short": "Conductor"
+      },
+      {
+        "id": "insulator",
+        "short": "Insulator"
+      },
+      {
+        "id": "cable",
+        "short": "Cable"
+      },
+      {
+        "id": "towers",
+        "short": "Towers / EPC"
+      },
+      {
+        "id": "developer",
+        "short": "Developer"
+      }
+    ],
+    "rows": [
+      {
+        "company": "Apex Transformers Ltd",
+        "ticker": "APEXTR",
+        "cells": {
+          "ehv": "D",
+          "hvdc": "-",
+          "switchgear": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "cable": "-",
+          "towers": "-",
+          "developer": "-"
+        }
+      },
+      {
+        "company": "Meridian Switchgear Ltd",
+        "ticker": "MERID",
+        "cells": {
+          "ehv": "D",
+          "hvdc": "D",
+          "switchgear": "D",
+          "conductor": "-",
+          "insulator": "-",
+          "cable": "-",
+          "towers": "I",
+          "developer": "-"
+        }
+      },
+      {
+        "company": "Vidyut Power Systems Ltd",
+        "ticker": "VIDYUT",
+        "cells": {
+          "ehv": "I",
+          "hvdc": "-",
+          "switchgear": "I",
+          "conductor": "-",
+          "insulator": "-",
+          "cable": "-",
+          "towers": "-",
+          "developer": "-"
+        }
+      },
+      {
+        "company": "Taranga Conductors Ltd",
+        "ticker": "TARANG",
+        "cells": {
+          "ehv": "-",
+          "hvdc": "-",
+          "switchgear": "-",
+          "conductor": "D",
+          "insulator": "-",
+          "cable": "S",
+          "towers": "S",
+          "developer": "-"
+        }
+      },
+      {
+        "company": "Orion Insulators Ltd",
+        "ticker": "ORION",
+        "cells": {
+          "ehv": "-",
+          "hvdc": "-",
+          "switchgear": "-",
+          "conductor": "-",
+          "insulator": "D",
+          "cable": "-",
+          "towers": "-",
+          "developer": "-"
+        }
+      },
+      {
+        "company": "Kaveri Cables Ltd",
+        "ticker": "KAVCAB",
+        "cells": {
+          "ehv": "S",
+          "hvdc": "-",
+          "switchgear": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "cable": "D",
+          "towers": "-",
+          "developer": "-"
+        }
+      },
+      {
+        "company": "Deccan Towers & Structures Ltd",
+        "ticker": "DECCTW",
+        "cells": {
+          "ehv": "-",
+          "hvdc": "-",
+          "switchgear": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "cable": "-",
+          "towers": "D",
+          "developer": "-"
+        }
+      },
+      {
+        "company": "Pinnacle Energy Projects Ltd",
+        "ticker": "PINEPC",
+        "cells": {
+          "ehv": "-",
+          "hvdc": "I",
+          "switchgear": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "cable": "I",
+          "towers": "D",
+          "developer": "C"
+        }
+      },
+      {
+        "company": "Yamuna Grid Developers Ltd",
+        "ticker": "YAMUNA",
+        "cells": {
+          "ehv": "S",
+          "hvdc": "S",
+          "switchgear": "S",
+          "conductor": "S",
+          "insulator": "S",
+          "cable": "S",
+          "towers": "S",
+          "developer": "D"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Core steel",
+      "risk": "The grain-oriented electrical steel behind every transformer core is largely imported, so a duty, a freight shock or a supplier outage lands directly on transformer schedules. Sample text — pair every risk with the substitution it creates.",
+      "oppTitle": "Domestic core-steel capacity",
+      "opp": "A single domestic producer of grain-oriented steel would capture the entire duty benefit and unlock the transformer backlog; processing capacity one step down the same chain is the cheaper way in."
+    },
+    {
+      "title": "HVDC valves and control",
+      "risk": "Converter valves, power semiconductors and the control and protection code sit with two or three global licensors, which is why HVDC terminals are awarded as turnkey packages rather than built locally.",
+      "oppTitle": "Valve assembly and DC protection",
+      "opp": "Domestic assembly under licence plus indigenous DC protection and cooling is the realistic entry point; the addressable pool grows with every new long-haul link."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Substation equipment OEM",
+      "share": 34,
+      "note": "Where pricing power sits today"
+    },
+    {
+      "name": "Line EPC and towers",
+      "share": 24,
+      "note": "Volume business, thin margin"
+    },
+    {
+      "name": "Developer / asset owner",
+      "share": 18,
+      "note": "Regulated and bid-based returns"
+    },
+    {
+      "name": "Cable systems",
+      "share": 14,
+      "note": "Capacity-constrained"
+    },
+    {
+      "name": "Core steel, bushings, tap changers",
+      "share": 10,
+      "note": "Leaks to imports",
+      "leaks": true
+    }
+  ],
+  "scores": {
+    "economics": 4,
+    "opportunity": 5,
+    "competitive": 3,
+    "value_chain": 4,
+    "capital": 3,
+    "technology": 3,
+    "cycle": 4,
+    "valuation": 2,
+    "risk": 4
+  },
+  "scoreBasis": {
+    "economics": "Regulated and bid-based returns insulated from energy-volume risk, with equipment nodes earning more per rupee of sales as the order cycle tightens. Sample basis — replace with your evidence.",
+    "opportunity": "The capex pipeline is a policy commitment rather than a forecast, and localisation is moving down a tier each cycle.",
+    "competitive": "Developers are consolidated behind one incumbent, but equipment competition loosens as new transformer capacity comes on stream.",
+    "value_chain": "Lines, towers, conductors and transformers are built domestically; core steel, power semiconductors and control code still leak.",
+    "capital": "Very high project capital at the developer layer, moderate and largely self-funded capex at the equipment layer.",
+    "technology": "Mature AC technology; the migration is to HVDC, synchronous condensers and higher-voltage cable.",
+    "cycle": "Order intake is at a multi-year high and lead times are extended — a strong point in the cycle, not a cheap one.",
+    "valuation": "Equipment names already discount the backlog; the developer layer trades closer to regulated asset value.",
+    "risk": "Demand is policy-backed and contracts are long-dated, so the main risk is execution and import dependency rather than volume."
+  },
+  "scoreAsOf": "2026-11-08",
+  "footnote": "Sample entry. Structure, section order and interaction mirror the registry's design language; all copy, figures and company mappings here are placeholders to be replaced with your own research."
+}

@@ -1,0 +1,292 @@
+{
+  "slug": "solar-cell-fabrication-india",
+  "title": "Solar Cell Fabrication",
+  "scope": "INDIA",
+  "sector": "Renewable Energy",
+  "analysis_date": "2026-11-12",
+  "universe": "NSE / BSE",
+  "depth": "depth-first",
+  "summary": "Drill-down of Solar PV. The wafer-to-cell conversion step — texturing, diffusion, passivation, metallisation and test — and the wafer, paste, process-gas and cell-line-machinery imports behind it. Sample entry.",
+  "derived_from": {
+    "slug": "solar-pv-india",
+    "label": "Solar PV"
+  },
+  "drill_downs": [],
+  "metrics": [
+    {
+      "val": "6 steps",
+      "label": "Texturing → diffusion → passivation → metallisation → test",
+      "sub": "a semiconductor process at panel economics",
+      "tone": "gold",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "2 nodes",
+      "label": "Marked as import bottlenecks",
+      "sub": "wafers and metallisation paste",
+      "tone": "high",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "3 companies",
+      "label": "Mapped to at least one node",
+      "sub": "one cell maker, two suppliers",
+      "tone": "default",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "1 shift",
+      "label": "Cell architecture changes every two years",
+      "sub": "qualification resets with it",
+      "tone": "default",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "Cell fabrication is the most technically demanding step in the solar chain: it buys wafers and chemicals on a global market and sells a commodity cell whose price is set by whoever has the newest line."
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "Wet texturing and cleaning come first; diffusion forms the emitter.",
+        "Passivation and anti-reflection coating decide the efficiency number the market pays for.",
+        "Metallisation prints and fires the contacts; test bins the output by efficiency."
+      ]
+    },
+    {
+      "h": "Import dependencies",
+      "bullets": [
+        "Wafers arrive as the single largest cost line.",
+        "Silver and aluminium pastes, process gases and the line machinery itself are imported."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  L0[\"<b>Level 0</b><br/>Solar Cell Fabrication<br/>(India)\"]\n  L0 --> A[\"A · Wafer Prep & Diffusion\"]\n  L0 --> B[\"B · Passivation & Coating\"]\n  L0 --> C[\"C · Metallisation & Test\"]\n  A --> A1[\"Sub-assembly\"]\n  A --> A2[\"Process step\"]\n  B --> B1[\"Sub-assembly\"]\n  B --> B2[\"Process step\"]\n  C --> C1[\"Sub-assembly\"]\n  C --> C2[\"Process step\"]\n  classDef high fill:#c0392b,stroke:#8e2b20,color:#fff,stroke-width:2px;\n  classDef med fill:#d4a73a,stroke:#a37f22,color:#241a05;\n  classDef root fill:#1e4e8c,stroke:#12335c,color:#fff,stroke-width:2px;\n  classDef leaf fill:#eef2f7,stroke:#9db4cc,color:#12335c,stroke-width:1px;\n  class L0 root;\n  class A,B high;\n  class C med;\n  class A1,A2,B1,B2,C1,C2 leaf;",
+  "ladder": [
+    {
+      "tier": "Tier 4 · Raw",
+      "body": "**Polysilicon** · silver · aluminium · process gases · wafers",
+      "suppliers": "Sample: global wafer suppliers"
+    },
+    {
+      "tier": "Tier 3 · Specialty",
+      "body": "**Silver paste** · aluminium paste · glass frit · screens",
+      "suppliers": "Sample: two paste formulators"
+    },
+    {
+      "tier": "Tier 2 · Component",
+      "body": "**Cells** · cell-line machinery · carriers",
+      "suppliers": "Sample: cell makers and line builders"
+    },
+    {
+      "tier": "Tier 1 · System",
+      "body": "**Module assembly** · plant integration",
+      "suppliers": "Sample: module makers"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "wafer",
+      "name": "Wafers",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The substrate the whole cell is built on; imported, priced globally, and the largest single cost in the cell.",
+      "importDep": "High",
+      "concentration": "Global oligopoly",
+      "companies": [
+        {
+          "name": "Bharat Cell Works Ltd",
+          "ticker": "NSE/BSE: BHCELL",
+          "exposure": "indirect",
+          "metrics": "Sample position line — wafer sourcing",
+          "evidence": "Placeholder evidence — disclosure, with date"
+        }
+      ]
+    },
+    {
+      "id": "paste",
+      "name": "Silver & Aluminium Pastes",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The printable metal that becomes the cell's contacts; a specialty chemical whose price moves with silver.",
+      "importDep": "High",
+      "concentration": "Four global formulators",
+      "companies": [
+        {
+          "name": "Sunrise Solar Modules Ltd",
+          "ticker": "NSE/BSE: SUNMOD",
+          "exposure": "supplier",
+          "metrics": "Sample position line — paste procurement",
+          "evidence": "Placeholder evidence — annual report, with date"
+        }
+      ]
+    },
+    {
+      "id": "line",
+      "name": "Cell Lines & Diffusion Furnaces",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The process equipment that sets the achievable efficiency; bought from a handful of line builders.",
+      "importDep": "High",
+      "concentration": "Three line builders",
+      "companies": [
+        {
+          "name": "Pinnacle Energy Projects Ltd",
+          "ticker": "NSE/BSE: PINEPC",
+          "exposure": "indirect",
+          "metrics": "Sample position line — line erection",
+          "evidence": "Placeholder evidence — order note, with date"
+        }
+      ]
+    },
+    {
+      "id": "cellout",
+      "name": "Finished Cell",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The output: a commodity binned by efficiency, sold to module assemblers or integrated forward.",
+      "importDep": "None",
+      "concentration": "Domestic capacity growing",
+      "companies": [
+        {
+          "name": "Bharat Cell Works Ltd",
+          "ticker": "NSE/BSE: BHCELL",
+          "exposure": "direct",
+          "metrics": "Sample position line — capacity and efficiency",
+          "evidence": "Placeholder evidence — results release, with date"
+        }
+      ]
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "wafer",
+        "short": "Wafer"
+      },
+      {
+        "id": "paste",
+        "short": "Paste"
+      },
+      {
+        "id": "line",
+        "short": "Line"
+      },
+      {
+        "id": "cellout",
+        "short": "Cell"
+      }
+    ],
+    "rows": [
+      {
+        "company": "Bharat Cell Works Ltd",
+        "ticker": "BHCELL",
+        "cells": {
+          "wafer": "I",
+          "paste": "I",
+          "line": "I",
+          "cellout": "D"
+        }
+      },
+      {
+        "company": "Sunrise Solar Modules Ltd",
+        "ticker": "SUNMOD",
+        "cells": {
+          "wafer": "-",
+          "paste": "S",
+          "line": "-",
+          "cellout": "S"
+        }
+      },
+      {
+        "company": "Pinnacle Energy Projects Ltd",
+        "ticker": "PINEPC",
+        "cells": {
+          "wafer": "-",
+          "paste": "-",
+          "line": "I",
+          "cellout": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Metallisation paste",
+      "risk": "Contact paste is a four-supplier global market tied to the silver price; a cell maker cannot hedge it and cannot substitute it without losing efficiency.",
+      "oppTitle": "Copper plating and domestic paste",
+      "opp": "Copper contact plating removes the silver exposure entirely; a domestic paste formulator would capture the balance."
+    },
+    {
+      "title": "Wafers",
+      "risk": "Cells are made from imported wafers, so the domestic cell industry is a conversion business exposed to a single upstream market.",
+      "oppTitle": "Ingot and wafer capacity",
+      "opp": "Wafering one step upstream converts a conversion margin into a structural one, and is the stated goal of the incentive scheme."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Cell conversion",
+      "share": 34,
+      "note": "Margin set by line vintage"
+    },
+    {
+      "name": "Wafer supply",
+      "share": 30,
+      "note": "Leaks to imports",
+      "leaks": true
+    },
+    {
+      "name": "Paste and process chemicals",
+      "share": 18,
+      "note": "Leaks to imports",
+      "leaks": true
+    },
+    {
+      "name": "Line equipment",
+      "share": 12
+    },
+    {
+      "name": "Test and binning services",
+      "share": 6
+    }
+  ],
+  "scores": {
+    "economics": 2,
+    "opportunity": 4,
+    "competitive": 2,
+    "value_chain": 2,
+    "capital": 2,
+    "technology": 4,
+    "cycle": 3,
+    "valuation": 2,
+    "risk": 3
+  },
+  "scoreBasis": {
+    "economics": "Conversion margin on imported wafers, compressed by global overcapacity.",
+    "opportunity": "Cell capacity is the step policy support targets most directly.",
+    "competitive": "Differentiation lasts only until the next line vintage.",
+    "value_chain": "The two largest cost lines are imported.",
+    "capital": "High: one line is a large single commitment.",
+    "technology": "The most innovative step in the chain, which is also why the moat is short.",
+    "cycle": "Capacity is being added into a soft price environment.",
+    "valuation": "Priced on announced capacity.",
+    "risk": "Trade policy and technology obsolescence."
+  },
+  "scoreAsOf": "2026-11-12",
+  "footnote": "Sample entry. Replace the copy, figures and mappings with your own research."
+}

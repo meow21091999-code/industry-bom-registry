@@ -1,0 +1,359 @@
+{
+  "slug": "solar-pv-india",
+  "title": "Solar PV",
+  "scope": "INDIA",
+  "sector": "Renewable Energy",
+  "analysis_date": "2026-11-12",
+  "universe": "NSE / BSE",
+  "interest": "investment research",
+  "depth": "Phase 1 — overview map",
+  "summary": "Crystalline-silicon and thin-film solar PV manufacturing and deployment — polysilicon, wafers, cells, modules, balance-of-system, inverters, EPC and the developer layer, with the import bottlenecks behind them. Sample entry.",
+  "derived_from": null,
+  "drill_downs": [
+    {
+      "slug": "solar-cell-fabrication-india",
+      "label": "Solar Cell Fabrication"
+    }
+  ],
+  "metrics": [
+    {
+      "val": "5 stages",
+      "label": "Polysilicon → wafer → cell → module → plant",
+      "sub": "the chain is longest at the top",
+      "tone": "gold",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "3 nodes",
+      "label": "Marked as import bottlenecks",
+      "sub": "polysilicon, wafers, silver paste",
+      "tone": "high",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "8 companies",
+      "label": "Mapped to at least one node",
+      "sub": "module makers dominate the list",
+      "tone": "default",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "2 tiers",
+      "label": "Domestic value add is thin at the top",
+      "sub": "assembly and EPC are local",
+      "tone": "default",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "Solar is an assembly-led industry in India: modules are made here, cells are partly made here, and wafers and polysilicon are not. Value add therefore falls as you move up the chain."
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "Polysilicon is a chemical plant, wafers are a crystal-growing and slicing operation, cells are a semiconductor process, modules are an assembly.",
+        "Each step is a separate industry with its own capital intensity and cycle.",
+        "Module assembly is the least capital-intensive step and therefore the most crowded."
+      ]
+    },
+    {
+      "h": "Import dependencies",
+      "bullets": [
+        "Polysilicon, wafers, silver paste, encapsulants and cell-line machinery are imported.",
+        "Policy support is aimed at moving value add one step up, not at protecting assembly."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  L0[\"<b>Level 0</b><br/>Solar PV<br/>(India)\"]\n  L0 --> A[\"A · Wafer & Cell\"]\n  L0 --> B[\"B · Module & BoS\"]\n  L0 --> C[\"C · Plant & Developer\"]\n  A --> A1[\"Sub-assembly\"]\n  A --> A2[\"Process step\"]\n  B --> B1[\"Sub-assembly\"]\n  B --> B2[\"Process step\"]\n  C --> C1[\"Sub-assembly\"]\n  C --> C2[\"Process step\"]\n  classDef high fill:#c0392b,stroke:#8e2b20,color:#fff,stroke-width:2px;\n  classDef med fill:#d4a73a,stroke:#a37f22,color:#241a05;\n  classDef root fill:#1e4e8c,stroke:#12335c,color:#fff,stroke-width:2px;\n  classDef leaf fill:#eef2f7,stroke:#9db4cc,color:#12335c,stroke-width:1px;\n  class L0 root;\n  class A,B high;\n  class C med;\n  class A1,A2,B1,B2,C1,C2 leaf;",
+  "ladder": [
+    {
+      "tier": "Tier 4 · Raw",
+      "body": "**Polysilicon** · silver · aluminium · glass · ethylene vinyl acetate",
+      "suppliers": "Sample: chemical and glass producers"
+    },
+    {
+      "tier": "Tier 3 · Specialty",
+      "body": "**Wafers** · silver paste · junction boxes · backsheets · frames",
+      "suppliers": "Sample: two import-dependent suppliers"
+    },
+    {
+      "tier": "Tier 2 · Component",
+      "body": "**Cells** · modules · inverters · trackers · transformers",
+      "suppliers": "Sample: module makers and inverter OEMs"
+    },
+    {
+      "tier": "Tier 1 · System & EPC",
+      "body": "**Plant EPC** · O&M · developer and IPP",
+      "suppliers": "Sample: EPC contractors and yieldcos"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "poly",
+      "name": "Polysilicon",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The feedstock for every crystalline-silicon wafer; a chemical plant, not a fab, and the deepest missing link in the domestic chain.",
+      "importDep": "High",
+      "concentration": "Global oligopoly",
+      "companies": [
+        {
+          "name": "Sunrise Solar Modules Ltd",
+          "ticker": "NSE/BSE: SUNMOD",
+          "exposure": "indirect",
+          "metrics": "Sample position line — feedstock contract",
+          "evidence": "Placeholder evidence — disclosure, with date"
+        }
+      ]
+    },
+    {
+      "id": "cell",
+      "name": "Solar Cells",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Wafer-to-cell conversion; the step where policy support is concentrated and where capacity is being added fastest.",
+      "importDep": "High — wafers and paste",
+      "concentration": "Growing domestic base",
+      "drill": {
+        "slug": "solar-cell-fabrication-india",
+        "label": "Solar Cell Fabrication"
+      },
+      "companies": [
+        {
+          "name": "Bharat Cell Works Ltd",
+          "ticker": "NSE/BSE: BHCELL",
+          "exposure": "direct",
+          "metrics": "Sample position line — line count and efficiency",
+          "evidence": "Placeholder evidence — capacity announcement, with date"
+        },
+        {
+          "name": "Sunrise Solar Modules Ltd",
+          "ticker": "NSE/BSE: SUNMOD",
+          "exposure": "direct",
+          "metrics": "Sample position line — backward integration",
+          "evidence": "Placeholder evidence — investor deck, with date"
+        }
+      ]
+    },
+    {
+      "id": "module",
+      "name": "Modules",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Encapsulation and framing of cells into a sellable panel — the most crowded step, and the one closest to the customer.",
+      "importDep": "Low — cells imported where capacity is short",
+      "concentration": "Fragmented and competitive",
+      "companies": [
+        {
+          "name": "Sunrise Solar Modules Ltd",
+          "ticker": "NSE/BSE: SUNMOD",
+          "exposure": "direct",
+          "metrics": "Sample position line — capacity and exports",
+          "evidence": "Placeholder evidence — results release, with date"
+        }
+      ]
+    },
+    {
+      "id": "inverter",
+      "name": "Inverters & Power Electronics",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "DC-to-AC conversion and grid interface; a power-electronics business rather than a solar one.",
+      "importDep": "Medium — semiconductors",
+      "concentration": "Two domestic OEMs plus imports",
+      "companies": [
+        {
+          "name": "Vidyut Power Systems Ltd",
+          "ticker": "NSE/BSE: VIDYUT",
+          "exposure": "direct",
+          "metrics": "Sample position line — inverter share",
+          "evidence": "Placeholder evidence — annual report, with date"
+        }
+      ]
+    },
+    {
+      "id": "epc",
+      "name": "Plant EPC & Developer Layer",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Engineering, procurement and construction of the plant, and the asset owner who holds the tariff.",
+      "importDep": "Low",
+      "concentration": "Consolidating",
+      "companies": [
+        {
+          "name": "Pinnacle Energy Projects Ltd",
+          "ticker": "NSE/BSE: PINEPC",
+          "exposure": "direct",
+          "metrics": "Sample position line — pipeline and margin",
+          "evidence": "Placeholder evidence — order book note, with date"
+        },
+        {
+          "name": "Yamuna Grid Developers Ltd",
+          "ticker": "NSE/BSE: YAMUNA",
+          "exposure": "conglomerate",
+          "metrics": "Sample position line — operating portfolio",
+          "evidence": "Placeholder evidence — investor presentation, with date"
+        }
+      ]
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "poly",
+        "short": "Polysilicon"
+      },
+      {
+        "id": "cell",
+        "short": "Cell"
+      },
+      {
+        "id": "module",
+        "short": "Module"
+      },
+      {
+        "id": "inverter",
+        "short": "Inverter"
+      },
+      {
+        "id": "epc",
+        "short": "EPC / Dev"
+      }
+    ],
+    "rows": [
+      {
+        "company": "Sunrise Solar Modules Ltd",
+        "ticker": "SUNMOD",
+        "cells": {
+          "poly": "I",
+          "cell": "D",
+          "module": "D",
+          "inverter": "-",
+          "epc": "S"
+        }
+      },
+      {
+        "company": "Bharat Cell Works Ltd",
+        "ticker": "BHCELL",
+        "cells": {
+          "poly": "-",
+          "cell": "D",
+          "module": "S",
+          "inverter": "-",
+          "epc": "-"
+        }
+      },
+      {
+        "company": "Vidyut Power Systems Ltd",
+        "ticker": "VIDYUT",
+        "cells": {
+          "poly": "-",
+          "cell": "-",
+          "module": "-",
+          "inverter": "D",
+          "epc": "I"
+        }
+      },
+      {
+        "company": "Pinnacle Energy Projects Ltd",
+        "ticker": "PINEPC",
+        "cells": {
+          "poly": "-",
+          "cell": "-",
+          "module": "-",
+          "inverter": "-",
+          "epc": "D"
+        }
+      },
+      {
+        "company": "Yamuna Grid Developers Ltd",
+        "ticker": "YAMUNA",
+        "cells": {
+          "poly": "-",
+          "cell": "-",
+          "module": "S",
+          "inverter": "-",
+          "epc": "C"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Polysilicon and wafers",
+      "risk": "The top of the chain is imported, so domestic module capacity runs on imported feedstock and domestic cell capacity runs on imported wafers. Neither is a tariff decision away from being fixed.",
+      "oppTitle": "Integrated wafer-to-module",
+      "opp": "A single integrated chain from wafer to module would capture the tariff advantage at every step instead of only the last one."
+    },
+    {
+      "title": "Silver paste and metallisation",
+      "risk": "Cell metallisation paste is a specialty chemical with few global suppliers, which makes cell economics hostage to a metal price and a supplier list.",
+      "oppTitle": "Copper substitution and domestic paste",
+      "opp": "Copper plating and domestic paste formulation are the two routes that would remove the dependency without losing efficiency."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Module assembly",
+      "share": 26,
+      "note": "Crowded, thin margin"
+    },
+    {
+      "name": "Cell manufacturing",
+      "share": 24
+    },
+    {
+      "name": "EPC and O&M",
+      "share": 22
+    },
+    {
+      "name": "Developer / IPP",
+      "share": 18
+    },
+    {
+      "name": "Polysilicon and wafers",
+      "share": 10,
+      "note": "Leaks to imports",
+      "leaks": true
+    }
+  ],
+  "scores": {
+    "economics": 2,
+    "opportunity": 5,
+    "competitive": 2,
+    "value_chain": 2,
+    "capital": 3,
+    "technology": 3,
+    "cycle": 3,
+    "valuation": 2,
+    "risk": 3
+  },
+  "scoreBasis": {
+    "economics": "Assembly earns a thin conversion margin on imported inputs, so profitability tracks policy rather than capability.",
+    "opportunity": "Deployment growth is the strongest of any industry here; the substitution gap is the investable part.",
+    "competitive": "Module assembly is crowded and globally oversupplied.",
+    "value_chain": "Domestic value add sits at the bottom two steps of a five-step chain.",
+    "capital": "Cell lines are capital-intensive; assembly is not.",
+    "technology": "Cell architecture moves every two years, which resets the qualification race.",
+    "cycle": "Demand is strong but module prices are at a cyclical low.",
+    "valuation": "Priced on capacity announcements rather than on realised margin.",
+    "risk": "Policy and trade measures dominate the risk picture."
+  },
+  "scoreAsOf": "2026-11-12",
+  "footnote": "Sample entry. Replace the copy, figures and mappings with your own research."
+}

@@ -1,0 +1,302 @@
+{
+  "slug": "substation-equipment-india",
+  "title": "Substation Equipment",
+  "scope": "INDIA",
+  "sector": "Power & Electrical Infrastructure",
+  "analysis_date": "2026-11-10",
+  "universe": "NSE / BSE",
+  "depth": "depth-first",
+  "summary": "Drill-down of Power Transmission. Transformers, GIS and AIS switchgear, protection and automation, HVDC terminals and instrument transformers — plus the core-steel, bushing and tap-changer imports behind them. Sample entry.",
+  "derived_from": {
+    "slug": "power-transmission-india",
+    "label": "Power Transmission"
+  },
+  "drill_downs": [
+    {
+      "slug": "ehv-hv-cables-india",
+      "label": "EHV / HV Power Cables"
+    }
+  ],
+  "metrics": [
+    {
+      "val": "4 systems",
+      "label": "Level-0 systems in the tree",
+      "sub": "transformer · switchgear · protection · HVDC",
+      "tone": "gold",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "2 nodes",
+      "label": "Marked as import bottlenecks",
+      "sub": "core steel and bushings",
+      "tone": "high",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "6 companies",
+      "label": "Mapped to at least one node",
+      "sub": "direct and indirect positions",
+      "tone": "default",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "24 mo",
+      "label": "Typical lead time",
+      "sub": "type-tested, engineered to order",
+      "tone": "default",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "Substation equipment is engineered-to-order hardware: nothing is built before the order, everything is type-tested, and the schedule is set by the slowest imported input."
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "Design and type test precede fabrication; utilities approve drawings before steel is cut.",
+        "Windings, core stacking, tanking and factory tests run in sequence, not in parallel.",
+        "Protection and automation is software-heavy and increasingly specified as a package."
+      ]
+    },
+    {
+      "h": "Import dependencies",
+      "bullets": [
+        "Core steel, bushings, tap changers and pressboard are the recurring imports.",
+        "Each one maps to a domestic substitution candidate one tier down."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  L0[\"<b>Level 0</b><br/>Substation Equipment<br/>(India)\"]\n  L0 --> A[\"A · Transformers\"]\n  L0 --> B[\"B · Switchgear\"]\n  L0 --> C[\"C · Protection & Automation\"]\n  A --> A1[\"Sub-assembly\"]\n  A --> A2[\"Process step\"]\n  B --> B1[\"Sub-assembly\"]\n  B --> B2[\"Process step\"]\n  C --> C1[\"Sub-assembly\"]\n  C --> C2[\"Process step\"]\n  classDef high fill:#c0392b,stroke:#8e2b20,color:#fff,stroke-width:2px;\n  classDef med fill:#d4a73a,stroke:#a37f22,color:#241a05;\n  classDef root fill:#1e4e8c,stroke:#12335c,color:#fff,stroke-width:2px;\n  classDef leaf fill:#eef2f7,stroke:#9db4cc,color:#12335c,stroke-width:1px;\n  class L0 root;\n  class A,B high;\n  class C med;\n  class A1,A2,B1,B2,C1,C2 leaf;",
+  "ladder": [
+    {
+      "tier": "Tier 4 · Raw",
+      "body": "**Core steel** · copper · insulating oil · porcelain · pressboard",
+      "suppliers": "Sample: domestic steel mill, non-ferrous producer"
+    },
+    {
+      "tier": "Tier 3 · Specialty",
+      "body": "**Bushings** · tap changers · winding wire · gaskets",
+      "suppliers": "Sample: two specialist importers, one domestic entrant"
+    },
+    {
+      "tier": "Tier 2 · Component",
+      "body": "**Power transformers** · reactors · GIS bays · breakers",
+      "suppliers": "Sample: three qualified OEMs"
+    },
+    {
+      "tier": "Tier 1 · System & EPC",
+      "body": "**Substation packages** · protection schemes · commissioning",
+      "suppliers": "Sample: EPC contractors and the utility"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "txfr",
+      "name": "Power Transformers & Reactors",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Voltage transformation at the grid interface; the longest-lead item on any substation package.",
+      "importDep": "Partial — core steel and bushings",
+      "concentration": "Oligopoly",
+      "companies": [
+        {
+          "name": "Apex Transformers Ltd",
+          "ticker": "NSE/BSE: APEXTR",
+          "exposure": "direct",
+          "metrics": "Sample position line — backlog and capacity",
+          "evidence": "Placeholder evidence — results release, with date"
+        },
+        {
+          "name": "Meridian Switchgear Ltd",
+          "ticker": "NSE/BSE: MERID",
+          "exposure": "indirect",
+          "metrics": "Sample position line — component supply",
+          "evidence": "Placeholder evidence — disclosure, with date"
+        }
+      ]
+    },
+    {
+      "id": "gis",
+      "name": "GIS / AIS Switchgear",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Switching and fault clearing; gas-insulated where the footprint is constrained.",
+      "importDep": "Partial — interrupters",
+      "concentration": "Three OEMs",
+      "companies": [
+        {
+          "name": "Meridian Switchgear Ltd",
+          "ticker": "NSE/BSE: MERID",
+          "exposure": "direct",
+          "metrics": "Sample position line — GIS order share",
+          "evidence": "Placeholder evidence — investor deck, with date"
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "name": "Protection, Automation & SCADA",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Relays, substation automation and remote telemetry — the layer that decides how fast a fault is cleared.",
+      "importDep": "Medium — relays and firmware",
+      "concentration": "Two global vendors plus local integrators",
+      "companies": [
+        {
+          "name": "Vidyut Power Systems Ltd",
+          "ticker": "NSE/BSE: VIDYUT",
+          "exposure": "direct",
+          "metrics": "Sample position line — automation share",
+          "evidence": "Placeholder evidence — annual report, with date"
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "name": "Core Steel, Bushings & Tap Changers",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The imported sub-components that gate transformer output; none is available domestically at scale.",
+      "importDep": "High",
+      "concentration": "Global oligopoly",
+      "companies": [
+        {
+          "name": "Taranga Conductors Ltd",
+          "ticker": "NSE/BSE: TARANG",
+          "exposure": "supplier",
+          "metrics": "Sample position line — material processing",
+          "evidence": "Placeholder evidence — filing, with date"
+        }
+      ]
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "txfr",
+        "short": "Txfr"
+      },
+      {
+        "id": "gis",
+        "short": "GIS/AIS"
+      },
+      {
+        "id": "protection",
+        "short": "Protection"
+      },
+      {
+        "id": "core",
+        "short": "Core steel"
+      }
+    ],
+    "rows": [
+      {
+        "company": "Apex Transformers Ltd",
+        "ticker": "APEXTR",
+        "cells": {
+          "txfr": "D",
+          "gis": "-",
+          "protection": "-",
+          "core": "S"
+        }
+      },
+      {
+        "company": "Meridian Switchgear Ltd",
+        "ticker": "MERID",
+        "cells": {
+          "txfr": "I",
+          "gis": "D",
+          "protection": "I",
+          "core": "-"
+        }
+      },
+      {
+        "company": "Vidyut Power Systems Ltd",
+        "ticker": "VIDYUT",
+        "cells": {
+          "txfr": "-",
+          "gis": "I",
+          "protection": "D",
+          "core": "-"
+        }
+      },
+      {
+        "company": "Taranga Conductors Ltd",
+        "ticker": "TARANG",
+        "cells": {
+          "txfr": "-",
+          "gis": "-",
+          "protection": "-",
+          "core": "S"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Core steel",
+      "risk": "Transformer output is gated by imported grain-oriented steel; any duty or freight shock lands on schedules with no domestic fallback at volume.",
+      "oppTitle": "Domestic core-steel line",
+      "opp": "One domestic producer would absorb the entire duty benefit and unlock the transformer backlog."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Transformer OEM",
+      "share": 40,
+      "note": "Pricing power concentrated here"
+    },
+    {
+      "name": "Switchgear OEM",
+      "share": 28
+    },
+    {
+      "name": "Protection & automation",
+      "share": 18
+    },
+    {
+      "name": "Core steel and bushings",
+      "share": 14,
+      "note": "Leaks to imports",
+      "leaks": true
+    }
+  ],
+  "scores": {
+    "economics": 4,
+    "opportunity": 4,
+    "competitive": 3,
+    "value_chain": 4,
+    "capital": 3,
+    "technology": 3,
+    "cycle": 4,
+    "valuation": 3,
+    "risk": 4
+  },
+  "scoreBasis": {
+    "economics": "Order books and lead times support price, with margin carried by the transformer node.",
+    "opportunity": "Substation spend follows line spend with a lag, so the pipeline is already visible.",
+    "competitive": "Three qualified OEMs keep competition contained at the top voltage class.",
+    "value_chain": "Most of the bill of materials is domestic; the imported sub-components carry the margin risk.",
+    "capital": "Moderate, largely self-funded capacity expansion.",
+    "technology": "Mature technology with incremental moves to higher voltage and digital substations.",
+    "cycle": "Late-cycle strength: orders booked, capacity tight.",
+    "valuation": "Valued for the backlog rather than for structural growth.",
+    "risk": "Policy-backed demand and long contracts, with import dependency as the main exposure."
+  },
+  "scoreAsOf": "2026-11-10",
+  "footnote": "Sample entry. Replace the copy, figures and mappings with your own research."
+}

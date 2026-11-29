@@ -1,0 +1,349 @@
+{
+  "slug": "battery-energy-storage-india",
+  "title": "Battery Energy Storage (BESS)",
+  "scope": "INDIA",
+  "sector": "Renewable Energy",
+  "analysis_date": "2026-11-14",
+  "universe": "NSE / BSE",
+  "interest": "investment research",
+  "depth": "depth-first",
+  "summary": "Grid-scale battery energy storage — cells and cell materials, modules and packs, battery management, power conversion, energy management, thermal and fire safety, containers, grid interface, EPC and the developer layer. Sample entry.",
+  "derived_from": null,
+  "drill_downs": [],
+  "metrics": [
+    {
+      "val": "4 systems",
+      "label": "Cell · pack · conversion · controls",
+      "sub": "the cell is the whole cost story",
+      "tone": "gold",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "2 nodes",
+      "label": "Marked as import bottlenecks",
+      "sub": "cells and battery management",
+      "tone": "high",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "5 companies",
+      "label": "Mapped to at least one node",
+      "sub": "integrators and one cell entrant",
+      "tone": "default",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    },
+    {
+      "val": "1 gap",
+      "label": "No domestic cell capacity at scale",
+      "sub": "assembly only",
+      "tone": "default",
+      "bullets": [
+        "Placeholder evidence bullet — replace with the source, scope and date behind this number."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "Storage is a systems-integration industry in India: containers are assembled and controls are written locally, while the cells inside them arrive from a handful of global makers."
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "Cells are binned and assembled into modules, then into racks inside a container.",
+        "Battery management, power conversion and energy management are three separate control layers.",
+        "Thermal management and fire suppression are safety-critical and increasingly regulated."
+      ]
+    },
+    {
+      "h": "Import dependencies",
+      "bullets": [
+        "Cells, separators, electrolyte and semiconductor devices are imported.",
+        "Balance of system — containers, HVAC, switchgear — is domestic."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  L0[\"<b>Level 0</b><br/>Battery Energy Storage<br/>(India)\"]\n  L0 --> A[\"A · Cells & Modules\"]\n  L0 --> B[\"B · Conversion & Controls\"]\n  L0 --> C[\"C · Container & Grid Interface\"]\n  A --> A1[\"Sub-assembly\"]\n  A --> A2[\"Process step\"]\n  B --> B1[\"Sub-assembly\"]\n  B --> B2[\"Process step\"]\n  C --> C1[\"Sub-assembly\"]\n  C --> C2[\"Process step\"]\n  classDef high fill:#c0392b,stroke:#8e2b20,color:#fff,stroke-width:2px;\n  classDef med fill:#d4a73a,stroke:#a37f22,color:#241a05;\n  classDef root fill:#1e4e8c,stroke:#12335c,color:#fff,stroke-width:2px;\n  classDef leaf fill:#eef2f7,stroke:#9db4cc,color:#12335c,stroke-width:1px;\n  class L0 root;\n  class A,B high;\n  class C med;\n  class A1,A2,B1,B2,C1,C2 leaf;",
+  "ladder": [
+    {
+      "tier": "Tier 4 · Raw",
+      "body": "**Lithium** · nickel · cobalt · graphite · electrolyte salts",
+      "suppliers": "Sample: refiners and importers"
+    },
+    {
+      "tier": "Tier 3 · Specialty",
+      "body": "**Cathode / anode** · separator · electrolyte · semiconductor devices",
+      "suppliers": "Sample: two cell-material importers"
+    },
+    {
+      "tier": "Tier 2 · Component",
+      "body": "**Cells** · modules · packs · PCS · BMS",
+      "suppliers": "Sample: one domestic cell entrant, two integrators"
+    },
+    {
+      "tier": "Tier 1 · System & EPC",
+      "body": "**Containers** · plant EPC · O&M · developer",
+      "suppliers": "Sample: EPC contractors and IPPs"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "cells",
+      "name": "Li-ion Cells",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The electrochemical core; the single largest cost line and the one with no domestic capacity at scale.",
+      "importDep": "High",
+      "concentration": "Global oligopoly",
+      "companies": [
+        {
+          "name": "Chakra Energy Storage Ltd",
+          "ticker": "NSE/BSE: CHAKRA",
+          "exposure": "direct",
+          "metrics": "Sample position line — cell line status",
+          "evidence": "Placeholder evidence — capacity note, with date"
+        }
+      ]
+    },
+    {
+      "id": "pack",
+      "name": "Modules, Packs & BMS",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Cell binning, module assembly and the battery management system that keeps the pack inside its safe operating window.",
+      "importDep": "Medium — semiconductors",
+      "concentration": "Two domestic integrators",
+      "companies": [
+        {
+          "name": "Chakra Energy Storage Ltd",
+          "ticker": "NSE/BSE: CHAKRA",
+          "exposure": "direct",
+          "metrics": "Sample position line — pack capacity",
+          "evidence": "Placeholder evidence — results release, with date"
+        },
+        {
+          "name": "Vidyut Power Systems Ltd",
+          "ticker": "NSE/BSE: VIDYUT",
+          "exposure": "indirect",
+          "metrics": "Sample position line — BMS electronics",
+          "evidence": "Placeholder evidence — disclosure, with date"
+        }
+      ]
+    },
+    {
+      "id": "pcs",
+      "name": "Power Conversion System",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Bidirectional AC-DC conversion; a power-electronics business that shares its supply chain with solar inverters.",
+      "importDep": "Medium",
+      "concentration": "Two OEMs plus imports",
+      "companies": [
+        {
+          "name": "Vidyut Power Systems Ltd",
+          "ticker": "NSE/BSE: VIDYUT",
+          "exposure": "direct",
+          "metrics": "Sample position line — PCS share",
+          "evidence": "Placeholder evidence — annual report, with date"
+        }
+      ]
+    },
+    {
+      "id": "container",
+      "name": "Containers, Thermal & Fire Safety",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Enclosure, cooling and suppression — domestic fabrication work that carries the safety case.",
+      "importDep": "Low",
+      "concentration": "Fragmented",
+      "companies": [
+        {
+          "name": "Deccan Towers & Structures Ltd",
+          "ticker": "NSE/BSE: DECCTW",
+          "exposure": "supplier",
+          "metrics": "Sample position line — enclosure fabrication",
+          "evidence": "Placeholder evidence — filing, with date"
+        }
+      ]
+    },
+    {
+      "id": "epc",
+      "name": "Plant EPC & Developer",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Integration, commissioning and the asset owner who earns the storage tariff.",
+      "importDep": "Low",
+      "concentration": "Consolidating",
+      "companies": [
+        {
+          "name": "Pinnacle Energy Projects Ltd",
+          "ticker": "NSE/BSE: PINEPC",
+          "exposure": "direct",
+          "metrics": "Sample position line — pipeline",
+          "evidence": "Placeholder evidence — order book note, with date"
+        },
+        {
+          "name": "Yamuna Grid Developers Ltd",
+          "ticker": "NSE/BSE: YAMUNA",
+          "exposure": "direct",
+          "metrics": "Sample position line — operating assets",
+          "evidence": "Placeholder evidence — investor presentation, with date"
+        }
+      ]
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "cells",
+        "short": "Cells"
+      },
+      {
+        "id": "pack",
+        "short": "Pack / BMS"
+      },
+      {
+        "id": "pcs",
+        "short": "PCS"
+      },
+      {
+        "id": "container",
+        "short": "Container"
+      },
+      {
+        "id": "epc",
+        "short": "EPC / Dev"
+      }
+    ],
+    "rows": [
+      {
+        "company": "Chakra Energy Storage Ltd",
+        "ticker": "CHAKRA",
+        "cells": {
+          "cells": "D",
+          "pack": "D",
+          "pcs": "-",
+          "container": "-",
+          "epc": "S"
+        }
+      },
+      {
+        "company": "Vidyut Power Systems Ltd",
+        "ticker": "VIDYUT",
+        "cells": {
+          "cells": "-",
+          "pack": "I",
+          "pcs": "D",
+          "container": "-",
+          "epc": "-"
+        }
+      },
+      {
+        "company": "Deccan Towers & Structures Ltd",
+        "ticker": "DECCTW",
+        "cells": {
+          "cells": "-",
+          "pack": "-",
+          "pcs": "-",
+          "container": "D",
+          "epc": "S"
+        }
+      },
+      {
+        "company": "Pinnacle Energy Projects Ltd",
+        "ticker": "PINEPC",
+        "cells": {
+          "cells": "-",
+          "pack": "-",
+          "pcs": "-",
+          "container": "S",
+          "epc": "D"
+        }
+      },
+      {
+        "company": "Yamuna Grid Developers Ltd",
+        "ticker": "YAMUNA",
+        "cells": {
+          "cells": "S",
+          "pack": "S",
+          "pcs": "-",
+          "container": "-",
+          "epc": "C"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Li-ion cells",
+      "risk": "Every storage project is priced off an imported cell, so a supply or freight shock moves the whole project economics at once.",
+      "oppTitle": "Domestic cell capacity",
+      "opp": "One domestic cell line would convert an import bill into a manufacturing pool, and is the stated target of the incentive scheme."
+    },
+    {
+      "title": "Battery management electronics",
+      "risk": "The control electronics that carry the safety case are imported, which makes certification and warranty a foreign-supplier dependency.",
+      "oppTitle": "Domestic BMS design",
+      "opp": "BMS firmware and board design is a software-led entry point with a lower capital bar than cells."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Cell supply",
+      "share": 44,
+      "note": "Leaks to imports",
+      "leaks": true
+    },
+    {
+      "name": "Integration and EPC",
+      "share": 26
+    },
+    {
+      "name": "Power conversion",
+      "share": 14
+    },
+    {
+      "name": "Developer / asset owner",
+      "share": 10
+    },
+    {
+      "name": "Containers and thermal",
+      "share": 6
+    }
+  ],
+  "scores": {
+    "economics": 2,
+    "opportunity": 5,
+    "competitive": 3,
+    "value_chain": 2,
+    "capital": 3,
+    "technology": 3,
+    "cycle": 4,
+    "valuation": 2,
+    "risk": 3
+  },
+  "scoreBasis": {
+    "economics": "Integrators earn a systems margin on an imported cell, so returns track cell prices.",
+    "opportunity": "Storage tenders are growing faster than any other part of the power chain.",
+    "competitive": "Few qualified integrators, but no proprietary technology.",
+    "value_chain": "Almost half the value pool is imported.",
+    "capital": "Cell lines are capital-heavy; integration is not.",
+    "technology": "Cell chemistry is set globally; the local edge is integration and controls.",
+    "cycle": "Early in the deployment curve.",
+    "valuation": "Priced on order pipeline.",
+    "risk": "Safety, warranty and supply concentration."
+  },
+  "scoreAsOf": "2026-11-14",
+  "footnote": "Sample entry. Replace the copy, figures and mappings with your own research."
+}

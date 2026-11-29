@@ -1,0 +1,21 @@
+{
+  "categories": [
+    { "id": "economics",   "name": "Industry economics & value creation",     "weight": 0.20, "lens": "structural" },
+    { "id": "opportunity", "name": "Market opportunity & structural growth",   "weight": 0.15, "lens": "structural" },
+    { "id": "competitive", "name": "Competitive structure & moat",             "weight": 0.15, "lens": "structural" },
+    { "id": "value_chain", "name": "Value-chain position & bottlenecks",       "weight": 0.10, "lens": "structural" },
+    { "id": "capital",     "name": "Capital intensity & financial quality",    "weight": 0.05, "lens": "structural" },
+    { "id": "technology",  "name": "Technology & innovation",                  "weight": 0.05, "lens": "structural" },
+    { "id": "cycle",       "name": "Current opportunity & cycle position",     "weight": 0.15, "lens": "current" },
+    { "id": "valuation",   "name": "Valuation & market expectations",          "weight": 0.15, "lens": "current" }
+  ],
+  "risk": { "id": "risk", "name": "Risk & resilience (5 = lowest risk)" },
+  "scale": {
+    "1": "Very unattractive — materially adverse or unsupported by evidence",
+    "2": "Below average — weak outlook or economics",
+    "3": "Mixed / average — balanced evidence or material uncertainty",
+    "4": "Attractive — strong evidence of favourable economics",
+    "5": "Highly attractive — exceptional, durable advantage"
+  },
+  "overall": { "structural": 0.65, "current": 0.35 }
+}
