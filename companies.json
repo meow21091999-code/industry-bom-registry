@@ -1,13 +1,13 @@
 {
  "registry": "Industry BOM Registry",
  "description": "Company index. Every company mentioned across the registry, the industries it appears in, and its position (exposure) in each. DERIVED from the entry pages by tools/build-companies.mjs — regenerate on every publish, never hand-edit.",
- "generated": "2026-11-18",
+ "generated": "2026-11-29",
  "counts": {
-  "companies": 546,
-  "industries": 86,
-  "mappings": 2792,
-  "multi_industry": 280,
-  "rank_changes": 1
+  "companies": 550,
+  "industries": 87,
+  "mappings": 2824,
+  "multi_industry": 285,
+  "rank_changes": 433
  },
  "companies": [
   {
@@ -1585,6 +1585,286 @@
    "rank_change": 0
   },
   {
+   "name": "Kaynes Technology India",
+   "ticker": "NSE/BSE: KAYNES",
+   "symbol": "KAYNES",
+   "industries_count": 19,
+   "direct_count": 11,
+   "nodes_count": 35,
+   "industries": [
+    {
+     "name": "Cryocooler (India)",
+     "slug": "cryocooler-india",
+     "positions": [
+      {
+       "exposure": "conglomerate",
+       "nodes": [
+        "Precision machining & EMS"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India 6G (IMT-2030)",
+     "slug": "6g-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "EMS, PCB & Enclosure / Power"
+       ]
+      },
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "RAN & Modem Silicon (RFIC / SoC / FPGA)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Battery Management Systems (BMS)",
+     "slug": "battery-management-system-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Domestic Silicon Path (OSAT)",
+        "PCB, Laminate & SMT Assembly"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Chip Design & IP",
+     "slug": "chip-design-ip-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "ATE Test & Silicon Validation",
+        "OSAT & Advanced Packaging"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Data Centres & AI-Compute",
+     "slug": "data-centre-ai-compute-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "AI Servers & GPU Systems"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Data-Centre Liquid Cooling",
+     "slug": "data-centre-liquid-cooling-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "AI Servers (Liquid-Ready)",
+        "Immersion Tanks & Immersion-Ready IT"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Electrical & Electronic Equipment",
+     "slug": "electrical-electronic-equipment-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Electronics Manufacturing Services (EMS/ODM)",
+        "PCBs (Multi-layer, HDI, Flex)",
+        "Power Electronics & Semiconductors (OSAT)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India EMS / ODM",
+     "slug": "ems-electronics-manufacturing-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Bare PCB (multi-layer / HDI)",
+        "Camera modules",
+        "EMS / ODM system assembly & box-build",
+        "PCBA / SMT assembly"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India EV Powertrain & Traction Systems",
+     "slug": "ev-powertrain-traction-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Inverter PCBA, SMT & Firmware Flashing"
+       ]
+      },
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Power Module (IGBT / SiC)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "SMT Assembly & Electronics Manufacturing Services"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Mobile Handsets & Accessories",
+     "slug": "mobile-handsets-accessories-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "PCB & PCBA (SMT)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India PCB & Electronic Components",
+     "slug": "pcb-electronic-components-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "PCBA / SMT assembly (adjacent)"
+       ]
+      },
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "Multi-layer PCB (&ge;6 layers)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India PCS & Power Semiconductors",
+     "slug": "power-conversion-system-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "Power-module OSAT & Device Fab"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Power Semiconductors & OSAT",
+     "slug": "power-semiconductor-osat-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Back-end OSAT / ATMP (assembly, packaging, test)",
+        "Power module assembly",
+        "Test & qualification (AEC-Q, IATF 16949)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Room AC & White-Goods Components",
+     "slug": "room-ac-white-goods-components-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Bare PCB & PCB Assembly"
+       ]
+      },
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "PCBA, Control Assemblies & Remotes",
+        "Semiconductors (IPM, MCU, Gate Drivers)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Smart Meters",
+     "slug": "smart-meters-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Meter OEM / smart-meter manufacturing"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Solid State Transformer",
+     "slug": "solid-state-transformer-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "SiC Power Modules & Gate Drive"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Telecom Chipsets",
+     "slug": "telecom-chipsets-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "OSAT / Advanced Packaging",
+        "Test, Marking & Certification"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Quantum Computing (India)",
+     "slug": "quantum-computing-india",
+     "positions": [
+      {
+       "exposure": "conglomerate",
+       "nodes": [
+        "Fab, cleanroom & process equipment"
+       ]
+      }
+     ]
+    }
+   ],
+   "also_known_as": [
+    "Kaynes Technology"
+   ],
+   "rank": 5,
+   "previous_rank": 6,
+   "rank_change": 1
+  },
+  {
    "name": "Bharat Electronics",
    "ticker": "NSE/BSE: BEL",
    "symbol": "BEL",
@@ -1902,277 +2182,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 5,
-   "previous_rank": 5,
-   "rank_change": 0
-  },
-  {
-   "name": "Kaynes Technology India",
-   "ticker": "NSE/BSE: KAYNES",
-   "symbol": "KAYNES",
-   "industries_count": 18,
-   "direct_count": 11,
-   "nodes_count": 34,
-   "industries": [
-    {
-     "name": "Cryocooler (India)",
-     "slug": "cryocooler-india",
-     "positions": [
-      {
-       "exposure": "conglomerate",
-       "nodes": [
-        "Precision machining & EMS"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India 6G (IMT-2030)",
-     "slug": "6g-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "EMS, PCB & Enclosure / Power"
-       ]
-      },
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "RAN & Modem Silicon (RFIC / SoC / FPGA)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Battery Management Systems (BMS)",
-     "slug": "battery-management-system-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Domestic Silicon Path (OSAT)",
-        "PCB, Laminate & SMT Assembly"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Chip Design & IP",
-     "slug": "chip-design-ip-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "ATE Test & Silicon Validation",
-        "OSAT & Advanced Packaging"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Data Centres & AI-Compute",
-     "slug": "data-centre-ai-compute-india",
-     "positions": [
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "AI Servers & GPU Systems"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Data-Centre Liquid Cooling",
-     "slug": "data-centre-liquid-cooling-india",
-     "positions": [
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "AI Servers (Liquid-Ready)",
-        "Immersion Tanks & Immersion-Ready IT"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Electrical & Electronic Equipment",
-     "slug": "electrical-electronic-equipment-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Electronics Manufacturing Services (EMS/ODM)",
-        "PCBs (Multi-layer, HDI, Flex)",
-        "Power Electronics & Semiconductors (OSAT)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India EMS / ODM",
-     "slug": "ems-electronics-manufacturing-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Bare PCB (multi-layer / HDI)",
-        "Camera modules",
-        "EMS / ODM system assembly & box-build",
-        "PCBA / SMT assembly"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India EV Powertrain & Traction Systems",
-     "slug": "ev-powertrain-traction-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Inverter PCBA, SMT & Firmware Flashing"
-       ]
-      },
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Power Module (IGBT / SiC)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Mobile Handsets & Accessories",
-     "slug": "mobile-handsets-accessories-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "PCB & PCBA (SMT)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India PCB & Electronic Components",
-     "slug": "pcb-electronic-components-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "PCBA / SMT assembly (adjacent)"
-       ]
-      },
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "Multi-layer PCB (&ge;6 layers)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India PCS & Power Semiconductors",
-     "slug": "power-conversion-system-india",
-     "positions": [
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "Power-module OSAT & Device Fab"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Power Semiconductors & OSAT",
-     "slug": "power-semiconductor-osat-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Back-end OSAT / ATMP (assembly, packaging, test)",
-        "Power module assembly",
-        "Test & qualification (AEC-Q, IATF 16949)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Room AC & White-Goods Components",
-     "slug": "room-ac-white-goods-components-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Bare PCB & PCB Assembly"
-       ]
-      },
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "PCBA, Control Assemblies & Remotes",
-        "Semiconductors (IPM, MCU, Gate Drivers)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Smart Meters",
-     "slug": "smart-meters-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Meter OEM / smart-meter manufacturing"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Solid State Transformer",
-     "slug": "solid-state-transformer-india",
-     "positions": [
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "SiC Power Modules & Gate Drive"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Telecom Chipsets",
-     "slug": "telecom-chipsets-india",
-     "positions": [
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "OSAT / Advanced Packaging",
-        "Test, Marking & Certification"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Quantum Computing (India)",
-     "slug": "quantum-computing-india",
-     "positions": [
-      {
-       "exposure": "conglomerate",
-       "nodes": [
-        "Fab, cleanroom & process equipment"
-       ]
-      }
-     ]
-    }
-   ],
-   "also_known_as": [
-    "Kaynes Technology"
-   ],
    "rank": 6,
-   "previous_rank": 6,
-   "rank_change": 0
+   "previous_rank": 5,
+   "rank_change": -1
   },
   {
    "name": "ABB India",
@@ -2410,6 +2422,219 @@
    "rank_change": 0
   },
   {
+   "name": "Hindalco Industries",
+   "ticker": "NSE/BSE: HINDALCO",
+   "symbol": "HINDALCO",
+   "industries_count": 16,
+   "direct_count": 2,
+   "nodes_count": 21,
+   "industries": [
+    {
+     "name": "India Aircraft MRO & Civil Aerospace Components",
+     "slug": "aircraft-mro-civil-aerospace-india",
+     "positions": [
+      {
+       "exposure": "conglomerate",
+       "nodes": [
+        "Materials — Titanium, Superalloys, Aluminium, Composites"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Ammunition & Cartridges",
+     "slug": "ammunition-cartridges-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Cartridge Brass, Cups & Bullet Jackets"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Data-Centre Liquid Cooling",
+     "slug": "data-centre-liquid-cooling-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Cold Plates & Direct-to-Chip Manifolds",
+        "Copper, Aluminium & Stainless Steel"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India EHV / HV Power Cables",
+     "slug": "ehv-hv-cables-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Aluminium conductor",
+        "Conductor system",
+        "Copper conductor",
+        "Metallic screen & moisture barrier"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Electrical & Electronic Equipment",
+     "slug": "electrical-electronic-equipment-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Copper, Aluminium & Industrial Gases"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India EV Powertrain & Traction Systems",
+     "slug": "ev-powertrain-traction-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Windings — Enamelled Copper Wire"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Green Ammonia",
+     "slug": "green-ammonia-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Critical materials & consumables"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Heat Sinks, Housings & Aluminium Die-Casting"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Li-ion Cell Manufacturing",
+     "slug": "li-ion-cell-manufacturing-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Foils & Cell Casing"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Mobile Handsets & Accessories",
+     "slug": "mobile-handsets-accessories-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Enclosure, Mechanics & Die-Cuts"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India PCB & Electronic Components",
+     "slug": "pcb-electronic-components-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Copper foil & glass fabric"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Power Semiconductors & OSAT",
+     "slug": "power-semiconductor-osat-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "Packaging materials (leadframe, bond wire, EMC, die attach)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Railway",
+     "slug": "railway-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Steel, aluminium & the machinery base"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Room AC & White-Goods Components",
+     "slug": "room-ac-white-goods-components-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Aluminium Fin Stock, Foil & Sheet",
+        "Inner-Grooved Copper Tube (IGT)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Small Modular Reactor",
+     "slug": "smr-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "Private BSR / Captive-Power Developers (demand layer)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "Semiconductor Equipment & Materials · India",
+     "slug": "semiconductor-equipment-materials-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "Packaging materials (leadframe, bond wire, EMC, substrate)"
+       ]
+      }
+     ]
+    }
+   ],
+   "also_known_as": [
+    "Hindalco"
+   ],
+   "rank": 8,
+   "previous_rank": 10,
+   "rank_change": 2
+  },
+  {
    "name": "Hitachi Energy India",
    "ticker": "NSE/BSE: POWERINDIA",
    "symbol": "POWERINDIA",
@@ -2641,9 +2866,247 @@
     }
    ],
    "also_known_as": [],
-   "rank": 8,
+   "rank": 9,
    "previous_rank": 8,
-   "rank_change": 0
+   "rank_change": -1
+  },
+  {
+   "name": "Dixon Technologies (Dixon Electro Appliances)",
+   "ticker": "NSE/BSE: DIXON",
+   "symbol": "DIXON",
+   "industries_count": 15,
+   "direct_count": 11,
+   "nodes_count": 32,
+   "industries": [
+    {
+     "name": "India 5G / 4G RAN",
+     "slug": "5g-ran-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Baseband Unit (BBU / O-DU + O-CU)",
+        "O-RAN Software (RIC / SMO / vRAN)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India 6G (IMT-2030)",
+     "slug": "6g-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "EMS, PCB & Enclosure / Power"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Battery Management Systems (BMS)",
+     "slug": "battery-management-system-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "PCB, Laminate & SMT Assembly"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Data Centres & AI-Compute",
+     "slug": "data-centre-ai-compute-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Racks, PDUs & Networking / Optics"
+       ]
+      },
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "AI Servers & GPU Systems"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Data-Centre Liquid Cooling",
+     "slug": "data-centre-liquid-cooling-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "AI Servers (Liquid-Ready)",
+        "Immersion Tanks & Immersion-Ready IT"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Display Manufacturing",
+     "slug": "display-manufacturing-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Display module assembly (LCM)"
+       ]
+      },
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "Automotive display modules"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Electrical & Electronic Equipment",
+     "slug": "electrical-electronic-equipment-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Consumer Electronics & White Goods",
+        "Electronics Manufacturing Services (EMS/ODM)",
+        "Lighting & LED Luminaires",
+        "PCBs (Multi-layer, HDI, Flex)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India EMS / ODM",
+     "slug": "ems-electronics-manufacturing-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Display modules",
+        "EMS / ODM system assembly & box-build"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India EV Powertrain & Traction Systems",
+     "slug": "ev-powertrain-traction-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "Inverter PCBA, SMT & Firmware Flashing"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Finished LED Lamps & Luminaires (OEM / brand)",
+        "SMT Assembly & Electronics Manufacturing Services"
+       ]
+      },
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "MCPCB, Laminate & PCB"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Mobile Handsets & Accessories",
+     "slug": "mobile-handsets-accessories-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Accessories & Wearables / Hearables",
+        "Camera Module",
+        "Display & Touch Module",
+        "Final Assembly / EMS (ODM)",
+        "PCB & PCBA (SMT)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Optical Transceivers",
+     "slug": "optical-transceivers-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Pluggable Module Integration & Assembly"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India PCB & Electronic Components",
+     "slug": "pcb-electronic-components-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "PCBA / SMT assembly (adjacent)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Room AC & White-Goods Components",
+     "slug": "room-ac-white-goods-components-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Bare PCB & PCB Assembly",
+        "PCBA, Control Assemblies & Remotes"
+       ]
+      },
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "Displays, Sensors & Remotes"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Telecom",
+     "slug": "telecom-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Optical Transceivers & Modules"
+       ]
+      },
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "5G / 4G RAN — Base Stations & Radios"
+       ]
+      }
+     ]
+    }
+   ],
+   "also_known_as": [
+    "Dixon Technologies"
+   ],
+   "rank": 10,
+   "previous_rank": 12,
+   "rank_change": 2
   },
   {
    "name": "Data Patterns (India)",
@@ -2874,210 +3337,9 @@
    "also_known_as": [
     "Data Patterns"
    ],
-   "rank": 9,
+   "rank": 11,
    "previous_rank": 9,
-   "rank_change": 0
-  },
-  {
-   "name": "Hindalco Industries",
-   "ticker": "NSE/BSE: HINDALCO",
-   "symbol": "HINDALCO",
-   "industries_count": 15,
-   "direct_count": 2,
-   "nodes_count": 20,
-   "industries": [
-    {
-     "name": "India Aircraft MRO & Civil Aerospace Components",
-     "slug": "aircraft-mro-civil-aerospace-india",
-     "positions": [
-      {
-       "exposure": "conglomerate",
-       "nodes": [
-        "Materials — Titanium, Superalloys, Aluminium, Composites"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Ammunition & Cartridges",
-     "slug": "ammunition-cartridges-india",
-     "positions": [
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Cartridge Brass, Cups & Bullet Jackets"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Data-Centre Liquid Cooling",
-     "slug": "data-centre-liquid-cooling-india",
-     "positions": [
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Cold Plates & Direct-to-Chip Manifolds",
-        "Copper, Aluminium & Stainless Steel"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India EHV / HV Power Cables",
-     "slug": "ehv-hv-cables-india",
-     "positions": [
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Aluminium conductor",
-        "Conductor system",
-        "Copper conductor",
-        "Metallic screen & moisture barrier"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Electrical & Electronic Equipment",
-     "slug": "electrical-electronic-equipment-india",
-     "positions": [
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Copper, Aluminium & Industrial Gases"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India EV Powertrain & Traction Systems",
-     "slug": "ev-powertrain-traction-india",
-     "positions": [
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Windings — Enamelled Copper Wire"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Green Ammonia",
-     "slug": "green-ammonia-india",
-     "positions": [
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Critical materials & consumables"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Li-ion Cell Manufacturing",
-     "slug": "li-ion-cell-manufacturing-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Foils & Cell Casing"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Mobile Handsets & Accessories",
-     "slug": "mobile-handsets-accessories-india",
-     "positions": [
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Enclosure, Mechanics & Die-Cuts"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India PCB & Electronic Components",
-     "slug": "pcb-electronic-components-india",
-     "positions": [
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Copper foil & glass fabric"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Power Semiconductors & OSAT",
-     "slug": "power-semiconductor-osat-india",
-     "positions": [
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "Packaging materials (leadframe, bond wire, EMC, die attach)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Railway",
-     "slug": "railway-india",
-     "positions": [
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Steel, aluminium & the machinery base"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Room AC & White-Goods Components",
-     "slug": "room-ac-white-goods-components-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Aluminium Fin Stock, Foil & Sheet",
-        "Inner-Grooved Copper Tube (IGT)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Small Modular Reactor",
-     "slug": "smr-india",
-     "positions": [
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "Private BSR / Captive-Power Developers (demand layer)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "Semiconductor Equipment & Materials · India",
-     "slug": "semiconductor-equipment-materials-india",
-     "positions": [
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "Packaging materials (leadframe, bond wire, EMC, substrate)"
-       ]
-      }
-     ]
-    }
-   ],
-   "also_known_as": [
-    "Hindalco"
-   ],
-   "rank": 10,
-   "previous_rank": 10,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Mishra Dhatu Nigam (MIDHANI)",
@@ -3312,228 +3574,9 @@
     "MIDHANI",
     "Mishra Dhatu Nigam"
    ],
-   "rank": 11,
-   "previous_rank": 11,
-   "rank_change": 0
-  },
-  {
-   "name": "Dixon Technologies (Dixon Electro Appliances)",
-   "ticker": "NSE/BSE: DIXON",
-   "symbol": "DIXON",
-   "industries_count": 14,
-   "direct_count": 10,
-   "nodes_count": 29,
-   "industries": [
-    {
-     "name": "India 5G / 4G RAN",
-     "slug": "5g-ran-india",
-     "positions": [
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Baseband Unit (BBU / O-DU + O-CU)",
-        "O-RAN Software (RIC / SMO / vRAN)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India 6G (IMT-2030)",
-     "slug": "6g-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "EMS, PCB & Enclosure / Power"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Battery Management Systems (BMS)",
-     "slug": "battery-management-system-india",
-     "positions": [
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "PCB, Laminate & SMT Assembly"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Data Centres & AI-Compute",
-     "slug": "data-centre-ai-compute-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Racks, PDUs & Networking / Optics"
-       ]
-      },
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "AI Servers & GPU Systems"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Data-Centre Liquid Cooling",
-     "slug": "data-centre-liquid-cooling-india",
-     "positions": [
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "AI Servers (Liquid-Ready)",
-        "Immersion Tanks & Immersion-Ready IT"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Display Manufacturing",
-     "slug": "display-manufacturing-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Display module assembly (LCM)"
-       ]
-      },
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "Automotive display modules"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Electrical & Electronic Equipment",
-     "slug": "electrical-electronic-equipment-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Consumer Electronics & White Goods",
-        "Electronics Manufacturing Services (EMS/ODM)",
-        "Lighting & LED Luminaires",
-        "PCBs (Multi-layer, HDI, Flex)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India EMS / ODM",
-     "slug": "ems-electronics-manufacturing-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Display modules",
-        "EMS / ODM system assembly & box-build"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India EV Powertrain & Traction Systems",
-     "slug": "ev-powertrain-traction-india",
-     "positions": [
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "Inverter PCBA, SMT & Firmware Flashing"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Mobile Handsets & Accessories",
-     "slug": "mobile-handsets-accessories-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Accessories & Wearables / Hearables",
-        "Camera Module",
-        "Display & Touch Module",
-        "Final Assembly / EMS (ODM)",
-        "PCB & PCBA (SMT)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Optical Transceivers",
-     "slug": "optical-transceivers-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Pluggable Module Integration & Assembly"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India PCB & Electronic Components",
-     "slug": "pcb-electronic-components-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "PCBA / SMT assembly (adjacent)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Room AC & White-Goods Components",
-     "slug": "room-ac-white-goods-components-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Bare PCB & PCB Assembly",
-        "PCBA, Control Assemblies & Remotes"
-       ]
-      },
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "Displays, Sensors & Remotes"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Telecom",
-     "slug": "telecom-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Optical Transceivers & Modules"
-       ]
-      },
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "5G / 4G RAN — Base Stations & Radios"
-       ]
-      }
-     ]
-    }
-   ],
-   "also_known_as": [
-    "Dixon Technologies"
-   ],
    "rank": 12,
-   "previous_rank": 12,
-   "rank_change": 0
+   "previous_rank": 11,
+   "rank_change": -1
   },
   {
    "name": "Polycab India",
@@ -4175,6 +4218,202 @@
    "rank_change": 0
   },
   {
+   "name": "Syrma SGS Technology",
+   "ticker": "NSE/BSE: SYRMA",
+   "symbol": "SYRMA",
+   "industries_count": 13,
+   "direct_count": 8,
+   "nodes_count": 22,
+   "industries": [
+    {
+     "name": "India 6G (IMT-2030)",
+     "slug": "6g-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "EMS, PCB & Enclosure / Power"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Battery Management Systems (BMS)",
+     "slug": "battery-management-system-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "PCB, Laminate & SMT Assembly"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Data Centres & AI-Compute",
+     "slug": "data-centre-ai-compute-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "AI Servers & GPU Systems"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Data-Centre Liquid Cooling",
+     "slug": "data-centre-liquid-cooling-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "AI Servers (Liquid-Ready)",
+        "Immersion Tanks & Immersion-Ready IT"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Electrical & Electronic Equipment",
+     "slug": "electrical-electronic-equipment-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Electronics Manufacturing Services (EMS/ODM)",
+        "PCBs (Multi-layer, HDI, Flex)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India EMS / ODM",
+     "slug": "ems-electronics-manufacturing-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Bare PCB (multi-layer / HDI)",
+        "EMS / ODM system assembly & box-build",
+        "PCBA / SMT assembly"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India EV Powertrain & Traction Systems",
+     "slug": "ev-powertrain-traction-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Inverter PCBA, SMT & Firmware Flashing"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "SMT Assembly & Electronics Manufacturing Services"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Mobile Handsets & Accessories",
+     "slug": "mobile-handsets-accessories-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "PCB & PCBA (SMT)"
+       ]
+      },
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Passive & Electromechanical Components"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India PCB & Electronic Components",
+     "slug": "pcb-electronic-components-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "PCBA / SMT assembly (adjacent)"
+       ]
+      },
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "Multi-layer PCB (&ge;6 layers)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Power Semiconductors & OSAT",
+     "slug": "power-semiconductor-osat-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Substrate / PCB (DCB, AMB, ABF, multilayer)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Room AC & White-Goods Components",
+     "slug": "room-ac-white-goods-components-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Bare PCB & PCB Assembly"
+       ]
+      },
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "PCBA, Control Assemblies & Remotes"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Smart Meters",
+     "slug": "smart-meters-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Communication module / NIC (RF mesh / NB-IoT / PLC)",
+        "PCB / PCBA / EMS",
+        "RF gateway / DCU"
+       ]
+      }
+     ]
+    }
+   ],
+   "also_known_as": [
+    "Syrma SGS"
+   ],
+   "rank": 16,
+   "previous_rank": 17,
+   "rank_change": 1
+  },
+  {
    "name": "Linde India",
    "ticker": "NSE/BSE: LINDEINDIA",
    "symbol": "LINDEINDIA",
@@ -4358,193 +4597,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 16,
-   "previous_rank": 16,
-   "rank_change": 0
-  },
-  {
-   "name": "Syrma SGS Technology",
-   "ticker": "NSE/BSE: SYRMA",
-   "symbol": "SYRMA",
-   "industries_count": 12,
-   "direct_count": 8,
-   "nodes_count": 21,
-   "industries": [
-    {
-     "name": "India 6G (IMT-2030)",
-     "slug": "6g-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "EMS, PCB & Enclosure / Power"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Battery Management Systems (BMS)",
-     "slug": "battery-management-system-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "PCB, Laminate & SMT Assembly"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Data Centres & AI-Compute",
-     "slug": "data-centre-ai-compute-india",
-     "positions": [
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "AI Servers & GPU Systems"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Data-Centre Liquid Cooling",
-     "slug": "data-centre-liquid-cooling-india",
-     "positions": [
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "AI Servers (Liquid-Ready)",
-        "Immersion Tanks & Immersion-Ready IT"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Electrical & Electronic Equipment",
-     "slug": "electrical-electronic-equipment-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Electronics Manufacturing Services (EMS/ODM)",
-        "PCBs (Multi-layer, HDI, Flex)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India EMS / ODM",
-     "slug": "ems-electronics-manufacturing-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Bare PCB (multi-layer / HDI)",
-        "EMS / ODM system assembly & box-build",
-        "PCBA / SMT assembly"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India EV Powertrain & Traction Systems",
-     "slug": "ev-powertrain-traction-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Inverter PCBA, SMT & Firmware Flashing"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Mobile Handsets & Accessories",
-     "slug": "mobile-handsets-accessories-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "PCB & PCBA (SMT)"
-       ]
-      },
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Passive & Electromechanical Components"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India PCB & Electronic Components",
-     "slug": "pcb-electronic-components-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "PCBA / SMT assembly (adjacent)"
-       ]
-      },
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "Multi-layer PCB (&ge;6 layers)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Power Semiconductors & OSAT",
-     "slug": "power-semiconductor-osat-india",
-     "positions": [
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Substrate / PCB (DCB, AMB, ABF, multilayer)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Room AC & White-Goods Components",
-     "slug": "room-ac-white-goods-components-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Bare PCB & PCB Assembly"
-       ]
-      },
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "PCBA, Control Assemblies & Remotes"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Smart Meters",
-     "slug": "smart-meters-india",
-     "positions": [
-      {
-       "exposure": "supplier",
-       "nodes": [
-        "Communication module / NIC (RF mesh / NB-IoT / PLC)",
-        "PCB / PCBA / EMS",
-        "RF gateway / DCU"
-       ]
-      }
-     ]
-    }
-   ],
-   "also_known_as": [
-    "Syrma SGS"
-   ],
    "rank": 17,
-   "previous_rank": 17,
-   "rank_change": 0
+   "previous_rank": 16,
+   "rank_change": -1
   },
   {
    "name": "Centum Electronics",
@@ -13127,6 +13182,164 @@
    "rank_change": 0
   },
   {
+   "name": "Uno Minda",
+   "ticker": "NSE/BSE: UNOMINDA",
+   "symbol": "UNOMINDA",
+   "industries_count": 4,
+   "direct_count": 3,
+   "nodes_count": 15,
+   "industries": [
+    {
+     "name": "India EV Powertrain & Traction Systems",
+     "slug": "ev-powertrain-traction-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Inverter PCBA, SMT & Firmware Flashing",
+        "Reduction Gear, Differential & E-Axle"
+       ]
+      },
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "Traction Motor Assembly (PMSM / BLDC)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Ferrite, Inductors, Resistors & Fuses",
+        "LED Driver & Control Gear",
+        "LED Packages, Modules & Engines",
+        "MCPCB, Laminate & PCB"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Mobile Handsets & Accessories",
+     "slug": "mobile-handsets-accessories-india",
+     "positions": [
+      {
+       "exposure": "conglomerate",
+       "nodes": [
+        "Display & Touch Module"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Vehicles & Auto Components",
+     "slug": "vehicles-auto-components-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "2W Electricals, Lighting & Instruments",
+        "Castings (Aluminium & Ferrous)",
+        "ECUs & Controllers",
+        "EV Two-wheeler Powertrain",
+        "Sensors",
+        "Traction Motor & Magnets"
+       ]
+      },
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "Infotainment & Displays"
+       ]
+      }
+     ]
+    }
+   ],
+   "also_known_as": [],
+   "rank": 97,
+   "previous_rank": 139,
+   "rank_change": 42
+  },
+  {
+   "name": "Havells India",
+   "ticker": "NSE/BSE: HAVELLS",
+   "symbol": "HAVELLS",
+   "industries_count": 4,
+   "direct_count": 3,
+   "nodes_count": 12,
+   "industries": [
+    {
+     "name": "India Data Centres & AI-Compute",
+     "slug": "data-centre-ai-compute-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Cables, Busway & LV Distribution"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India EHV / HV Power Cables",
+     "slug": "ehv-hv-cables-india",
+     "positions": [
+      {
+       "exposure": "conglomerate",
+       "nodes": [
+        "EHV / HV Power Cables"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Electrical & Electronic Equipment",
+     "slug": "electrical-electronic-equipment-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Cables & Wires (LV / MV / HV / EHV)",
+        "Consumer Electronics & White Goods",
+        "Lighting & LED Luminaires",
+        "Switchgear (LV / MV / HV, GIS, AIS)"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Distribution, Retail & Government Procurement",
+        "Finished LED Lamps & Luminaires (OEM / brand)",
+        "Smart & Connected Lighting Controls"
+       ]
+      },
+      {
+       "exposure": "indirect",
+       "nodes": [
+        "Diffusers, Lenses & Optical Components",
+        "LED Driver & Control Gear",
+        "LED Packages, Modules & Engines"
+       ]
+      }
+     ]
+    }
+   ],
+   "also_known_as": [],
+   "rank": 98,
+   "previous_rank": 143,
+   "rank_change": 45
+  },
+  {
    "name": "Aarti Industries",
    "ticker": "NSE: AARTIIND",
    "symbol": "AARTIIND",
@@ -13193,9 +13406,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 97,
+   "rank": 99,
    "previous_rank": 97,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Salasar Techno Engineering",
@@ -13263,9 +13476,9 @@
    "also_known_as": [
     "Salasar Techno"
    ],
-   "rank": 98,
+   "rank": 100,
    "previous_rank": 98,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Salzer Electronics",
@@ -13326,9 +13539,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 99,
+   "rank": 101,
    "previous_rank": 99,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "HBL Engineering",
@@ -13388,9 +13601,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 100,
+   "rank": 102,
    "previous_rank": 100,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Ion Exchange (India)",
@@ -13456,9 +13669,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 101,
+   "rank": 103,
    "previous_rank": 101,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "TD Power Systems",
@@ -13534,9 +13747,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 102,
+   "rank": 104,
    "previous_rank": 102,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Hind Rectifiers",
@@ -13609,9 +13822,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 103,
+   "rank": 105,
    "previous_rank": 103,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Tata Consultancy Services",
@@ -13684,9 +13897,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 104,
+   "rank": 106,
    "previous_rank": 104,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Tata Motors",
@@ -13748,9 +13961,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 105,
+   "rank": 107,
    "previous_rank": 105,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Deepak Fertilisers & Petrochemicals",
@@ -13813,9 +14026,9 @@
    "also_known_as": [
     "Deepak Fertilisers"
    ],
-   "rank": 106,
+   "rank": 108,
    "previous_rank": 106,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Deepak Nitrite",
@@ -13881,9 +14094,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 107,
+   "rank": 109,
    "previous_rank": 107,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "NTPC",
@@ -13944,9 +14157,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 108,
+   "rank": 110,
    "previous_rank": 108,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Epigral",
@@ -14007,9 +14220,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 109,
+   "rank": 111,
    "previous_rank": 109,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Samvardhana Motherson",
@@ -14070,9 +14283,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 110,
+   "rank": 112,
    "previous_rank": 110,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Bharat Petroleum",
@@ -14134,9 +14347,9 @@
    "also_known_as": [
     "BPCL"
    ],
-   "rank": 111,
+   "rank": 113,
    "previous_rank": 111,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Jindal Stainless",
@@ -14198,9 +14411,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 112,
+   "rank": 114,
    "previous_rank": 112,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Hindustan Copper",
@@ -14261,9 +14474,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 113,
+   "rank": 115,
    "previous_rank": 113,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Triveni Turbine",
@@ -14333,9 +14546,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 114,
+   "rank": 116,
    "previous_rank": 114,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Premier Explosives",
@@ -14394,9 +14607,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 115,
+   "rank": 117,
    "previous_rank": 115,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Ellenbarrie Industrial Gases",
@@ -14450,9 +14663,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 116,
+   "rank": 118,
    "previous_rank": 116,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Transrail Lighting",
@@ -14505,9 +14718,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 117,
+   "rank": 119,
    "previous_rank": 117,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "PI Industries",
@@ -14559,9 +14772,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 118,
+   "rank": 120,
    "previous_rank": 118,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Indus Towers",
@@ -14617,9 +14830,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 119,
+   "rank": 121,
    "previous_rank": 119,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Atul",
@@ -14670,9 +14883,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 120,
+   "rank": 122,
    "previous_rank": 120,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Gujarat Alkalies & Chemicals",
@@ -14722,9 +14935,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 121,
+   "rank": 123,
    "previous_rank": 121,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Vikram Solar",
@@ -14774,9 +14987,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 122,
+   "rank": 124,
    "previous_rank": 122,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Affordable Robotic & Automation (Humro)",
@@ -14827,9 +15040,9 @@
    "also_known_as": [
     "Affordable Robotic & Automation"
    ],
-   "rank": 123,
+   "rank": 125,
    "previous_rank": 123,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Astec Lifesciences",
@@ -14878,9 +15091,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 124,
+   "rank": 126,
    "previous_rank": 124,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Bharti Hexacom",
@@ -14929,9 +15142,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 125,
+   "rank": 127,
    "previous_rank": 125,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Ideaforge Technology",
@@ -14988,9 +15201,9 @@
     "ideaForge",
     "ideaForge Technology"
    ],
-   "rank": 126,
+   "rank": 128,
    "previous_rank": 126,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Indo Tech Transformers",
@@ -15041,9 +15254,9 @@
    "also_known_as": [
     "Indotech Transformers"
    ],
-   "rank": 127,
+   "rank": 129,
    "previous_rank": 127,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Jubilant Ingrevia",
@@ -15098,9 +15311,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 128,
+   "rank": 130,
    "previous_rank": 128,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Jyoti Structures",
@@ -15149,9 +15362,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 129,
+   "rank": 131,
    "previous_rank": 129,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Paramount Communications",
@@ -15200,9 +15413,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 130,
+   "rank": 132,
    "previous_rank": 130,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Sterlite Electric",
@@ -15250,9 +15463,9 @@
      ]
     }
    ],
-   "rank": 131,
+   "rank": 133,
    "previous_rank": 131,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Vodafone Idea",
@@ -15301,9 +15514,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 132,
+   "rank": 134,
    "previous_rank": 132,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Avalon Technologies",
@@ -15351,9 +15564,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 133,
+   "rank": 135,
    "previous_rank": 133,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Exicom Tele-Systems",
@@ -15401,9 +15614,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 134,
+   "rank": 136,
    "previous_rank": 134,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Nelco",
@@ -15452,9 +15665,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 135,
+   "rank": 137,
    "previous_rank": 135,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "R R Kabel",
@@ -15502,9 +15715,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 136,
+   "rank": 138,
    "previous_rank": 136,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Modern Insulators",
@@ -15552,9 +15765,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 137,
+   "rank": 139,
    "previous_rank": 137,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Coromandel International",
@@ -15615,77 +15828,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 138,
+   "rank": 140,
    "previous_rank": 138,
-   "rank_change": 0
-  },
-  {
-   "name": "Uno Minda",
-   "ticker": "NSE/BSE: UNOMINDA",
-   "symbol": "UNOMINDA",
-   "industries_count": 3,
-   "direct_count": 2,
-   "nodes_count": 11,
-   "industries": [
-    {
-     "name": "India EV Powertrain & Traction Systems",
-     "slug": "ev-powertrain-traction-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Inverter PCBA, SMT & Firmware Flashing",
-        "Reduction Gear, Differential & E-Axle"
-       ]
-      },
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "Traction Motor Assembly (PMSM / BLDC)"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Mobile Handsets & Accessories",
-     "slug": "mobile-handsets-accessories-india",
-     "positions": [
-      {
-       "exposure": "conglomerate",
-       "nodes": [
-        "Display & Touch Module"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Vehicles & Auto Components",
-     "slug": "vehicles-auto-components-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "2W Electricals, Lighting & Instruments",
-        "Castings (Aluminium & Ferrous)",
-        "ECUs & Controllers",
-        "EV Two-wheeler Powertrain",
-        "Sensors",
-        "Traction Motor & Magnets"
-       ]
-      },
-      {
-       "exposure": "indirect",
-       "nodes": [
-        "Infotainment & Displays"
-       ]
-      }
-     ]
-    }
-   ],
-   "also_known_as": [],
-   "rank": 139,
-   "previous_rank": 139,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "UPL",
@@ -15739,9 +15884,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 140,
+   "rank": 141,
    "previous_rank": 140,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Sumitomo Chemical India",
@@ -15794,9 +15939,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 141,
+   "rank": 142,
    "previous_rank": 141,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Endurance Technologies",
@@ -15848,62 +15993,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 142,
-   "previous_rank": 142,
-   "rank_change": 0
-  },
-  {
-   "name": "Havells India",
-   "ticker": "NSE/BSE: HAVELLS",
-   "symbol": "HAVELLS",
-   "industries_count": 3,
-   "direct_count": 2,
-   "nodes_count": 6,
-   "industries": [
-    {
-     "name": "India Data Centres & AI-Compute",
-     "slug": "data-centre-ai-compute-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Cables, Busway & LV Distribution"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India EHV / HV Power Cables",
-     "slug": "ehv-hv-cables-india",
-     "positions": [
-      {
-       "exposure": "conglomerate",
-       "nodes": [
-        "EHV / HV Power Cables"
-       ]
-      }
-     ]
-    },
-    {
-     "name": "India Electrical & Electronic Equipment",
-     "slug": "electrical-electronic-equipment-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Cables & Wires (LV / MV / HV / EHV)",
-        "Consumer Electronics & White Goods",
-        "Lighting & LED Luminaires",
-        "Switchgear (LV / MV / HV, GIS, AIS)"
-       ]
-      }
-     ]
-    }
-   ],
-   "also_known_as": [],
    "rank": 143,
-   "previous_rank": 143,
-   "rank_change": 0
+   "previous_rank": 142,
+   "rank_change": -1
   },
   {
    "name": "RIR Power Electronics",
@@ -17303,6 +17395,49 @@
    "rank_change": 0
   },
   {
+   "name": "IKIO Technologies",
+   "ticker": "NSE/BSE: IKIO",
+   "symbol": "IKIO",
+   "industries_count": 2,
+   "direct_count": 2,
+   "nodes_count": 7,
+   "industries": [
+    {
+     "name": "India Electrical & Electronic Equipment",
+     "slug": "electrical-electronic-equipment-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Lighting & LED Luminaires"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Diffusers, Lenses & Optical Components",
+        "Ferrite, Inductors, Resistors & Fuses",
+        "Heat Sinks, Housings & Aluminium Die-Casting",
+        "LED Driver & Control Gear",
+        "LED Packages, Modules & Engines",
+        "Smart & Connected Lighting Controls"
+       ]
+      }
+     ]
+    }
+   ],
+   "also_known_as": [],
+   "rank": 171,
+   "previous_rank": 402,
+   "rank_change": 231
+  },
+  {
    "name": "Bosch Ltd",
    "ticker": "NSE/BSE: BOSCHLTD",
    "symbol": "BOSCHLTD",
@@ -17340,9 +17475,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 171,
+   "rank": 172,
    "previous_rank": 171,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "DCM Shriram",
@@ -17382,9 +17517,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 172,
+   "rank": 173,
    "previous_rank": 172,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Genus Power Infrastructures",
@@ -17424,9 +17559,50 @@
     }
    ],
    "also_known_as": [],
-   "rank": 173,
+   "rank": 174,
    "previous_rank": 173,
-   "rank_change": 0
+   "rank_change": -1
+  },
+  {
+   "name": "Crompton Greaves Consumer",
+   "ticker": "NSE/BSE: CROMPTON",
+   "symbol": "CROMPTON",
+   "industries_count": 2,
+   "direct_count": 2,
+   "nodes_count": 5,
+   "industries": [
+    {
+     "name": "India Electrical & Electronic Equipment",
+     "slug": "electrical-electronic-equipment-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Consumer Electronics & White Goods",
+        "Lighting & LED Luminaires",
+        "Motors, Drives & Generators"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Finished LED Lamps & Luminaires (OEM / brand)",
+        "Smart & Connected Lighting Controls"
+       ]
+      }
+     ]
+    }
+   ],
+   "also_known_as": [],
+   "rank": 175,
+   "previous_rank": 298,
+   "rank_change": 123
   },
   {
    "name": "Sahajanand Medical Technologies",
@@ -17465,9 +17641,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 174,
+   "rank": 176,
    "previous_rank": 174,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Vishal / Vamet / Straton / Newtek",
@@ -17510,9 +17686,49 @@
     "Shirke Group",
     "Sterlite Electric"
    ],
-   "rank": 175,
+   "rank": 177,
    "previous_rank": 175,
-   "rank_change": 0
+   "rank_change": -2
+  },
+  {
+   "name": "Bajaj Electricals",
+   "ticker": "NSE/BSE: BAJAJELEC",
+   "symbol": "BAJAJELEC",
+   "industries_count": 2,
+   "direct_count": 2,
+   "nodes_count": 4,
+   "industries": [
+    {
+     "name": "India Electrical & Electronic Equipment",
+     "slug": "electrical-electronic-equipment-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Consumer Electronics & White Goods",
+        "Lighting & LED Luminaires"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Distribution, Retail & Government Procurement",
+        "Finished LED Lamps & Luminaires (OEM / brand)"
+       ]
+      }
+     ]
+    }
+   ],
+   "also_known_as": [],
+   "rank": 178,
+   "previous_rank": 310,
+   "rank_change": 132
   },
   {
    "name": "HPL Electric & Power",
@@ -17550,9 +17766,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 176,
+   "rank": 179,
    "previous_rank": 176,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Nibe Limited",
@@ -17595,9 +17811,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 177,
+   "rank": 180,
    "previous_rank": 177,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Ather Energy",
@@ -17634,9 +17850,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 178,
+   "rank": 181,
    "previous_rank": 178,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Bajaj Auto",
@@ -17673,9 +17889,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 179,
+   "rank": 182,
    "previous_rank": 179,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Bharat Rasayan",
@@ -17712,9 +17928,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 180,
+   "rank": 183,
    "previous_rank": 180,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "BPL Limited",
@@ -17756,9 +17972,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 181,
+   "rank": 184,
    "previous_rank": 181,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Chemplast Sanmar",
@@ -17800,9 +18016,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 182,
+   "rank": 185,
    "previous_rank": 182,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "ICOMM Tele (Megha) + CARACAL",
@@ -17845,9 +18061,9 @@
     "SSS Defence",
     "Werywin Defence"
    ],
-   "rank": 183,
+   "rank": 186,
    "previous_rank": 183,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "KPI Green Energy",
@@ -17884,9 +18100,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 184,
+   "rank": 187,
    "previous_rank": 184,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Mahindra & Mahindra",
@@ -17923,9 +18139,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 185,
+   "rank": 188,
    "previous_rank": 185,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Patel Engineering",
@@ -17961,9 +18177,9 @@
      ]
     }
    ],
-   "rank": 186,
+   "rank": 189,
    "previous_rank": 186,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Punjab Chemicals & Crop Protection",
@@ -18000,9 +18216,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 187,
+   "rank": 190,
    "previous_rank": 187,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Skipper Ltd",
@@ -18041,9 +18257,9 @@
    "also_known_as": [
     "Skipper"
    ],
-   "rank": 188,
+   "rank": 191,
    "previous_rank": 188,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "TVS Motor",
@@ -18080,9 +18296,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 189,
+   "rank": 192,
    "previous_rank": 189,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Atlanta Electricals",
@@ -18118,9 +18334,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 190,
+   "rank": 193,
    "previous_rank": 190,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Azad Engineering",
@@ -18156,9 +18372,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 191,
+   "rank": 194,
    "previous_rank": 191,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "CESC",
@@ -18194,9 +18410,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 192,
+   "rank": 195,
    "previous_rank": 192,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Cummins India",
@@ -18232,9 +18448,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 193,
+   "rank": 196,
    "previous_rank": 193,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "DRDO — IRDE / CHESS / DEAL / SSPL",
@@ -18272,9 +18488,9 @@
    "also_known_as": [
     "DRDO — DLRL, Hyderabad"
    ],
-   "rank": 194,
+   "rank": 197,
    "previous_rank": 194,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "DroneAcharya Aerial Innovations",
@@ -18312,9 +18528,9 @@
    "also_known_as": [
     "DroneAcharya"
    ],
-   "rank": 195,
+   "rank": 198,
    "previous_rank": 195,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Eicher Motors",
@@ -18350,9 +18566,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 196,
+   "rank": 199,
    "previous_rank": 196,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Elin Electronics",
@@ -18388,9 +18604,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 197,
+   "rank": 200,
    "previous_rank": 197,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Emmvee Photovoltaic Power",
@@ -18427,9 +18643,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 198,
+   "rank": 201,
    "previous_rank": 198,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Fabtech Technologies",
@@ -18468,9 +18684,9 @@
     "Modern Insulators",
     "Raaj Medisafe India"
    ],
-   "rank": 199,
+   "rank": 202,
    "previous_rank": 199,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Gensol Engineering",
@@ -18506,9 +18722,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 200,
+   "rank": 203,
    "previous_rank": 200,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Heranba Industries",
@@ -18544,9 +18760,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 201,
+   "rank": 204,
    "previous_rank": 201,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "India Pesticides",
@@ -18582,9 +18798,47 @@
     }
    ],
    "also_known_as": [],
-   "rank": 202,
+   "rank": 205,
    "previous_rank": 202,
-   "rank_change": 0
+   "rank_change": -3
+  },
+  {
+   "name": "Lumax Industries",
+   "ticker": "NSE/BSE: LUMAXIND",
+   "symbol": "LUMAXIND",
+   "industries_count": 2,
+   "direct_count": 2,
+   "nodes_count": 2,
+   "industries": [
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "LED Driver & Control Gear"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India Vehicles & Auto Components",
+     "slug": "vehicles-auto-components-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "2W Electricals, Lighting & Instruments"
+       ]
+      }
+     ]
+    }
+   ],
+   "also_known_as": [],
+   "rank": 206,
+   "previous_rank": 421,
+   "rank_change": 215
   },
   {
    "name": "MapmyIndia (CE Info Systems)",
@@ -18632,9 +18886,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 203,
+   "rank": 207,
    "previous_rank": 203,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Meghmani Organics",
@@ -18670,9 +18924,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 204,
+   "rank": 208,
    "previous_rank": 204,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "NHPC",
@@ -18708,9 +18962,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 205,
+   "rank": 209,
    "previous_rank": 205,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Servotech Renewable Power System",
@@ -18746,9 +19000,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 206,
+   "rank": 210,
    "previous_rank": 206,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Sika Interplant Systems",
@@ -18784,9 +19038,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 207,
+   "rank": 211,
    "previous_rank": 207,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Sterlite Electric (ex-Sterlite Power Transmission)",
@@ -18824,9 +19078,9 @@
    "also_known_as": [
     "Sterlite Electric"
    ],
-   "rank": 208,
+   "rank": 212,
    "previous_rank": 208,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Subex",
@@ -18862,9 +19116,47 @@
     }
    ],
    "also_known_as": [],
-   "rank": 209,
+   "rank": 213,
    "previous_rank": 209,
-   "rank_change": 0
+   "rank_change": -4
+  },
+  {
+   "name": "Surya Roshni",
+   "ticker": "NSE/BSE: SURYAROSNI",
+   "symbol": "SURYAROSNI",
+   "industries_count": 2,
+   "direct_count": 2,
+   "nodes_count": 2,
+   "industries": [
+    {
+     "name": "India Electrical & Electronic Equipment",
+     "slug": "electrical-electronic-equipment-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Lighting & LED Luminaires"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Finished LED Lamps & Luminaires (OEM / brand)"
+       ]
+      }
+     ]
+    }
+   ],
+   "also_known_as": [],
+   "rank": 214,
+   "previous_rank": 464,
+   "rank_change": 250
   },
   {
    "name": "Waaree Renewable Technologies",
@@ -18900,9 +19192,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 210,
+   "rank": 215,
    "previous_rank": 210,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Websol Energy System",
@@ -18939,9 +19231,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 211,
+   "rank": 216,
    "previous_rank": 211,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "WiSig Networks",
@@ -18977,9 +19269,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 212,
+   "rank": 217,
    "previous_rank": 212,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Ceinsys Tech",
@@ -19015,9 +19307,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 213,
+   "rank": 218,
    "previous_rank": 213,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Dish TV India",
@@ -19053,9 +19345,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 214,
+   "rank": 219,
    "previous_rank": 214,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Genesys International",
@@ -19091,9 +19383,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 215,
+   "rank": 220,
    "previous_rank": 215,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Titagarh Rail Systems",
@@ -19139,9 +19431,9 @@
      ]
     }
    ],
-   "rank": 216,
+   "rank": 221,
    "previous_rank": 216,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "GSFC",
@@ -19186,9 +19478,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 217,
+   "rank": 222,
    "previous_rank": 217,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Texmaco Rail & Engineering",
@@ -19232,9 +19524,9 @@
      ]
     }
    ],
-   "rank": 218,
+   "rank": 223,
    "previous_rank": 218,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Everest Kanto Cylinder",
@@ -19282,9 +19574,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 219,
+   "rank": 224,
    "previous_rank": 219,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "HBL Power Systems",
@@ -19322,9 +19614,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 220,
+   "rank": 225,
    "previous_rank": 220,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Paradeep Phosphates",
@@ -19362,9 +19654,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 221,
+   "rank": 226,
    "previous_rank": 221,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Pricol",
@@ -19407,9 +19699,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 222,
+   "rank": 227,
    "previous_rank": 222,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "PTC Industries",
@@ -19447,9 +19739,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 223,
+   "rank": 228,
    "previous_rank": 223,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Sansera Engineering",
@@ -19487,9 +19779,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 224,
+   "rank": 229,
    "previous_rank": 224,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Shivalik Rasayan",
@@ -19527,9 +19819,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 225,
+   "rank": 230,
    "previous_rank": 225,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Amara Raja",
@@ -19565,9 +19857,9 @@
      ]
     }
    ],
-   "rank": 226,
+   "rank": 231,
    "previous_rank": 226,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "BEML",
@@ -19603,9 +19895,9 @@
      ]
     }
    ],
-   "rank": 227,
+   "rank": 232,
    "previous_rank": 227,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Craftsman Automation",
@@ -19642,9 +19934,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 228,
+   "rank": 233,
    "previous_rank": 228,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "GMR Airports",
@@ -19686,9 +19978,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 229,
+   "rank": 234,
    "previous_rank": 229,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Happy Forgings",
@@ -19725,9 +20017,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 230,
+   "rank": 235,
    "previous_rank": 230,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Himadri Speciality Chemical",
@@ -19764,9 +20056,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 231,
+   "rank": 236,
    "previous_rank": 231,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Jindal Steel & Power",
@@ -19808,9 +20100,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 232,
+   "rank": 237,
    "previous_rank": 232,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Minda Corporation",
@@ -19847,9 +20139,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 233,
+   "rank": 238,
    "previous_rank": 233,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Reliance Infrastructure (Reliance Defence)",
@@ -19886,9 +20178,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 234,
+   "rank": 239,
    "previous_rank": 234,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Subros",
@@ -19930,9 +20222,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 235,
+   "rank": 240,
    "previous_rank": 235,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Sundaram Fasteners",
@@ -19971,9 +20263,9 @@
    "also_known_as": [
     "Sundram Fasteners"
    ],
-   "rank": 236,
+   "rank": 241,
    "previous_rank": 236,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Time Technoplast",
@@ -20015,9 +20307,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 237,
+   "rank": 242,
    "previous_rank": 237,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Alicon Castalloy",
@@ -20053,9 +20345,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 238,
+   "rank": 243,
    "previous_rank": 238,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Alkem Laboratories",
@@ -20091,9 +20383,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 239,
+   "rank": 244,
    "previous_rank": 239,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Ami Organics",
@@ -20129,9 +20421,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 240,
+   "rank": 245,
    "previous_rank": 240,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "ASM Technologies",
@@ -20167,9 +20459,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 241,
+   "rank": 246,
    "previous_rank": 241,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Carborundum Universal",
@@ -20205,9 +20497,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 242,
+   "rank": 247,
    "previous_rank": 242,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Castrol India",
@@ -20243,9 +20535,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 243,
+   "rank": 248,
    "previous_rank": 243,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Chambal Fertilisers",
@@ -20281,9 +20573,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 244,
+   "rank": 249,
    "previous_rank": 244,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "DCX Systems",
@@ -20319,9 +20611,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 245,
+   "rank": 250,
    "previous_rank": 245,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Dynamatic Technologies",
@@ -20357,9 +20649,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 246,
+   "rank": 251,
    "previous_rank": 246,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "E2E Networks",
@@ -20395,9 +20687,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 247,
+   "rank": 252,
    "previous_rank": 247,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "GMM Pfaudler",
@@ -20433,9 +20725,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 248,
+   "rank": 253,
    "previous_rank": 248,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Grindwell Norton",
@@ -20471,9 +20763,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 249,
+   "rank": 254,
    "previous_rank": 249,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Gulf Oil Lubricants India",
@@ -20509,9 +20801,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 250,
+   "rank": 255,
    "previous_rank": 250,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "HEG",
@@ -20547,9 +20839,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 251,
+   "rank": 256,
    "previous_rank": 251,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Jyoti CNC Automation",
@@ -20585,9 +20877,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 252,
+   "rank": 257,
    "previous_rank": 252,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Karamtara Engineering",
@@ -20623,9 +20915,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 253,
+   "rank": 258,
    "previous_rank": 253,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Kennametal India",
@@ -20661,9 +20953,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 254,
+   "rank": 259,
    "previous_rank": 254,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "NCC",
@@ -20698,9 +20990,9 @@
      ]
     }
    ],
-   "rank": 255,
+   "rank": 260,
    "previous_rank": 255,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Neogen Chemicals",
@@ -20736,9 +21028,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 256,
+   "rank": 261,
    "previous_rank": 256,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Rail Vikas Nigam",
@@ -20774,9 +21066,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 257,
+   "rank": 262,
    "previous_rank": 257,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Rashtriya Chemicals & Fertilizers",
@@ -20812,9 +21104,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 258,
+   "rank": 263,
    "previous_rank": 258,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Samsung",
@@ -20850,9 +21142,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 259,
+   "rank": 264,
    "previous_rank": 259,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Shivalik Bimetal Controls",
@@ -20888,9 +21180,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 260,
+   "rank": 265,
    "previous_rank": 260,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "SPML Infra",
@@ -20926,9 +21218,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 261,
+   "rank": 266,
    "previous_rank": 261,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Tata Technologies",
@@ -20964,9 +21256,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 262,
+   "rank": 267,
    "previous_rank": 262,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Techno Electric & Engineering",
@@ -21002,9 +21294,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 263,
+   "rank": 268,
    "previous_rank": 263,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Vimta Labs",
@@ -21040,9 +21332,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 264,
+   "rank": 269,
    "previous_rank": 264,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Clean Science & Technology",
@@ -21078,9 +21370,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 265,
+   "rank": 270,
    "previous_rank": 265,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Vinati Organics",
@@ -21116,9 +21408,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 266,
+   "rank": 271,
    "previous_rank": 266,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "C-DoT",
@@ -21156,9 +21448,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 267,
+   "rank": 272,
    "previous_rank": 267,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "VVDN Technologies",
@@ -21195,9 +21487,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 268,
+   "rank": 273,
    "previous_rank": 268,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Anupam Rasayan India",
@@ -21233,9 +21525,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 269,
+   "rank": 274,
    "previous_rank": 269,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "BASF India",
@@ -21270,9 +21562,9 @@
      ]
     }
    ],
-   "rank": 270,
+   "rank": 275,
    "previous_rank": 270,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Ingersoll-Rand (India)",
@@ -21307,9 +21599,9 @@
      ]
     }
    ],
-   "rank": 271,
+   "rank": 276,
    "previous_rank": 271,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "InterGlobe Aviation (IndiGo)",
@@ -21345,9 +21637,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 272,
+   "rank": 277,
    "previous_rank": 272,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Precision Wires India",
@@ -21383,9 +21675,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 273,
+   "rank": 278,
    "previous_rank": 273,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Sheela Foam",
@@ -21421,9 +21713,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 274,
+   "rank": 279,
    "previous_rank": 274,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Sify Technologies",
@@ -21459,9 +21751,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 275,
+   "rank": 280,
    "previous_rank": 275,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Tarsons Products",
@@ -21497,9 +21789,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 276,
+   "rank": 281,
    "previous_rank": 276,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "UltraTech Cement",
@@ -21535,9 +21827,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 277,
+   "rank": 282,
    "previous_rank": 277,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Welspun Corp",
@@ -21573,9 +21865,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 278,
+   "rank": 283,
    "previous_rank": 278,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Gravita India",
@@ -21611,9 +21903,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 279,
+   "rank": 284,
    "previous_rank": 279,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Pitti Engineering",
@@ -21649,9 +21941,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 280,
+   "rank": 285,
    "previous_rank": 280,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Aurobindo Pharma",
@@ -21689,9 +21981,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 281,
+   "rank": 286,
    "previous_rank": 281,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Garden Reach Shipbuilders & Engineers",
@@ -21728,9 +22020,9 @@
      ]
     }
    ],
-   "rank": 282,
+   "rank": 287,
    "previous_rank": 282,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Hemant Surgical Industries",
@@ -21767,9 +22059,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 283,
+   "rank": 288,
    "previous_rank": 283,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Mazagon Dock Shipbuilders",
@@ -21803,9 +22095,9 @@
      ]
     }
    ],
-   "rank": 284,
+   "rank": 289,
    "previous_rank": 284,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Sasken Technologies",
@@ -21839,9 +22131,9 @@
      ]
     }
    ],
-   "rank": 285,
+   "rank": 290,
    "previous_rank": 285,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Cochin Shipyard",
@@ -21869,9 +22161,9 @@
      ]
     }
    ],
-   "rank": 286,
+   "rank": 291,
    "previous_rank": 286,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Jio Platforms",
@@ -21904,9 +22196,9 @@
      ]
     }
    ],
-   "rank": 287,
+   "rank": 292,
    "previous_rank": 287,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Swan Defence & Heavy Industries",
@@ -21933,9 +22225,9 @@
      ]
     }
    ],
-   "rank": 288,
+   "rank": 293,
    "previous_rank": 288,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Altius Telecom Infrastructure Trust",
@@ -21967,9 +22259,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 289,
+   "rank": 294,
    "previous_rank": 289,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Dhanuka Agritech",
@@ -21996,9 +22288,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 290,
+   "rank": 295,
    "previous_rank": 290,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Diamond Power Infrastructure",
@@ -22029,9 +22321,9 @@
      ]
     }
    ],
-   "rank": 291,
+   "rank": 296,
    "previous_rank": 291,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Indian Oil Corporation",
@@ -22063,9 +22355,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 292,
+   "rank": 297,
    "previous_rank": 292,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Insecticides (India)",
@@ -22092,9 +22384,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 293,
+   "rank": 298,
    "previous_rank": 293,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "L&T Technology Services",
@@ -22125,9 +22417,9 @@
      ]
     }
    ],
-   "rank": 294,
+   "rank": 299,
    "previous_rank": 294,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Shalby",
@@ -22163,9 +22455,9 @@
      ]
     }
    ],
-   "rank": 295,
+   "rank": 300,
    "previous_rank": 295,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "TTK Healthcare",
@@ -22196,9 +22488,9 @@
      ]
     }
    ],
-   "rank": 296,
+   "rank": 301,
    "previous_rank": 296,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Advanced Weapons & Equipment India (AWEIL)",
@@ -22228,37 +22520,9 @@
     "Munitions India Limited (MIL)",
     "Yantra India Limited (YIL)"
    ],
-   "rank": 297,
+   "rank": 302,
    "previous_rank": 297,
-   "rank_change": 0
-  },
-  {
-   "name": "Crompton Greaves Consumer",
-   "ticker": "NSE/BSE: CROMPTON",
-   "symbol": "CROMPTON",
-   "industries_count": 1,
-   "direct_count": 1,
-   "nodes_count": 3,
-   "industries": [
-    {
-     "name": "India Electrical & Electronic Equipment",
-     "slug": "electrical-electronic-equipment-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Consumer Electronics & White Goods",
-        "Lighting & LED Luminaires",
-        "Motors, Drives & Generators"
-       ]
-      }
-     ]
-    }
-   ],
-   "also_known_as": [],
-   "rank": 298,
-   "previous_rank": 298,
-   "rank_change": 0
+   "rank_change": -5
   },
   {
    "name": "Ddev Plastiks Industries",
@@ -22288,9 +22552,9 @@
      ]
     }
    ],
-   "rank": 299,
+   "rank": 303,
    "previous_rank": 299,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "EMS Ltd",
@@ -22320,9 +22584,9 @@
      ]
     }
    ],
-   "rank": 300,
+   "rank": 304,
    "previous_rank": 300,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "IOL Chemicals & Pharmaceuticals",
@@ -22353,9 +22617,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 301,
+   "rank": 305,
    "previous_rank": 301,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Jupiter Wagons",
@@ -22380,9 +22644,9 @@
      ]
     }
    ],
-   "rank": 302,
+   "rank": 306,
    "previous_rank": 302,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "KMS Medisurgi",
@@ -22413,9 +22677,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 303,
+   "rank": 307,
    "previous_rank": 303,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Laurus Labs",
@@ -22441,9 +22705,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 304,
+   "rank": 308,
    "previous_rank": 304,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Marine Electricals (India)",
@@ -22473,9 +22737,9 @@
      ]
     }
    ],
-   "rank": 305,
+   "rank": 309,
    "previous_rank": 305,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Pace Digitek",
@@ -22501,9 +22765,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 306,
+   "rank": 310,
    "previous_rank": 306,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Aarti Drugs",
@@ -22528,9 +22792,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 307,
+   "rank": 311,
    "previous_rank": 307,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "AIA Engineering",
@@ -22559,9 +22823,9 @@
      ]
     }
    ],
-   "rank": 308,
+   "rank": 312,
    "previous_rank": 308,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Alivus Life Sciences",
@@ -22586,36 +22850,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 309,
+   "rank": 313,
    "previous_rank": 309,
-   "rank_change": 0
-  },
-  {
-   "name": "Bajaj Electricals",
-   "ticker": "NSE/BSE: BAJAJELEC",
-   "symbol": "BAJAJELEC",
-   "industries_count": 1,
-   "direct_count": 1,
-   "nodes_count": 2,
-   "industries": [
-    {
-     "name": "India Electrical & Electronic Equipment",
-     "slug": "electrical-electronic-equipment-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Consumer Electronics & White Goods",
-        "Lighting & LED Luminaires"
-       ]
-      }
-     ]
-    }
-   ],
-   "also_known_as": [],
-   "rank": 310,
-   "previous_rank": 310,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Best Agrolife",
@@ -22640,9 +22877,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 311,
+   "rank": 314,
    "previous_rank": 311,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Concord Biotech",
@@ -22667,9 +22904,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 312,
+   "rank": 315,
    "previous_rank": 312,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Dr Lal PathLabs",
@@ -22699,9 +22936,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 313,
+   "rank": 316,
    "previous_rank": 313,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "GAIL (India)",
@@ -22726,9 +22963,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 314,
+   "rank": 317,
    "previous_rank": 314,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Goodluck India",
@@ -22752,9 +22989,9 @@
      ]
     }
    ],
-   "rank": 315,
+   "rank": 318,
    "previous_rank": 315,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Granules India",
@@ -22779,9 +23016,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 316,
+   "rank": 319,
    "previous_rank": 316,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "LG Electronics India",
@@ -22805,9 +23042,9 @@
      ]
     }
    ],
-   "rank": 317,
+   "rank": 320,
    "previous_rank": 317,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Lupin",
@@ -22832,9 +23069,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 318,
+   "rank": 321,
    "previous_rank": 318,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Meghmani Finechem",
@@ -22859,9 +23096,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 319,
+   "rank": 322,
    "previous_rank": 319,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Metropolis Healthcare",
@@ -22891,9 +23128,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 320,
+   "rank": 323,
    "previous_rank": 320,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Munitions India Limited (MIL)",
@@ -22917,9 +23154,9 @@
      ]
     }
    ],
-   "rank": 321,
+   "rank": 324,
    "previous_rank": 321,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Neuland Laboratories",
@@ -22944,9 +23181,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 322,
+   "rank": 325,
    "previous_rank": 322,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Orchid Pharma",
@@ -22971,9 +23208,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 323,
+   "rank": 326,
    "previous_rank": 323,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Oriana Power",
@@ -22998,9 +23235,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 324,
+   "rank": 327,
    "previous_rank": 324,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Paushak",
@@ -23024,9 +23261,9 @@
      ]
     }
    ],
-   "rank": 325,
+   "rank": 328,
    "previous_rank": 325,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Rallis India",
@@ -23051,9 +23288,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 326,
+   "rank": 329,
    "previous_rank": 326,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "RITES",
@@ -23082,9 +23319,9 @@
      ]
     }
    ],
-   "rank": 327,
+   "rank": 330,
    "previous_rank": 327,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Shree Pacetronix",
@@ -23108,9 +23345,9 @@
      ]
     }
    ],
-   "rank": 328,
+   "rank": 331,
    "previous_rank": 328,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Sigma Advanced Systems",
@@ -23134,9 +23371,9 @@
      ]
     }
    ],
-   "rank": 329,
+   "rank": 332,
    "previous_rank": 329,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "SMS Pharmaceuticals",
@@ -23161,9 +23398,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 330,
+   "rank": 333,
    "previous_rank": 330,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Southern Gas",
@@ -23187,9 +23424,9 @@
      ]
     }
    ],
-   "rank": 331,
+   "rank": 334,
    "previous_rank": 331,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Stallion India Fluorochemicals",
@@ -23218,9 +23455,9 @@
      ]
     }
    ],
-   "rank": 332,
+   "rank": 335,
    "previous_rank": 332,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Sterling Tools",
@@ -23244,9 +23481,9 @@
      ]
     }
    ],
-   "rank": 333,
+   "rank": 336,
    "previous_rank": 333,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Sun Pharmaceutical",
@@ -23276,9 +23513,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 334,
+   "rank": 337,
    "previous_rank": 334,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Sundaram Clayton",
@@ -23308,9 +23545,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 335,
+   "rank": 338,
    "previous_rank": 335,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Taneja Aerospace",
@@ -23340,9 +23577,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 336,
+   "rank": 339,
    "previous_rank": 336,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Tanla Platforms",
@@ -23372,9 +23609,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 337,
+   "rank": 340,
    "previous_rank": 337,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Unimech Aerospace",
@@ -23399,9 +23636,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 338,
+   "rank": 341,
    "previous_rank": 338,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Universal Cables (UNISTAR)",
@@ -23433,9 +23670,9 @@
    "also_known_as": [
     "Universal Cables"
    ],
-   "rank": 339,
+   "rank": 342,
    "previous_rank": 339,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Aarti Pharmalabs",
@@ -23459,9 +23696,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 340,
+   "rank": 343,
    "previous_rank": 340,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "ACME Solar Holdings",
@@ -23484,9 +23721,9 @@
      ]
     }
    ],
-   "rank": 341,
+   "rank": 344,
    "previous_rank": 341,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Advanced Enzyme Technologies",
@@ -23510,9 +23747,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 342,
+   "rank": 345,
    "previous_rank": 342,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Aequs",
@@ -23536,9 +23773,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 343,
+   "rank": 346,
    "previous_rank": 343,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Aeroflex Industries",
@@ -23562,9 +23799,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 344,
+   "rank": 347,
    "previous_rank": 344,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Afcons Infrastructure",
@@ -23587,9 +23824,9 @@
      ]
     }
    ],
-   "rank": 345,
+   "rank": 348,
    "previous_rank": 345,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "AGNIT Semiconductors",
@@ -23613,9 +23850,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 346,
+   "rank": 349,
    "previous_rank": 346,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Aimtron Electronics",
@@ -23639,9 +23876,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 347,
+   "rank": 350,
    "previous_rank": 347,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Alembic Pharmaceuticals",
@@ -23665,9 +23902,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 348,
+   "rank": 351,
    "previous_rank": 348,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Alpex Solar",
@@ -23691,9 +23928,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 349,
+   "rank": 352,
    "previous_rank": 349,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Andhra Sugars",
@@ -23717,9 +23954,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 350,
+   "rank": 353,
    "previous_rank": 350,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Anthem Biosciences",
@@ -23743,9 +23980,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 351,
+   "rank": 354,
    "previous_rank": 351,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Apollo Tyres",
@@ -23769,9 +24006,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 352,
+   "rank": 355,
    "previous_rank": 352,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Ashapura Minechem",
@@ -23794,9 +24031,9 @@
      ]
     }
    ],
-   "rank": 353,
+   "rank": 356,
    "previous_rank": 353,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Ashok Leyland",
@@ -23819,9 +24056,9 @@
      ]
     }
    ],
-   "rank": 354,
+   "rank": 357,
    "previous_rank": 354,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Assam Petrochemicals",
@@ -23845,9 +24082,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 355,
+   "rank": 358,
    "previous_rank": 355,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "AWEIL (civil trade)",
@@ -23870,9 +24107,9 @@
      ]
     }
    ],
-   "rank": 356,
+   "rank": 359,
    "previous_rank": 356,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Bajel Projects",
@@ -23896,9 +24133,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 357,
+   "rank": 360,
    "previous_rank": 357,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Balkrishna Industries",
@@ -23922,9 +24159,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 358,
+   "rank": 361,
    "previous_rank": 358,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Balu Forge Industries",
@@ -23947,9 +24184,9 @@
      ]
     }
    ],
-   "rank": 359,
+   "rank": 362,
    "previous_rank": 359,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Biocon",
@@ -23973,9 +24210,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 360,
+   "rank": 363,
    "previous_rank": 360,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Blue Jet Healthcare",
@@ -23999,9 +24236,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 361,
+   "rank": 364,
    "previous_rank": 361,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Bondada Engineering",
@@ -24025,9 +24262,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 362,
+   "rank": 365,
    "previous_rank": 362,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Borosil Renewables",
@@ -24051,9 +24288,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 363,
+   "rank": 366,
    "previous_rank": 363,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "BSNL",
@@ -24077,9 +24314,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 364,
+   "rank": 367,
    "previous_rank": 364,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "CEAT",
@@ -24103,9 +24340,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 365,
+   "rank": 368,
    "previous_rank": 365,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Cemindia Projects (ex-ITD Cementation)",
@@ -24128,9 +24365,9 @@
      ]
     }
    ],
-   "rank": 366,
+   "rank": 369,
    "previous_rank": 366,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Centenial Surgical Suture",
@@ -24154,9 +24391,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 367,
+   "rank": 370,
    "previous_rank": 367,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Chemfab Alkalis",
@@ -24180,9 +24417,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 368,
+   "rank": 371,
    "previous_rank": 368,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Cipla",
@@ -24206,9 +24443,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 369,
+   "rank": 372,
    "previous_rank": 369,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "CLN Energy",
@@ -24232,9 +24469,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 370,
+   "rank": 373,
    "previous_rank": 370,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Cohance Lifesciences",
@@ -24258,9 +24495,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 371,
+   "rank": 374,
    "previous_rank": 371,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "CONCOR",
@@ -24283,9 +24520,9 @@
      ]
     }
    ],
-   "rank": 372,
+   "rank": 375,
    "previous_rank": 372,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Dharmaj Crop Guard",
@@ -24309,9 +24546,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 373,
+   "rank": 376,
    "previous_rank": 373,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Dilip Buildcon",
@@ -24334,9 +24571,9 @@
      ]
     }
    ],
-   "rank": 374,
+   "rank": 377,
    "previous_rank": 374,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Dishman Carbogen Amcis",
@@ -24360,9 +24597,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 375,
+   "rank": 378,
    "previous_rank": 375,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Divi's Laboratories",
@@ -24386,9 +24623,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 376,
+   "rank": 379,
    "previous_rank": 376,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Dr. Reddy's Laboratories",
@@ -24412,9 +24649,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 377,
+   "rank": 380,
    "previous_rank": 377,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "DRDO — DLRL, Hyderabad",
@@ -24437,9 +24674,9 @@
      ]
     }
    ],
-   "rank": 378,
+   "rank": 381,
    "previous_rank": 378,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Dynamic Cables",
@@ -24463,9 +24700,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 379,
+   "rank": 382,
    "previous_rank": 379,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Ericsson (India-made antennas)",
@@ -24491,9 +24728,9 @@
    "also_known_as": [
     "Ericsson"
    ],
-   "rank": 380,
+   "rank": 383,
    "previous_rank": 380,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Ester Industries",
@@ -24517,9 +24754,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 381,
+   "rank": 384,
    "previous_rank": 381,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Excel Industries",
@@ -24542,9 +24779,9 @@
      ]
     }
    ],
-   "rank": 382,
+   "rank": 385,
    "previous_rank": 382,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Fabtech Technologies Cleanrooms",
@@ -24568,9 +24805,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 383,
+   "rank": 386,
    "previous_rank": 383,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Fermenta Biotech",
@@ -24594,9 +24831,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 384,
+   "rank": 387,
    "previous_rank": 384,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Fresenius Kabi Oncology",
@@ -24620,9 +24857,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 385,
+   "rank": 388,
    "previous_rank": 385,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Frontier Springs",
@@ -24645,9 +24882,9 @@
      ]
     }
    ],
-   "rank": 386,
+   "rank": 389,
    "previous_rank": 386,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "G R Infraprojects",
@@ -24671,9 +24908,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 387,
+   "rank": 390,
    "previous_rank": 387,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Gabriel India",
@@ -24697,9 +24934,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 388,
+   "rank": 391,
    "previous_rank": 388,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Galaxy Transmissions",
@@ -24722,9 +24959,9 @@
      ]
     }
    ],
-   "rank": 389,
+   "rank": 392,
    "previous_rank": 389,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "GHCL",
@@ -24748,9 +24985,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 390,
+   "rank": 393,
    "previous_rank": 390,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "GKB Ophthalmics",
@@ -24774,9 +25011,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 391,
+   "rank": 394,
    "previous_rank": 391,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "GMR Power and Urban Infra",
@@ -24800,9 +25037,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 392,
+   "rank": 395,
    "previous_rank": 392,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "GSP Crop Science",
@@ -24826,9 +25063,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 393,
+   "rank": 396,
    "previous_rank": 393,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "GTL Infrastructure",
@@ -24852,9 +25089,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 394,
+   "rank": 397,
    "previous_rank": 394,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Gujarat Poly Electronics",
@@ -24878,9 +25115,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 395,
+   "rank": 398,
    "previous_rank": 395,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "HEG Advanced Materials",
@@ -24903,9 +25140,9 @@
      ]
     }
    ],
-   "rank": 396,
+   "rank": 399,
    "previous_rank": 396,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Hero MotoCorp",
@@ -24929,9 +25166,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 397,
+   "rank": 400,
    "previous_rank": 397,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "High Energy Batteries",
@@ -24955,9 +25192,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 398,
+   "rank": 401,
    "previous_rank": 398,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Hilton Metal Forging",
@@ -24980,9 +25217,9 @@
      ]
     }
    ],
-   "rank": 399,
+   "rank": 402,
    "previous_rank": 399,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "HLE Glascoat",
@@ -25005,9 +25242,9 @@
      ]
     }
    ],
-   "rank": 400,
+   "rank": 403,
    "previous_rank": 400,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "IFB Industries",
@@ -25030,35 +25267,9 @@
      ]
     }
    ],
-   "rank": 401,
+   "rank": 404,
    "previous_rank": 401,
-   "rank_change": 0
-  },
-  {
-   "name": "IKIO Technologies",
-   "ticker": "NSE/BSE: IKIO",
-   "symbol": "IKIO",
-   "industries_count": 1,
-   "direct_count": 1,
-   "nodes_count": 1,
-   "industries": [
-    {
-     "name": "India Electrical & Electronic Equipment",
-     "slug": "electrical-electronic-equipment-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Lighting & LED Luminaires"
-       ]
-      }
-     ]
-    }
-   ],
-   "also_known_as": [],
-   "rank": 402,
-   "previous_rank": 402,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "India Glycols",
@@ -25082,9 +25293,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 403,
+   "rank": 405,
    "previous_rank": 403,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Indo-Russian Rifles Pvt Ltd (IRRPL)",
@@ -25108,9 +25319,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 404,
+   "rank": 406,
    "previous_rank": 404,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "INOX Air Products",
@@ -25133,9 +25344,9 @@
      ]
     }
    ],
-   "rank": 405,
+   "rank": 407,
    "previous_rank": 405,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Insolation Energy",
@@ -25159,9 +25370,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 406,
+   "rank": 408,
    "previous_rank": 406,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "IRCON International",
@@ -25184,9 +25395,9 @@
      ]
     }
    ],
-   "rank": 407,
+   "rank": 409,
    "previous_rank": 407,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "IRFC",
@@ -25209,9 +25420,9 @@
      ]
     }
    ],
-   "rank": 408,
+   "rank": 410,
    "previous_rank": 408,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "J. Kumar Infraprojects",
@@ -25234,9 +25445,9 @@
      ]
     }
    ],
-   "rank": 409,
+   "rank": 411,
    "previous_rank": 409,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "JBM Auto",
@@ -25259,9 +25470,9 @@
      ]
     }
    ],
-   "rank": 410,
+   "rank": 412,
    "previous_rank": 410,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "JK Tyre",
@@ -25285,9 +25496,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 411,
+   "rank": 413,
    "previous_rank": 411,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Jubilant Pharmova",
@@ -25311,9 +25522,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 412,
+   "rank": 414,
    "previous_rank": 412,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Kanohar Electricals",
@@ -25336,9 +25547,9 @@
      ]
     }
    ],
-   "rank": 413,
+   "rank": 415,
    "previous_rank": 413,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Kernex Microsystems",
@@ -25361,9 +25572,9 @@
      ]
     }
    ],
-   "rank": 414,
+   "rank": 416,
    "previous_rank": 414,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Kinvan (DPB Group)",
@@ -25386,9 +25597,9 @@
      ]
     }
    ],
-   "rank": 415,
+   "rank": 417,
    "previous_rank": 415,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Kirloskar Electric",
@@ -25412,9 +25623,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 416,
+   "rank": 418,
    "previous_rank": 416,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Kopran",
@@ -25438,9 +25649,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 417,
+   "rank": 419,
    "previous_rank": 417,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Krishana Phoschem",
@@ -25463,9 +25674,9 @@
      ]
     }
    ],
-   "rank": 418,
+   "rank": 420,
    "previous_rank": 418,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Krsnaa Diagnostics",
@@ -25489,9 +25700,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 419,
+   "rank": 421,
    "previous_rank": 419,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Laser Power & Infra",
@@ -25514,35 +25725,9 @@
      ]
     }
    ],
-   "rank": 420,
+   "rank": 422,
    "previous_rank": 420,
-   "rank_change": 0
-  },
-  {
-   "name": "Lumax Industries",
-   "ticker": "NSE/BSE: LUMAXIND",
-   "symbol": "LUMAXIND",
-   "industries_count": 1,
-   "direct_count": 1,
-   "nodes_count": 1,
-   "industries": [
-    {
-     "name": "India Vehicles & Auto Components",
-     "slug": "vehicles-auto-components-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "2W Electricals, Lighting & Instruments"
-       ]
-      }
-     ]
-    }
-   ],
-   "also_known_as": [],
-   "rank": 421,
-   "previous_rank": 421,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Madhya Bharat Agro Products",
@@ -25565,9 +25750,9 @@
      ]
     }
    ],
-   "rank": 422,
+   "rank": 423,
    "previous_rank": 422,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Manaksia Aluminium",
@@ -25590,9 +25775,9 @@
      ]
     }
    ],
-   "rank": 423,
+   "rank": 424,
    "previous_rank": 423,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Mankind Pharma",
@@ -25616,9 +25801,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 424,
+   "rank": 425,
    "previous_rank": 424,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Mittal Group",
@@ -25641,9 +25826,9 @@
      ]
     }
    ],
-   "rank": 425,
+   "rank": 426,
    "previous_rank": 425,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Molbio Diagnostics",
@@ -25667,9 +25852,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 426,
+   "rank": 427,
    "previous_rank": 426,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Morepen Laboratories",
@@ -25693,9 +25878,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 427,
+   "rank": 428,
    "previous_rank": 427,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Mphasis",
@@ -25718,9 +25903,9 @@
      ]
     }
    ],
-   "rank": 428,
+   "rank": 429,
    "previous_rank": 428,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "MRF",
@@ -25744,9 +25929,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 429,
+   "rank": 430,
    "previous_rank": 429,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "NACL Industries",
@@ -25770,9 +25955,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 430,
+   "rank": 431,
    "previous_rank": 430,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "National Oxygen",
@@ -25795,9 +25980,9 @@
      ]
     }
    ],
-   "rank": 431,
+   "rank": 432,
    "previous_rank": 431,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "National Peroxide",
@@ -25821,9 +26006,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 432,
+   "rank": 433,
    "previous_rank": 432,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Nectar Lifesciences",
@@ -25847,9 +26032,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 433,
+   "rank": 434,
    "previous_rank": 433,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Nirma",
@@ -25873,9 +26058,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 434,
+   "rank": 435,
    "previous_rank": 434,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Nureca",
@@ -25899,9 +26084,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 435,
+   "rank": 436,
    "previous_rank": 435,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Olectra Greentech",
@@ -25924,9 +26109,9 @@
      ]
     }
    ],
-   "rank": 436,
+   "rank": 437,
    "previous_rank": 436,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Opto Circuits (India)",
@@ -25950,9 +26135,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 437,
+   "rank": 438,
    "previous_rank": 437,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Orient Cables (India)",
@@ -25976,9 +26161,34 @@
     }
    ],
    "also_known_as": [],
-   "rank": 438,
+   "rank": 439,
    "previous_rank": 438,
-   "rank_change": 0
+   "rank_change": -1
+  },
+  {
+   "name": "Orient Electric",
+   "ticker": "NSE/BSE: ORIENTELEC",
+   "symbol": "ORIENTELEC",
+   "industries_count": 1,
+   "direct_count": 1,
+   "nodes_count": 1,
+   "industries": [
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "direct",
+       "nodes": [
+        "Finished LED Lamps & Luminaires (OEM / brand)"
+       ]
+      }
+     ]
+    }
+   ],
+   "rank": 440,
+   "previous_rank": null,
+   "rank_change": null
   },
   {
    "name": "Panache Digilife",
@@ -26002,9 +26212,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 439,
+   "rank": 441,
    "previous_rank": 439,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Permanent Magnets Ltd",
@@ -26028,9 +26238,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 440,
+   "rank": 442,
    "previous_rank": 440,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Piramal Pharma",
@@ -26054,9 +26264,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 441,
+   "rank": 443,
    "previous_rank": 441,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Quadrant Future Tek",
@@ -26079,9 +26289,9 @@
      ]
     }
    ],
-   "rank": 442,
+   "rank": 444,
    "previous_rank": 442,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Qualcomm",
@@ -26105,9 +26315,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 443,
+   "rank": 445,
    "previous_rank": 443,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Raaj Medisafe India",
@@ -26130,9 +26340,9 @@
      ]
     }
    ],
-   "rank": 444,
+   "rank": 446,
    "previous_rank": 444,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Rajesh Exports",
@@ -26156,9 +26366,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 445,
+   "rank": 447,
    "previous_rank": 445,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Rossell Techsys",
@@ -26182,9 +26392,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 446,
+   "rank": 448,
    "previous_rank": 446,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Route Mobile",
@@ -26208,9 +26418,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 447,
+   "rank": 449,
    "previous_rank": 447,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "RR Kabel",
@@ -26234,9 +26444,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 448,
+   "rank": 450,
    "previous_rank": 448,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Saatvik Green Energy",
@@ -26260,9 +26470,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 449,
+   "rank": 451,
    "previous_rank": 449,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Sahasra Electronic Solutions",
@@ -26286,9 +26496,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 450,
+   "rank": 452,
    "previous_rank": 450,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Sai Life Sciences",
@@ -26312,9 +26522,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 451,
+   "rank": 453,
    "previous_rank": 451,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Shakti Pumps (India)",
@@ -26337,9 +26547,9 @@
      ]
     }
    ],
-   "rank": 452,
+   "rank": 454,
    "previous_rank": 452,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Sharda Cropchem",
@@ -26363,9 +26573,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 453,
+   "rank": 455,
    "previous_rank": 453,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Shilpa Medicare",
@@ -26389,9 +26599,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 454,
+   "rank": 456,
    "previous_rank": 454,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Shirke Group",
@@ -26414,9 +26624,9 @@
      ]
     }
    ],
-   "rank": 455,
+   "rank": 457,
    "previous_rank": 455,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "SICGIL India",
@@ -26439,9 +26649,9 @@
      ]
     }
    ],
-   "rank": 456,
+   "rank": 458,
    "previous_rank": 456,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "SJVN",
@@ -26464,9 +26674,9 @@
      ]
     }
    ],
-   "rank": 457,
+   "rank": 459,
    "previous_rank": 457,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Solara Active Pharma Sciences",
@@ -26490,9 +26700,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 458,
+   "rank": 460,
    "previous_rank": 458,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Solex Energy",
@@ -26516,9 +26726,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 459,
+   "rank": 461,
    "previous_rank": 459,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "SSS Defence",
@@ -26541,9 +26751,9 @@
      ]
     }
    ],
-   "rank": 460,
+   "rank": 462,
    "previous_rank": 460,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Standard Engineering Technology",
@@ -26566,9 +26776,9 @@
      ]
     }
    ],
-   "rank": 461,
+   "rank": 463,
    "previous_rank": 461,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Sudarshan Chemical Industries",
@@ -26592,9 +26802,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 462,
+   "rank": 464,
    "previous_rank": 462,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Suraksha Diagnostic",
@@ -26618,35 +26828,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 463,
+   "rank": 465,
    "previous_rank": 463,
-   "rank_change": 0
-  },
-  {
-   "name": "Surya Roshni",
-   "ticker": "NSE/BSE: SURYAROSNI",
-   "symbol": "SURYAROSNI",
-   "industries_count": 1,
-   "direct_count": 1,
-   "nodes_count": 1,
-   "industries": [
-    {
-     "name": "India Electrical & Electronic Equipment",
-     "slug": "electrical-electronic-equipment-india",
-     "positions": [
-      {
-       "exposure": "direct",
-       "nodes": [
-        "Lighting & LED Luminaires"
-       ]
-      }
-     ]
-    }
-   ],
-   "also_known_as": [],
-   "rank": 464,
-   "previous_rank": 464,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Swelect Energy Systems",
@@ -26670,9 +26854,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 465,
+   "rank": 466,
    "previous_rank": 465,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Syngene International",
@@ -26696,9 +26880,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 466,
+   "rank": 467,
    "previous_rank": 466,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Systematic Industries",
@@ -26724,9 +26908,9 @@
    "also_known_as": [
     "Laser Power & Infra"
    ],
-   "rank": 467,
+   "rank": 468,
    "previous_rank": 467,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "TCPL Packaging",
@@ -26750,9 +26934,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 468,
+   "rank": 469,
    "previous_rank": 468,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "TechEra Engineering",
@@ -26776,9 +26960,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 469,
+   "rank": 470,
    "previous_rank": 469,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Thyrocare",
@@ -26802,9 +26986,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 470,
+   "rank": 471,
    "previous_rank": 470,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Torrent Pharmaceuticals",
@@ -26828,9 +27012,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 471,
+   "rank": 472,
    "previous_rank": 471,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "V-Guard Industries",
@@ -26854,9 +27038,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 472,
+   "rank": 473,
    "previous_rank": 472,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Valiant Organics",
@@ -26880,9 +27064,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 473,
+   "rank": 474,
    "previous_rank": 473,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Varroc Engineering",
@@ -26906,9 +27090,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 474,
+   "rank": 475,
    "previous_rank": 474,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Vinyas Innovative Technologies",
@@ -26932,9 +27116,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 475,
+   "rank": 476,
    "previous_rank": 475,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Vipul Organics",
@@ -26957,9 +27141,9 @@
      ]
     }
    ],
-   "rank": 476,
+   "rank": 477,
    "previous_rank": 476,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Werywin Defence",
@@ -26982,9 +27166,9 @@
      ]
     }
    ],
-   "rank": 477,
+   "rank": 478,
    "previous_rank": 477,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Whirlpool of India",
@@ -27008,9 +27192,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 478,
+   "rank": 479,
    "previous_rank": 478,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Yantra India Limited (YIL)",
@@ -27033,9 +27217,9 @@
      ]
     }
    ],
-   "rank": 479,
+   "rank": 480,
    "previous_rank": 479,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Yuken India",
@@ -27058,9 +27242,9 @@
      ]
     }
    ],
-   "rank": 480,
+   "rank": 481,
    "previous_rank": 480,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "ZTT India",
@@ -27084,9 +27268,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 481,
+   "rank": 482,
    "previous_rank": 481,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "KRN Heat Exchanger",
@@ -27112,9 +27296,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 482,
+   "rank": 483,
    "previous_rank": 482,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "SJS Enterprises",
@@ -27140,9 +27324,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 483,
+   "rank": 484,
    "previous_rank": 483,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Vasa Denticity",
@@ -27167,9 +27351,9 @@
      ]
     }
    ],
-   "rank": 484,
+   "rank": 485,
    "previous_rank": 484,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Archean Chemical Industries",
@@ -27193,9 +27377,9 @@
      ]
     }
    ],
-   "rank": 485,
+   "rank": 486,
    "previous_rank": 485,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Avience Biomedicals",
@@ -27220,9 +27404,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 486,
+   "rank": 487,
    "previous_rank": 486,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Lenskart Solutions",
@@ -27247,9 +27431,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 487,
+   "rank": 488,
    "previous_rank": 487,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "NLC India",
@@ -27274,9 +27458,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 488,
+   "rank": 489,
    "previous_rank": 488,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "ONGC",
@@ -27301,9 +27485,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 489,
+   "rank": 490,
    "previous_rank": 489,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "SAMEER",
@@ -27328,9 +27512,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 490,
+   "rank": 491,
    "previous_rank": 490,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Swan Energy",
@@ -27354,9 +27538,9 @@
      ]
     }
    ],
-   "rank": 491,
+   "rank": 492,
    "previous_rank": 491,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Adani Ports & SEZ",
@@ -27379,9 +27563,9 @@
      ]
     }
    ],
-   "rank": 492,
+   "rank": 493,
    "previous_rank": 492,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Adani Power",
@@ -27405,9 +27589,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 493,
+   "rank": 494,
    "previous_rank": 493,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Akzo Nobel India",
@@ -27430,9 +27614,9 @@
      ]
     }
    ],
-   "rank": 494,
+   "rank": 495,
    "previous_rank": 494,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Ambuja Cements",
@@ -27455,9 +27639,9 @@
      ]
     }
    ],
-   "rank": 495,
+   "rank": 496,
    "previous_rank": 495,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Anant Raj (Ashok Cloud)",
@@ -27483,9 +27667,9 @@
    "also_known_as": [
     "Anant Raj"
    ],
-   "rank": 496,
+   "rank": 497,
    "previous_rank": 496,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Apollo Hospitals",
@@ -27509,9 +27693,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 497,
+   "rank": 498,
    "previous_rank": 497,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Ashoka Buildcon",
@@ -27535,9 +27719,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 498,
+   "rank": 499,
    "previous_rank": 498,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Asian Paints",
@@ -27560,9 +27744,9 @@
      ]
     }
    ],
-   "rank": 499,
+   "rank": 500,
    "previous_rank": 499,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Astral Ltd",
@@ -27585,9 +27769,9 @@
      ]
     }
    ],
-   "rank": 500,
+   "rank": 501,
    "previous_rank": 500,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Bayer CropScience",
@@ -27610,9 +27794,9 @@
      ]
     }
    ],
-   "rank": 501,
+   "rank": 502,
    "previous_rank": 501,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "BPCL / HPCL",
@@ -27636,9 +27820,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 502,
+   "rank": 503,
    "previous_rank": 502,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Coal India",
@@ -27662,9 +27846,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 503,
+   "rank": 504,
    "previous_rank": 503,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "CommScope India",
@@ -27688,9 +27872,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 504,
+   "rank": 505,
    "previous_rank": 504,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Confidence Petroleum",
@@ -27713,9 +27897,9 @@
      ]
     }
    ],
-   "rank": 505,
+   "rank": 506,
    "previous_rank": 505,
-   "rank_change": 0
+   "rank_change": -1
   },
   {
    "name": "Dalmia Bharat",
@@ -27738,9 +27922,34 @@
      ]
     }
    ],
-   "rank": 506,
+   "rank": 507,
    "previous_rank": 506,
-   "rank_change": 0
+   "rank_change": -1
+  },
+  {
+   "name": "Dhruv Industries",
+   "ticker": "unlisted (context)",
+   "symbol": null,
+   "industries_count": 1,
+   "direct_count": 0,
+   "nodes_count": 1,
+   "industries": [
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Capacitors & Metallised Film"
+       ]
+      }
+     ]
+    }
+   ],
+   "rank": 508,
+   "previous_rank": null,
+   "rank_change": null
   },
   {
    "name": "Elecon Engineering",
@@ -27763,9 +27972,9 @@
      ]
     }
    ],
-   "rank": 507,
+   "rank": 509,
    "previous_rank": 507,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Elgi Equipments",
@@ -27788,9 +27997,9 @@
      ]
     }
    ],
-   "rank": 508,
+   "rank": 510,
    "previous_rank": 508,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Emcure Pharmaceuticals",
@@ -27814,9 +28023,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 509,
+   "rank": 511,
    "previous_rank": 509,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Fine Organic Industries",
@@ -27840,9 +28049,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 510,
+   "rank": 512,
    "previous_rank": 510,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Fineotex Chemical",
@@ -27865,9 +28074,9 @@
      ]
     }
    ],
-   "rank": 511,
+   "rank": 513,
    "previous_rank": 511,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Fortis Healthcare",
@@ -27891,9 +28100,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 512,
+   "rank": 514,
    "previous_rank": 512,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Galaxy Surfactants",
@@ -27917,9 +28126,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 513,
+   "rank": 515,
    "previous_rank": 513,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Harsha Engineers",
@@ -27943,9 +28152,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 514,
+   "rank": 516,
    "previous_rank": 514,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Hilltone Software & Gases",
@@ -27968,9 +28177,9 @@
      ]
     }
    ],
-   "rank": 515,
+   "rank": 517,
    "previous_rank": 515,
-   "rank_change": 0
+   "rank_change": -2
   },
   {
    "name": "Infosys",
@@ -27993,9 +28202,34 @@
      ]
     }
    ],
-   "rank": 516,
+   "rank": 518,
    "previous_rank": 516,
-   "rank_change": 0
+   "rank_change": -2
+  },
+  {
+   "name": "Jindal Poly Films",
+   "ticker": "NSE/BSE: JINDALPOLY",
+   "symbol": "JINDALPOLY",
+   "industries_count": 1,
+   "direct_count": 0,
+   "nodes_count": 1,
+   "industries": [
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Capacitors & Metallised Film"
+       ]
+      }
+     ]
+    }
+   ],
+   "rank": 519,
+   "previous_rank": null,
+   "rank_change": null
   },
   {
    "name": "JSW Infrastructure",
@@ -28018,9 +28252,9 @@
      ]
     }
    ],
-   "rank": 517,
+   "rank": 520,
    "previous_rank": 517,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "JTL Defence",
@@ -28043,9 +28277,9 @@
      ]
     }
    ],
-   "rank": 518,
+   "rank": 521,
    "previous_rank": 518,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Kalyani Steels",
@@ -28069,9 +28303,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 519,
+   "rank": 522,
    "previous_rank": 519,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "L&T / KEC / KPIL",
@@ -28095,9 +28329,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 520,
+   "rank": 523,
    "previous_rank": 520,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Lakshmi Machine Works",
@@ -28121,9 +28355,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 521,
+   "rank": 524,
    "previous_rank": 521,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "LTIMindtree",
@@ -28146,9 +28380,9 @@
      ]
     }
    ],
-   "rank": 522,
+   "rank": 525,
    "previous_rank": 522,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "National Fertilizers",
@@ -28171,9 +28405,9 @@
      ]
     }
    ],
-   "rank": 523,
+   "rank": 526,
    "previous_rank": 523,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "NRB Bearings",
@@ -28196,9 +28430,9 @@
      ]
     }
    ],
-   "rank": 524,
+   "rank": 527,
    "previous_rank": 524,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Optiemus Infracom",
@@ -28222,9 +28456,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 525,
+   "rank": 528,
    "previous_rank": 525,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "PCBL Chemical",
@@ -28248,9 +28482,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 526,
+   "rank": 529,
    "previous_rank": 526,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Prince Pipes & Fittings",
@@ -28273,9 +28507,9 @@
      ]
     }
    ],
-   "rank": 527,
+   "rank": 530,
    "previous_rank": 527,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "R.P.P. Infra Projects",
@@ -28299,9 +28533,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 528,
+   "rank": 531,
    "previous_rank": 528,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "RailTel",
@@ -28325,9 +28559,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 529,
+   "rank": 532,
    "previous_rank": 529,
-   "rank_change": 0
+   "rank_change": -3
   },
   {
    "name": "Ramky Infrastructure",
@@ -28350,9 +28584,34 @@
      ]
     }
    ],
-   "rank": 530,
+   "rank": 533,
    "previous_rank": 530,
-   "rank_change": 0
+   "rank_change": -3
+  },
+  {
+   "name": "Rare-earth exposure via IREL",
+   "ticker": "unlisted (context)",
+   "symbol": null,
+   "industries_count": 1,
+   "direct_count": 0,
+   "nodes_count": 1,
+   "industries": [
+    {
+     "name": "India LED Lighting",
+     "slug": "led-lighting-india",
+     "positions": [
+      {
+       "exposure": "supplier",
+       "nodes": [
+        "Phosphor & Rare-Earth Inputs (YAG:Ce)"
+       ]
+      }
+     ]
+    }
+   ],
+   "rank": 534,
+   "previous_rank": null,
+   "rank_change": null
   },
   {
    "name": "Refex Industries",
@@ -28375,9 +28634,9 @@
      ]
     }
    ],
-   "rank": 531,
+   "rank": 535,
    "previous_rank": 531,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Rishabh Instruments",
@@ -28401,9 +28660,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 532,
+   "rank": 536,
    "previous_rank": 532,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Savita Oil Technologies",
@@ -28427,9 +28686,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 533,
+   "rank": 537,
    "previous_rank": 533,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Shaily Engineering Plastics",
@@ -28453,9 +28712,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 534,
+   "rank": 538,
    "previous_rank": 534,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Shipping Corporation of India",
@@ -28478,9 +28737,9 @@
      ]
     }
    ],
-   "rank": 535,
+   "rank": 539,
    "previous_rank": 535,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Starlink",
@@ -28503,9 +28762,9 @@
      ]
     }
    ],
-   "rank": 536,
+   "rank": 540,
    "previous_rank": 536,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "State Bank of India",
@@ -28528,9 +28787,9 @@
      ]
     }
    ],
-   "rank": 537,
+   "rank": 541,
    "previous_rank": 537,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Supreme Industries",
@@ -28553,9 +28812,9 @@
      ]
     }
    ],
-   "rank": 538,
+   "rank": 542,
    "previous_rank": 538,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Tata Advanced Systems",
@@ -28579,9 +28838,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 539,
+   "rank": 543,
    "previous_rank": 539,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Technocraft Industries",
@@ -28605,9 +28864,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 540,
+   "rank": 544,
    "previous_rank": 540,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Titan Company",
@@ -28631,9 +28890,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 541,
+   "rank": 545,
    "previous_rank": 541,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Vidya Wires",
@@ -28657,9 +28916,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 542,
+   "rank": 546,
    "previous_rank": 542,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Vijaya Diagnostic Centre",
@@ -28683,9 +28942,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 543,
+   "rank": 547,
    "previous_rank": 543,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Vilas Transcore",
@@ -28708,9 +28967,9 @@
      ]
     }
    ],
-   "rank": 544,
+   "rank": 548,
    "previous_rank": 544,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Yash Highvoltage",
@@ -28734,9 +28993,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 545,
+   "rank": 549,
    "previous_rank": 545,
-   "rank_change": 0
+   "rank_change": -4
   },
   {
    "name": "Zydus Lifesciences",
@@ -28760,9 +29019,9 @@
     }
    ],
    "also_known_as": [],
-   "rank": 546,
+   "rank": 550,
    "previous_rank": 546,
-   "rank_change": 0
+   "rank_change": -4
   }
  ]
 }

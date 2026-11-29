@@ -1,7 +1,7 @@
 {
  "registry": "Industry BOM Registry",
  "description": "Industry ranking per \"Industry-Level Investment Parameters & Scoring Architecture\": hierarchical category scores (1–5), overall 0–100, evidence coverage reported, three lenses kept separate. DERIVED — regenerate with node tools/build-industry-ranking.mjs.",
- "generated": "2026-11-18",
+ "generated": "2026-11-29",
  "framework": {
   "category_score": "Σ(parameter weight × parameter score) ÷ Σ(weights of supported parameters)",
   "overall_score": "Σ(category weight × category score ÷ 5) × 100, renormalised over supported categories",
@@ -98,11 +98,11 @@
   }
  },
  "counts": {
-  "industries": 86,
-  "scored": 86,
+  "industries": 87,
+  "scored": 87,
   "legacy": 0,
   "unscored": 0,
-  "ranked": 86
+  "ranked": 87
  },
  "industries": [
   {
@@ -346,11 +346,11 @@
    ],
    "provisional": false,
    "notes": "First industry score on this page, 2026-11-06 (Tier-2 backfill). Market size and growth are the NITI Aayog/KPMG TANE series already carried in the digest; valuation stays UNAVAILABLE because no industry series exists. Value capture scored for the first time here, on the page's own tree nodes.",
-   "overall_rank": 69,
-   "risk_adjusted_rank": 72,
+   "overall_rank": 70,
+   "risk_adjusted_rank": 73,
    "structural_score": 51.4,
    "current_score": 60,
-   "structural_score_rank": 69,
+   "structural_score_rank": 70,
    "current_score_rank": 32
   },
   {
@@ -594,12 +594,12 @@
    ],
    "provisional": false,
    "notes": "First industry score on this page, 2026-11-06 (Tier-2 backfill). Scored as a pre-commercial technology family: economics and valuation are deliberately low or UNAVAILABLE because there is no revenue pool yet, and the opportunity score is held at mixed rather than high because the India base is nil.",
-   "overall_rank": 85,
-   "risk_adjusted_rank": 84,
+   "overall_rank": 86,
+   "risk_adjusted_rank": 85,
    "structural_score": 41.4,
    "current_score": 40,
-   "structural_score_rank": 85,
-   "current_score_rank": 65
+   "structural_score_rank": 86,
+   "current_score_rank": 66
   },
   {
    "slug": "agrochemical-cdmo-csm-india",
@@ -813,7 +813,7 @@
    "structural_score": 68.6,
    "current_score": 40,
    "structural_score_rank": 10,
-   "current_score_rank": 66
+   "current_score_rank": 67
   },
   {
    "slug": "agrochemicals-crop-protection-india",
@@ -1304,11 +1304,11 @@
    ],
    "provisional": false,
    "notes": "First industry score on this page, 2026-11-06 (Tier-2 backfill). The market series is shown as a range across four houses rather than a point, and the opportunity score is held at mixed because the growth rate and the leak are pulling in opposite directions. Valuation stays UNAVAILABLE.",
-   "overall_rank": 76,
+   "overall_rank": 77,
    "risk_adjusted_rank": 40,
    "structural_score": 48.6,
    "current_score": 60,
-   "structural_score_rank": 77,
+   "structural_score_rank": 78,
    "current_score_rank": 34
   },
   {
@@ -1816,11 +1816,11 @@
    ],
    "provisional": false,
    "notes": "Full re-analysis 2026-11-04 (previous 2026-10-09/30). Cycle raised 2 -> 3 on the commissioning inflection: 8.2 GWh added Jan-Jun 2026 against under 100 MWh a year earlier, 198 GWh pipeline at Sep-2026, Crisil expecting 45-50 GWh across FY27-28. Value and volume CAGRs come from different houses and are shown separately, never divided into each other. Valuation stays UNAVAILABLE: one listed integrator's multiple is not an industry series. Delta pass 2026-11-16: the 10 GWh grid-scale ACC-PLI tender closed 10-Nov-2026 with 22 bids and technical bids opened 11-Nov-2026. Scores held.",
-   "overall_rank": 77,
-   "risk_adjusted_rank": 77,
+   "overall_rank": 78,
+   "risk_adjusted_rank": 78,
    "structural_score": 48.6,
    "current_score": 60,
-   "structural_score_rank": 78,
+   "structural_score_rank": 79,
    "current_score_rank": 35
   },
   {
@@ -2250,7 +2250,7 @@
    "structural_score": 58.6,
    "current_score": 40,
    "structural_score_rank": 53,
-   "current_score_rank": 67
+   "current_score_rank": 68
   },
   {
    "slug": "component-mro-india",
@@ -2954,11 +2954,11 @@
    ],
    "provisional": false,
    "notes": "Newly scored 2026-11-07 in the content backfill. Opportunity uses exactly the series in the Market & growth digest block; valuation is null because the registry carries no industry-level valuation series for this node. Value capture scored from this page's own BOM tree and value-chain ladder, using the node names already on the page.",
-   "overall_rank": 82,
-   "risk_adjusted_rank": 83,
+   "overall_rank": 83,
+   "risk_adjusted_rank": 84,
    "structural_score": 44.3,
    "current_score": 60,
-   "structural_score_rank": 84,
+   "structural_score_rank": 85,
    "current_score_rank": 31
   },
   {
@@ -4691,7 +4691,7 @@
    "structural_score": 65.7,
    "current_score": 40,
    "structural_score_rank": 25,
-   "current_score_rank": 68
+   "current_score_rank": 69
   },
   {
    "slug": "ems-electronics-manufacturing-india",
@@ -5892,7 +5892,7 @@
    "structural_score": 57.1,
    "current_score": 40,
    "structural_score_rank": 59,
-   "current_score_rank": 69
+   "current_score_rank": 70
   },
   {
    "slug": "green-hydrogen-electrolyser-india",
@@ -6121,7 +6121,7 @@
    "structural_score": 57.1,
    "current_score": 40,
    "structural_score_rank": 60,
-   "current_score_rank": 70
+   "current_score_rank": 71
   },
   {
    "slug": "guns-india",
@@ -6574,11 +6574,11 @@
    ],
    "provisional": false,
    "notes": "Opportunity uses the same series as the Market & growth digest block (IFR installations of 9,120 units in 2024 and ~10,500 in 2025, 27% average annual growth 2020–2025, with imports at 85–90% of component value). No rupee market size exists at Level 1 or 2, so none is stated. Valuation left UNAVAILABLE. Value capture (added 2026-11-04) scores six nodes from this page's BOM tree and ladder on the separate Registry Review §4 weighting (op_share 20%, pricing_power 15%, roic 15%, barriers 15%, bottleneck 10%, pool_growth 10%, cash_conversion 10%, switching 5%). It answers 'which node keeps the money' and is not blended into the industry score above; with no domestic reducer maker, the scoring describes pools the incumbents hold and an Indian entrant would have to take.",
-   "overall_rank": 81,
-   "risk_adjusted_rank": 82,
+   "overall_rank": 82,
+   "risk_adjusted_rank": 83,
    "structural_score": 45.7,
    "current_score": 60,
-   "structural_score_rank": 83,
+   "structural_score_rank": 84,
    "current_score_rank": 39
   },
   {
@@ -7300,11 +7300,11 @@
    ],
    "provisional": false,
    "notes": "Scored against 'Industry-Level Investment Parameters & Scoring Architecture' during the 2026-11-14 full re-analysis. Opportunity uses the same India inorganic-chemicals series as the Market & growth digest block (USD 44.6 bn 2024 to USD 74.09 bn 2033, 5.8% nominal CAGR); the rupee production series, the narrower USD 16.3 bn series and the 3.95% alternative CAGR are shown beside it, not blended. Cycle is now scored (was UNAVAILABLE) because Q2 FY27 filings give a price and margin position: CFR-SEA caustic at a five-year low, Chinese soda-ash inventory near 1.89 Mt, and a pending two-year import quota. Valuation stays UNAVAILABLE - the registry holds no industry-level valuation data. Economics moved 3 -> 2 on the Q2 FY27 evidence (Grasim chemicals EBITDA -11%, Tata Industrial Essentials EBIT -Rs 120 crore).",
-   "overall_rank": 70,
-   "risk_adjusted_rank": 81,
+   "overall_rank": 71,
+   "risk_adjusted_rank": 82,
    "structural_score": 47.1,
    "current_score": 80,
-   "structural_score_rank": 82,
+   "structural_score_rank": 83,
    "current_score_rank": 15
   },
   {
@@ -7520,6 +7520,271 @@
    "current_score": 80,
    "structural_score_rank": 14,
    "current_score_rank": 16
+  },
+  {
+   "slug": "led-lighting-india",
+   "title": "India LED Lighting",
+   "group": "Electrical & Electronic Equipment",
+   "scored": true,
+   "as_of": "2026-11-29",
+   "categories": {
+    "economics": {
+     "name": "Industry economics & value creation",
+     "weight": 0.2,
+     "lens": "structural",
+     "score": 3,
+     "from": "category",
+     "basis": "Assembly is genuinely thin and deflationary: unit value fell about 1.1% a year across FY20-FY25 while volumes grew 11.4%, and domestic value addition is 15-20% of the BOM. Brand economics are better than plant economics - Havells earned a 15.0% lighting segment result on Rs 1,655 cr in FY26 with a 32.3% contribution margin, Bajaj 6.6% EBIT on Rs 1,023 cr in FY25 - which is the value of the channel, not of the manufacturing."
+    },
+    "opportunity": {
+     "name": "Market opportunity & structural growth",
+     "weight": 0.15,
+     "lens": "structural",
+     "score": 3,
+     "from": "category",
+     "basis": "Real volume growth on a mature installed base: 705 mn LED units in 2025 against 410 mn in 2020, and 407.92 crore bulbs sold since UJALA, whose first wave now needs replacing. Two structural upgrades sit on top - the BEE star table moving to 165 lm/W on 1-Jan-2027 and the professional/smart segment - plus an import-substitution pool worth roughly Rs 30,000-55,000 cr a year of component value at the low end of the size band [DERIVED]."
+    },
+    "competitive": {
+     "name": "Competitive structure & moat",
+     "weight": 0.15,
+     "lens": "structural",
+     "score": 2,
+     "from": "category",
+     "basis": "The brand layer is fragmented and fights on price; the component layer above it is a foreign oligopoly. Barriers at assembly are low (a building, an SMT line and a BIS registration), which is why value has deflated for a decade. The one consolidating force is the shift to ODM/JV structures such as Dixon-Signify's 50:50 Lightanium."
+    },
+    "cycle": {
+     "name": "Current opportunity & cycle position",
+     "weight": 0.15,
+     "lens": "current",
+     "score": 3,
+     "from": "category",
+     "basis": "Tied to housing, construction and discretionary household spending rather than to a commodity cycle. FY26 was soft - Havells lighting grew 0.1% and Bajaj's Lighting Solutions fell 1.4% - while Q2 FY27 showed recovery at Orient (+25.7% in lighting and switchgear) and management at Havells called the ASP decline stabilised."
+    },
+    "valuation": {
+     "name": "Valuation & market expectations",
+     "weight": 0.15,
+     "lens": "current",
+     "score": null,
+     "from": null,
+     "basis": "No industry-level valuation series exists for LED lighting in India, and the listed exposures are diversified FMEG companies in which lighting is 7-21% of revenue, so no component-industry multiple can be evidenced without a sum-of-the-parts exercise that the industry-level framework does not permit."
+    },
+    "value_chain": {
+     "name": "Value-chain position & bottlenecks",
+     "weight": 0.1,
+     "lens": "structural",
+     "score": 2,
+     "from": "category",
+     "basis": "India captures housings, heat sinks, diffusers, MCPCB assembly, drivers, final assembly and test - the fabrication and assembly rungs - and imports the die, the phosphor, the driver IC, the electrolytic capacitor and the machinery. That is a structurally low-value position in its own value chain, and the PLI scheme exists because of it."
+    },
+    "capital": {
+     "name": "Capital intensity & financial quality",
+     "weight": 0.05,
+     "lens": "structural",
+     "score": 3,
+     "from": "category",
+     "basis": "Capex intensity is low at assembly and high at the two nodes that matter (die fabrication and packaging). The state is carrying part of the gap: Rs 6,238 cr of PLI outlay across AC and LED through FY2028-29, with LED component commitments of roughly Rs 460 cr in round 2 and Rs 2,299 cr of new investment across the LED and AC lists in round 3."
+    },
+    "technology": {
+     "name": "Technology & innovation",
+     "weight": 0.05,
+     "lens": "structural",
+     "score": 3,
+     "from": "category",
+     "basis": "LED is a mature technology with incremental efficacy gains, not a disruption story: no competing light source is displacing it at the system level. The live technical shifts are the regulated efficacy step (105/165 lm/W in 2027, 120/180 in 2029), the move of value into drivers and controls, and GaN-on-silicon and micro-LED at the die layer - all of which change the BOM rather than the business model."
+    },
+    "risk": {
+     "name": "Risk & resilience",
+     "weight": null,
+     "lens": "risk",
+     "score": 2,
+     "from": "category",
+     "basis": "Dateable and heavy: IS 16102 (Part 1):2026 became the only operative edition on 2-Aug-2026, the BEE star table resets on 1-Jan-2027, the EPR target steps to 70% then 80%, and PLI ends in FY2028-29. Layered on that is a 75% China concentration in HS 9405 imports, a deflationary price structure and a certification queue that gates every model launch."
+    }
+   },
+   "structural": {
+    "score": 52.9,
+    "coverage": 100
+   },
+   "current": {
+    "score": 60,
+    "coverage": 50
+   },
+   "risk": 2,
+   "risk_adjusted": 21.2,
+   "overall": 54.1,
+   "coverage": 85,
+   "confidence": {
+    "evidence": 4,
+    "primary_source_pct": 60,
+    "missing_critical": [
+     "LED component import value by HS 8541/8542 line",
+     "installed base of lamps and its age profile",
+     "industry-level operating profit split between brand, component and assembly layers"
+    ]
+   },
+   "value_capture": [
+    {
+     "node": "Driver IC & Power Semiconductors",
+     "basis": "A few rupees of silicon that decide efficiency, flicker and lifetime, supplied by a global oligopoly. The driver board is being localised; the controller inside it is not, and the PLI incentive cannot reach it.",
+     "params": {
+      "op_share": 4,
+      "pricing_power": 5,
+      "roic": 4,
+      "barriers": 5,
+      "bottleneck": 5,
+      "pool_growth": 4,
+      "cash_conversion": 4,
+      "switching": 4
+     },
+     "score": 4.4,
+     "score100": 88,
+     "coverage": 100
+    },
+    {
+     "node": "LED Die & Epi Wafer",
+     "basis": "The highest-margin item in the box and the one with no Indian answer: no commercial LED fab has ever reached scale here. Global pricing power is real, the barrier is a fab, and the 1996 ITA zero-duty regime is why it was never built.",
+     "params": {
+      "op_share": 4,
+      "pricing_power": 5,
+      "roic": 3,
+      "barriers": 5,
+      "bottleneck": 5,
+      "pool_growth": 4,
+      "cash_conversion": 3,
+      "switching": 5
+     },
+     "score": 4.2,
+     "score100": 84,
+     "coverage": 100
+    },
+    {
+     "node": "Brand & Distribution",
+     "basis": "Captures the largest share of industry operating profit despite owning the least plant - Havells' 32% contribution margin and 15% segment result against an assembly layer that earns single digits. The moat is the trade network and the BIS-registered catalogue, not the factory.",
+     "params": {
+      "op_share": 5,
+      "pricing_power": 3,
+      "roic": 4,
+      "barriers": 3,
+      "bottleneck": 1,
+      "pool_growth": 3,
+      "cash_conversion": 4,
+      "switching": 2
+     },
+     "score": 3.4,
+     "score100": 68,
+     "coverage": 100
+    },
+    {
+     "node": "LED Packages, Modules & Engines",
+     "basis": "The best-positioned Indian pool in the chain: Polymatech at ~26% EBITDA and IKIO's component lines show the margin is real, and the barrier is packaging know-how plus capex rather than a fab.",
+     "params": {
+      "op_share": 3,
+      "pricing_power": 3,
+      "roic": 4,
+      "barriers": 3,
+      "bottleneck": 4,
+      "pool_growth": 4,
+      "cash_conversion": 3,
+      "switching": 3
+     },
+     "score": 3.35,
+     "score100": 67,
+     "coverage": 100
+    },
+    {
+     "node": "Metallised Film & Capacitors",
+     "basis": "Jindal Poly's Rs 360 cr film project is the largest single LED commitment in the PLI list, which tells you the government considers the layer missing. The capacitor above the film is still imported.",
+     "params": {
+      "op_share": 2,
+      "pricing_power": 3,
+      "roic": 3,
+      "barriers": 4,
+      "bottleneck": 4,
+      "pool_growth": 4,
+      "cash_conversion": 3,
+      "switching": 3
+     },
+     "score": 3.15,
+     "score100": 63,
+     "coverage": 100
+    },
+    {
+     "node": "Testing, Certification & Metrology",
+     "basis": "A mandatory domestic gate: BIS accepts only Indian laboratory reports for CRS, so every model pays here. Small in absolute value but with real pricing power when a standard revision forces the whole catalogue to be retested.",
+     "params": {
+      "op_share": 1,
+      "pricing_power": 4,
+      "roic": 3,
+      "barriers": 4,
+      "bottleneck": 3,
+      "pool_growth": 3,
+      "cash_conversion": 3,
+      "switching": 3
+     },
+     "score": 2.9,
+     "score100": 58,
+     "coverage": 100
+    },
+    {
+     "node": "LED Driver & Control Gear",
+     "basis": "Genuinely localising - Lumax, Uno Minda, IKIO and a long tail of unlisted makers - but a 20 W driver sells for about Rs 40, so the pool is volume-driven and price-competitive, not proprietary.",
+     "params": {
+      "op_share": 3,
+      "pricing_power": 2,
+      "roic": 3,
+      "barriers": 2,
+      "bottleneck": 4,
+      "pool_growth": 4,
+      "cash_conversion": 3,
+      "switching": 2
+     },
+     "score": 2.85,
+     "score100": 57,
+     "coverage": 100
+    },
+    {
+     "node": "EPR Collection & Lamp Recycling",
+     "basis": "A pool created by regulation: 70% of lamps by weight must be recycled in FY2026-27 rising to 80%, met only through CPCB-registered recyclers. Demand is guaranteed and growing; the constraint is registered capacity and certificate supply.",
+     "params": {
+      "op_share": 1,
+      "pricing_power": 2,
+      "roic": 2,
+      "barriers": 3,
+      "bottleneck": 2,
+      "pool_growth": 5,
+      "cash_conversion": 2,
+      "switching": 2
+     },
+     "score": 2.25,
+     "score100": 45,
+     "coverage": 100
+    },
+    {
+     "node": "Assembly & ODM",
+     "basis": "The thinnest pool and the most crowded. Low barriers, deflating prices and no switching cost - which is exactly why Dixon moved its lighting business into a 50:50 JV with Signify instead of competing on brand.",
+     "params": {
+      "op_share": 1,
+      "pricing_power": 1,
+      "roic": 2,
+      "barriers": 1,
+      "bottleneck": 1,
+      "pool_growth": 3,
+      "cash_conversion": 2,
+      "switching": 1
+     },
+     "score": 1.45,
+     "score100": 29,
+     "coverage": 100
+    }
+   ],
+   "provisional": false,
+   "notes": "Scored 2026-11-29 during the Phase 1 grounding pass, not backfilled. The industry is the unit: company figures appear only as evidence of industry structure, never as a substitute for an industry figure. Volume is used alongside value because this page shows the industry's rupee growth to be almost entirely physical.",
+   "overall_rank": 69,
+   "risk_adjusted_rank": 69,
+   "structural_score": 52.9,
+   "current_score": 60,
+   "structural_score_rank": 66,
+   "current_score_rank": 42
   },
   {
    "slug": "li-ion-cell-manufacturing-india",
@@ -7761,12 +8026,12 @@
    ],
    "provisional": false,
    "notes": "Re-analysed 2026-11-05 under the daily rotation. Corrections from the prior run: the 10 GWh ACC-PLI tender did NOT close on 13-Oct-2026 - it was extended to 10-Nov-2026 (technical bids 11-Nov); installed capacity is 1 GWh of 40 GWh awarded, not ~2 GWh of a working programme; Reliance's 40-to-120 GWh Jamnagar cell plan is no longer corroborated and is carried as capacity-not-disclosed with a late-2026 to 2027 production guide; HEG is now HEG Advanced Materials (HEGAM) after the demerger; Himadri's LFP plant is at a 2,000 tpa milestone, not 40,000 tpa; and the prior run's 36.5% volume CAGR was inconsistent with its own 28-to-272 GWh endpoints - the calculated figure is 57.6%. Cycle moved 3 to 2 on the PLI execution record and the first monthly fall in Chinese cell schedules of 2026. Valuation remains UNAVAILABLE. Value capture re-scored 2026-11-05; electrolyte bottleneck 3 to 2, moving it below foils. Delta pass 2026-11-16: China's Announcement 70 suspension formally extended to 10-Jan-2027 (Announcement 58 of 2026) - the legal-text mismatch carried last run is resolved; the 10 GWh ACC-PLI tender closed with 22 bids and technical bids opened 11-Nov-2026. Scores held.",
-   "overall_rank": 79,
-   "risk_adjusted_rank": 73,
+   "overall_rank": 80,
+   "risk_adjusted_rank": 74,
    "structural_score": 51.4,
    "current_score": 40,
-   "structural_score_rank": 70,
-   "current_score_rank": 71
+   "structural_score_rank": 71,
+   "current_score_rank": 72
   },
   {
    "slug": "machine-tools-metrology-india",
@@ -8227,7 +8492,7 @@
    "structural_score": 70,
    "current_score": 60,
    "structural_score_rank": 9,
-   "current_score_rank": 42
+   "current_score_rank": 43
   },
   {
    "slug": "missile-india",
@@ -8733,12 +8998,12 @@
    ],
    "provisional": false,
    "notes": "Opportunity uses the same series as the Market &amp; growth digest block (Omdia/IDC: ~153 mn CY2025 to 125&ndash;133 mn CY2026; accessories USD 6.86 bn 2025 to 14.66 bn 2034, ~8.5% five-year CAGR, CALCULATED). Valuation left UNAVAILABLE &mdash; no industry valuation series exists. Value capture (added 2026-11-04) scores eight nodes from this page's BOM tree and value-chain ladder on the separate Registry Review §4 weighting (op_share 20%, pricing_power 15%, roic 15%, barriers 15%, bottleneck 10%, pool_growth 10%, cash_conversion 10%, switching 5%). It answers 'which node keeps the money' and is not blended into the industry score above.",
-   "overall_rank": 86,
-   "risk_adjusted_rank": 85,
+   "overall_rank": 87,
+   "risk_adjusted_rank": 86,
    "structural_score": 41.4,
    "current_score": 40,
-   "structural_score_rank": 86,
-   "current_score_rank": 72
+   "structural_score_rank": 87,
+   "current_score_rank": 73
   },
   {
    "slug": "nuclear-pwr-steam-generator-india",
@@ -8984,7 +9249,7 @@
    "structural_score": 71.4,
    "current_score": 60,
    "structural_score_rank": 5,
-   "current_score_rank": 43
+   "current_score_rank": 44
   },
   {
    "slug": "optical-fibre-cable-india",
@@ -9976,7 +10241,7 @@
    "structural_score": 71.4,
    "current_score": 60,
    "structural_score_rank": 6,
-   "current_score_rank": 44
+   "current_score_rank": 45
   },
   {
    "slug": "optical-transceivers-india",
@@ -10220,10 +10485,10 @@
    "provisional": false,
    "notes": "Scored 2026-11-10 in the content-backfill pass. Two conflicting market scopes are shown side by side in the digest and neither is averaged; the opportunity score rests on the narrower, better-anchored one.",
    "overall_rank": 59,
-   "risk_adjusted_rank": 74,
+   "risk_adjusted_rank": 75,
    "structural_score": 51.4,
    "current_score": 80,
-   "structural_score_rank": 71,
+   "structural_score_rank": 72,
    "current_score_rank": 19
   },
   {
@@ -10506,7 +10771,7 @@
    "structural_score": 57.1,
    "current_score": 60,
    "structural_score_rank": 61,
-   "current_score_rank": 45
+   "current_score_rank": 46
   },
   {
    "slug": "overhead-transmission-line-india",
@@ -10787,7 +11052,7 @@
    "structural_score": 62.9,
    "current_score": 60,
    "structural_score_rank": 39,
-   "current_score_rank": 62
+   "current_score_rank": 63
   },
   {
    "slug": "pcb-electronic-components-india",
@@ -11034,7 +11299,7 @@
    "risk_adjusted_rank": 39,
    "structural_score": 50,
    "current_score": 80,
-   "structural_score_rank": 74,
+   "structural_score_rank": 75,
    "current_score_rank": 20
   },
   {
@@ -11276,12 +11541,12 @@
    ],
    "provisional": false,
    "notes": "Opportunity uses the same series as the Market &amp; growth digest block (~$15&ndash;16 bn growing 5&ndash;7% through FY28, and the broader-scope $14.18 bn 2025 to $22.18 bn 2031 at 7.74% CALCULATED). Valuation left UNAVAILABLE &mdash; no industry valuation series exists.",
-   "overall_rank": 83,
-   "risk_adjusted_rank": 78,
+   "overall_rank": 84,
+   "risk_adjusted_rank": 79,
    "structural_score": 48.6,
    "current_score": 40,
-   "structural_score_rank": 79,
-   "current_score_rank": 73
+   "structural_score_rank": 80,
+   "current_score_rank": 74
   },
   {
    "slug": "power-conversion-system-india",
@@ -11530,7 +11795,7 @@
    "structural_score": 57.1,
    "current_score": 60,
    "structural_score_rank": 62,
-   "current_score_rank": 46
+   "current_score_rank": 47
   },
   {
    "slug": "power-semiconductor-osat-india",
@@ -11779,7 +12044,7 @@
    "structural_score": 64.3,
    "current_score": 60,
    "structural_score_rank": 33,
-   "current_score_rank": 48
+   "current_score_rank": 49
   },
   {
    "slug": "power-transformers-india",
@@ -12044,7 +12309,7 @@
    "structural_score": 77.1,
    "current_score": 60,
    "structural_score_rank": 3,
-   "current_score_rank": 47
+   "current_score_rank": 48
   },
   {
    "slug": "power-transmission-india",
@@ -12275,7 +12540,7 @@
    "structural_score": 77.1,
    "current_score": 40,
    "structural_score_rank": 4,
-   "current_score_rank": 74
+   "current_score_rank": 75
   },
   {
    "slug": "pumped-hydro-india",
@@ -12506,7 +12771,7 @@
    "structural_score": 61.4,
    "current_score": 60,
    "structural_score_rank": 42,
-   "current_score_rank": 49
+   "current_score_rank": 50
   },
   {
    "slug": "quantum-computing-india",
@@ -12716,12 +12981,12 @@
    ],
    "provisional": false,
    "notes": "Scored 2026-11-13 during the grounding pass for this page. Opportunity uses exactly the India series in the Market & growth digest block; valuation is null because no listed Indian exposure prices this industry. Value capture is scored from this page's own BOM tree and ladder. Company-level claims are evidence-based; all impacts are inference unless reported.",
-   "overall_rank": 84,
-   "risk_adjusted_rank": 79,
+   "overall_rank": 85,
+   "risk_adjusted_rank": 80,
    "structural_score": 48.6,
    "current_score": 40,
-   "structural_score_rank": 80,
-   "current_score_rank": 81
+   "structural_score_rank": 81,
+   "current_score_rank": 82
   },
   {
    "slug": "railway-india",
@@ -13158,12 +13423,12 @@
    ],
    "provisional": false,
    "notes": "Opportunity uses the same series as the Market & growth digest block (FY25 permanent-magnet imports of Rs 1,744 crore on 53,748 tonnes, government projection of consumption doubling by 2030 from 2025, and import dependence of 59.6–81.3% by value). Valuation left UNAVAILABLE — no industry valuation series and no listed domestic pure-play. Value capture (added 2026-11-04) scores five nodes from this page's own BOM tree and ladder plus the demand node, on the separate Registry Review §4 weighting (op_share 20%, pricing_power 15%, roic 15%, barriers 15%, bottleneck 10%, pool_growth 10%, cash_conversion 10%, switching 5%). It answers 'which node keeps the money' and is not blended into the industry score above. Delta pass 2026-11-16: China extended the October-2025 rare-earth suspension to 10-Jan-2027 (Announcement 58 of 2026) - the 10-Nov-2026 lapse carried last run did not occur. Risk score held at 1; the REPM financial bids opened 9-Nov-2026 with the beneficiary award still pending.",
-   "overall_rank": 73,
-   "risk_adjusted_rank": 86,
+   "overall_rank": 74,
+   "risk_adjusted_rank": 87,
    "structural_score": 50,
    "current_score": 60,
-   "structural_score_rank": 75,
-   "current_score_rank": 50
+   "structural_score_rank": 76,
+   "current_score_rank": 51
   },
   {
    "slug": "reactor-coolant-pumps-primary-loop-india",
@@ -13392,7 +13657,7 @@
    "structural_score": 71.4,
    "current_score": 60,
    "structural_score_rank": 7,
-   "current_score_rank": 51
+   "current_score_rank": 52
   },
   {
    "slug": "robot-software-autonomy-india",
@@ -13835,7 +14100,7 @@
    "structural_score": 55.7,
    "current_score": 60,
    "structural_score_rank": 63,
-   "current_score_rank": 52
+   "current_score_rank": 53
   },
   {
    "slug": "room-ac-white-goods-components-india",
@@ -14541,12 +14806,12 @@
    ],
    "provisional": false,
    "notes": "Scored against 'Industry-Level Investment Parameters & Scoring Architecture'. Valuation left UNAVAILABLE; coverage 85%. The score fell from 60.0 (2026-10-09) to 52.9 for two distinct reasons: opportunity was cut 4 to 3 because the 20% localisation clause was dropped from the notified 2026 authorisation rules, and the cycle category is now scored at 2 on real evidence (20 idle Starlink gateway sites, VSAT terminals down 21.8%) instead of being unavailable. Coverage rose from 70% to 85%, so part of the fall is the addition of a weak category rather than a deterioration in the others. The IN-SPACe 2022 base and 2033 target are a policy ambition, not a forecast of realised revenue, and are not used as a CAGR. Node-level financials do not exist in public disclosure; value capture is a judgement on node economics.",
-   "overall_rank": 71,
+   "overall_rank": 72,
    "risk_adjusted_rank": 33,
    "structural_score": 55.7,
    "current_score": 40,
    "structural_score_rank": 64,
-   "current_score_rank": 75
+   "current_score_rank": 76
   },
   {
    "slug": "satellite-india",
@@ -15200,7 +15465,7 @@
    "structural_score": 60,
    "current_score": 40,
    "structural_score_rank": 49,
-   "current_score_rank": 76
+   "current_score_rank": 77
   },
   {
    "slug": "semiconductor-equipment-materials-india",
@@ -15444,10 +15709,10 @@
    "provisional": false,
    "notes": "Scored 2026-11-11 in the content-backfill pass. Market size and growth are the digest's own Market &amp; growth figures; because India has no published equipment or materials market size, the opportunity score rests on the global equipment series and the Indian project pipeline, which is stated on the page. Delta pass 2026-11-16: three [LIVE] facts moved - Semicon 2.0 guidelines issued and portal live, the Dholera date corrected to the government's 2028 commissioning milestone, and China's rare-earth suspension extended to 10-Jan-2027 while the 27-Nov-2026 Ga/Ge/Sb date stands. Scores held; confidence primary_source_pct 60 -> 66 on the added tier-1 policy documents.",
    "overall_rank": 58,
-   "risk_adjusted_rank": 80,
+   "risk_adjusted_rank": 81,
    "structural_score": 48.6,
    "current_score": 100,
-   "structural_score_rank": 81,
+   "structural_score_rank": 82,
    "current_score_rank": 3
   },
   {
@@ -15655,10 +15920,10 @@
    ],
    "provisional": false,
    "notes": "Scored against 'Industry-Level Investment Parameters & Scoring Architecture'. Cycle position and valuation left UNAVAILABLE — the registry carries no cycle or valuation data for these industries. Value capture (added 2026-11-04) scores the six nodes in this page's BOM tree on the separate Registry Review §4 weighting (op_share 20%, pricing_power 15%, roic 15%, barriers 15%, bottleneck 10%, pool_growth 10%, cash_conversion 10%, switching 5%). It answers 'which node keeps the money' and is not blended into the industry score above.",
-   "overall_rank": 75,
+   "overall_rank": 76,
    "risk_adjusted_rank": 38,
    "structural_score": 51.4,
-   "structural_score_rank": 72
+   "structural_score_rank": 73
   },
   {
    "slug": "shakti-ew-india",
@@ -15906,7 +16171,7 @@
    "structural_score": 67.1,
    "current_score": 60,
    "structural_score_rank": 19,
-   "current_score_rank": 63
+   "current_score_rank": 64
   },
   {
    "slug": "shipbuilding-ship-repair-india",
@@ -16148,10 +16413,10 @@
    "provisional": false,
    "notes": "Opportunity uses the same figures as the Market & growth digest block (1.1 mn CGT order book, 0.5% global, deliveries 2026-30 ~2x 2021-25, GT output 57,637 in 2025). 3-year and 5-year value CAGRs are left UNAVAILABLE because revenue is delivery-lumpy and no consistent India series exists. Valuation UNAVAILABLE.",
    "overall_rank": 57,
-   "risk_adjusted_rank": 69,
+   "risk_adjusted_rank": 70,
    "structural_score": 52.9,
    "current_score": 80,
-   "structural_score_rank": 66,
+   "structural_score_rank": 67,
    "current_score_rank": 27
   },
   {
@@ -16398,7 +16663,7 @@
    "structural_score": 62.9,
    "current_score": 40,
    "structural_score_rank": 40,
-   "current_score_rank": 82
+   "current_score_rank": 83
   },
   {
    "slug": "smart-meters-india",
@@ -16646,7 +16911,7 @@
    "structural_score": 58.6,
    "current_score": 60,
    "structural_score_rank": 55,
-   "current_score_rank": 53
+   "current_score_rank": 54
   },
   {
    "slug": "smr-india",
@@ -16870,12 +17135,12 @@
    ],
    "provisional": false,
    "notes": "SMR-specific revenue is UNAVAILABLE — no unit is under construction and no commercial price exists, so opportunity is scored on the nuclear build-out frame and the three sanctioned demonstration projects rather than on an invented SMR market size. Valuation left UNAVAILABLE — no industry valuation series and the core participants are unlisted.",
-   "overall_rank": 78,
-   "risk_adjusted_rank": 70,
+   "overall_rank": 79,
+   "risk_adjusted_rank": 71,
    "structural_score": 52.9,
    "current_score": 40,
-   "structural_score_rank": 67,
-   "current_score_rank": 77
+   "structural_score_rank": 68,
+   "current_score_rank": 78
   },
   {
    "slug": "solar-cells-india",
@@ -17104,7 +17369,7 @@
    "structural_score": 64.3,
    "current_score": 40,
    "structural_score_rank": 36,
-   "current_score_rank": 83
+   "current_score_rank": 84
   },
   {
    "slug": "solar-pv-india",
@@ -17350,7 +17615,7 @@
    "structural_score": 60,
    "current_score": 40,
    "structural_score_rank": 50,
-   "current_score_rank": 78
+   "current_score_rank": 79
   },
   {
    "slug": "solid-state-transformer-india",
@@ -17561,12 +17826,12 @@
    ],
    "provisional": false,
    "notes": "",
-   "overall_rank": 74,
-   "risk_adjusted_rank": 76,
+   "overall_rank": 75,
+   "risk_adjusted_rank": 77,
    "structural_score": 50,
    "current_score": 60,
-   "structural_score_rank": 76,
-   "current_score_rank": 54
+   "structural_score_rank": 77,
+   "current_score_rank": 55
   },
   {
    "slug": "steam-turbine-india",
@@ -18303,12 +18568,12 @@
    ],
    "provisional": false,
    "notes": "Scored 2026-11-11 in the content-backfill pass. Market size and growth are the digest's own Market &amp; growth figures; both published India scopes are shown rather than averaged, and the RF power semiconductor series is used only as evidence of the chipset slice.",
-   "overall_rank": 72,
-   "risk_adjusted_rank": 75,
+   "overall_rank": 73,
+   "risk_adjusted_rank": 76,
    "structural_score": 51.4,
    "current_score": 60,
-   "structural_score_rank": 73,
-   "current_score_rank": 55
+   "structural_score_rank": 74,
+   "current_score_rank": 56
   },
   {
    "slug": "telecom-india",
@@ -18554,7 +18819,7 @@
    "structural_score": 58.6,
    "current_score": 40,
    "structural_score_rank": 56,
-   "current_score_rank": 79
+   "current_score_rank": 80
   },
   {
    "slug": "telecom-operators-india",
@@ -18804,7 +19069,7 @@
    "structural_score": 67.1,
    "current_score": 50,
    "structural_score_rank": 18,
-   "current_score_rank": 64
+   "current_score_rank": 65
   },
   {
    "slug": "telecom-towers-india",
@@ -19048,7 +19313,7 @@
    "structural_score": 64.3,
    "current_score": 60,
    "structural_score_rank": 35,
-   "current_score_rank": 56
+   "current_score_rank": 57
   },
   {
    "slug": "telecom-transport-equipment-india",
@@ -19291,12 +19556,12 @@
    ],
    "provisional": false,
    "notes": "Opportunity uses the exact series in the Market & growth digest block (India OTN $1.78 bn 2025 → $2.81 bn 2031 at 7.88% CAGR 2026–31 [REPORTED-T2, Mordor]). Value capture scores 8 nodes taken verbatim from this page's own BOM tree and value-chain ladder on the separate Registry Review §4 weighting, and is not blended into the industry score.",
-   "overall_rank": 80,
-   "risk_adjusted_rank": 71,
+   "overall_rank": 81,
+   "risk_adjusted_rank": 72,
    "structural_score": 52.9,
    "current_score": 40,
-   "structural_score_rank": 68,
-   "current_score_rank": 80
+   "structural_score_rank": 69,
+   "current_score_rank": 81
   },
   {
    "slug": "tunnel-boring-machine-india",
@@ -19545,7 +19810,7 @@
    "structural_score": 61.4,
    "current_score": 60,
    "structural_score_rank": 45,
-   "current_score_rank": 57
+   "current_score_rank": 58
   },
   {
    "slug": "turbine-auxiliaries-india",
@@ -19793,7 +20058,7 @@
    "structural_score": 58.6,
    "current_score": 60,
    "structural_score_rank": 57,
-   "current_score_rank": 59
+   "current_score_rank": 60
   },
   {
    "slug": "turbine-generator-india",
@@ -20041,7 +20306,7 @@
    "structural_score": 60,
    "current_score": 60,
    "structural_score_rank": 51,
-   "current_score_rank": 58
+   "current_score_rank": 59
   },
   {
    "slug": "turbine-island-india",
@@ -20518,7 +20783,7 @@
    "structural_score": 65.7,
    "current_score": 60,
    "structural_score_rank": 27,
-   "current_score_rank": 60
+   "current_score_rank": 61
   },
   {
    "slug": "wastewater-treatment-india",
@@ -20749,7 +21014,7 @@
    "structural_score": 58.6,
    "current_score": 60,
    "structural_score_rank": 58,
-   "current_score_rank": 61
+   "current_score_rank": 62
   }
  ]
 }
